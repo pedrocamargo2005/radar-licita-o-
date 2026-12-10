@@ -589,6 +589,49 @@
         "caixilho",
         "porta de aluminio"
       ]
+    },
+    {
+      "servico": "instalações elétricas prediais",
+      "unidade": "obra",
+      "quantidade": 3,
+      "palavras": [
+        "instalacoes eletricas",
+        "instalacao eletrica",
+        "eletrica de baixa tensao",
+        "iluminacao e tomadas"
+      ]
+    },
+    {
+      "servico": "instalações hidrossanitárias",
+      "unidade": "obra",
+      "quantidade": 3,
+      "palavras": [
+        "instalacoes hidraulicas",
+        "hidrossanitari",
+        "instalacoes sanitarias",
+        "agua fria",
+        "esgoto sanitario"
+      ]
+    },
+    {
+      "servico": "cobertura com estrutura metálica",
+      "unidade": "obra",
+      "quantidade": 2,
+      "palavras": [
+        "estrutura metalica de cobertura",
+        "cobertura metalica",
+        "telhamento",
+        "telha metalica",
+        "telha termoacustica"
+      ]
+    },
+    {
+      "servico": "pintura",
+      "unidade": "obra",
+      "quantidade": 3,
+      "palavras": [
+        "pintura"
+      ]
     }
   ]
 }

@@ -277,13 +277,32 @@ def analisar_texto(t, item, perfil):
     acervo = perfil.get("acervo_quantidades", [])
     vistos = set()
     regs_relev = list(re.finditer(r"(parcelas? de maior relevancia|maior relevancia tecnica|"
-                                  r"quantitativos? minimos?|quantidades? minimas?)", t))
+                                  r"(quantitativos? minimos?|quantidades? minimas?)\s*(:|exigid|a seguir|abaixo))", t))
     for m in regs_relev[:6]:
         janela = t[m.end(): m.end() + 1400]
         corte = re.search(r"\b(\d{1,2}\.\d{1,2}\.?\s|qualificacao economic|habilitacao fiscal|"
                           r"declaracao|dos? documentos? de)", janela[200:])
         if corte:
             janela = janela[: 200 + corte.start()]
+        if "exigid" in janela[:400]:
+            for q in re.finditer(r"(?<![a-z])(m2|m3|kg|m|un)\s+(\d{1,3}(?:\.\d{3})*,\d+|\d+,\d+)\s+"
+                                 r"(\d{1,3}(?:\.\d{3})*,\d+|\d+,\d+)", janela):
+                v, u = num_br(q.group(3)), q.group(1)
+                if not v or (round(v, 2), u) in vistos:
+                    continue
+                vistos.add((round(v, 2), u))
+                antes_t = janela[max(0, q.start() - 120): q.start()]
+                antes_t = re.split(r"\d+,\d+%?", antes_t)[-1]       # só a descrição desta linha
+                servico = palavra_mais_proxima(antes_t, "", u, acervo)
+                tr = "…" + janela[max(0, q.start() - 100): q.end() + 10].strip() + "…"
+                if servico and servico["quantidade"] >= v:
+                    add("ok", f"Parcela exigida: {servico['servico']} {fmt_q(v)} {u} — as CATs somam "
+                              f"{fmt_q(servico['quantidade'])} {u}.", tr)
+                elif servico:
+                    add("bloqueio", f"Parcela exigida: {servico['servico']} {fmt_q(v)} {u} — as CATs somam só "
+                                    f"{fmt_q(servico['quantidade'])} {u}.", tr)
+                else:
+                    add("conferir", f"Parcela exigida de {fmt_q(v)} {u} de serviço que não identifiquei no acervo.", tr)
         fim_anterior = 0
         for q in RE_QTD.finditer(janela):
             ini_ctx = max(fim_anterior, q.start() - 140)
@@ -312,8 +331,23 @@ def analisar_texto(t, item, perfil):
             else:
                 add("conferir", f"Parcela exigida de {fmt_q(v)} {u} de serviço que não identifiquei no acervo.", tr)
     if regs_relev and not vistos:
-        add("conferir", "O edital fala em parcela de maior relevância, mas não consegui ler as quantidades.",
-            trecho(t, regs_relev[0].start(), regs_relev[0].end(), 40, 400))
+        # parcelas sem quantidade: basta experiência no tipo de serviço
+        jan = " ".join(t[m.end(): m.end() + 700] for m in regs_relev[:3])
+        servs = []
+        for s_ in acervo:
+            if any(p in jan for p in s_["palavras"]) and s_["servico"] not in servs:
+                servs.append(s_["servico"].split(" (")[0])
+        servs = list(dict.fromkeys(servs))
+        tr = trecho(t, regs_relev[0].start(), regs_relev[0].end(), 40, 400)
+        if servs:
+            add("ok", "Parcelas de maior relevância sem quantidade mínima legível; os serviços citados constam nas "
+                      f"CATs ({', '.join(servs[:5])}). Confira se há quantidade no termo de referência.", tr)
+        elif re.search(r"vedadas? (as )?limitacoes[^.]{0,40}quantidade|compativeis com as parcelas|"
+                       r"nao sera exigida identidade", jan):
+            add("info", "O edital não fixa quantidade mínima: basta experiência em serviço semelhante.", tr)
+        else:
+            add("conferir", "O edital fala em parcela de maior relevância, mas não consegui ler quais serviços/"
+                            "quantidades: ver no termo de referência.", tr)
     if not regs_relev and re.search(r"atestado|acervo tecnico", t):
         add("info", "Não achei parcelas de maior relevância com quantidade: deve bastar atestado/CAT de serviço semelhante.")
 
