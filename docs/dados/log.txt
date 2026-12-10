@@ -1,0 +1,105 @@
+Multiple definitions in dictionary at byte 0x3ecca for key /PageMode
+Multiple definitions in dictionary at byte 0x23136 for key /PageMode
+Multiple definitions in dictionary at byte 0x1be9d for key /PageMode
+Multiple definitions in dictionary at byte 0x24098 for key /PageMode
+Multiple definitions in dictionary at byte 0x366e2 for key /PageMode
+Multiple definitions in dictionary at byte 0x45f6e for key /PageMode
+Multiple definitions in dictionary at byte 0x30f8f for key /PageMode
+Multiple definitions in dictionary at byte 0x2622d for key /PageMode
+Multiple definitions in dictionary at byte 0x283d5 for key /PageMode
+Multiple definitions in dictionary at byte 0x27e75 for key /PageMode
+Multiple definitions in dictionary at byte 0x20b937 for key /PageMode
+Radar de licitações - Construtora Esquadro
+Analisando os editais de 77 licitações...
+  1/77 Pitangueiras/SP            COMPENSA
+  2/77 Guariba/SP                 AVALIAR
+  3/77 São José do Rio Preto/SP   AVALIAR
+   descartado (registro de preços no edital): Reforma predial da sede do 1º GP da 2ª Cia do 16º BPMI
+  4/77 Araraquara/SP              AVALIAR
+  5/77 Serrana/SP                 AVALIAR
+  6/77 Miguelópolis/SP            COMPENSA
+  7/77 Icém/SP                    COMPENSA
+  8/77 Barretos/SP                AVALIAR
+  9/77 Taiaçu/SP                  AVALIAR
+  10/77 Bom Jesus da Penha/MG      AVALIAR
+  11/77 Casa Branca/SP             LER EDITAL
+  12/77 Leme/SP                    AVALIAR
+   descartado (registro de preços no edital): Construção de caixa de água e óleo no almoxarifado
+  13/77 Lençóis Paulista/SP        COMPENSA
+  14/77 Arceburgo/MG               AVALIAR
+  15/77 Dois Córregos/SP           COMPENSA
+  16/77 Pirassununga/SP            AVALIAR
+  17/77 Franca/SP                  AVALIAR
+  18/77 Ibitinga/SP                COMPENSA
+  19/77 Ituverava/SP               NÃO COMPENSA
+  20/77 Votuporanga/SP             AVALIAR
+  21/77 Serrana/SP                 COMPENSA
+  22/77 Araraquara/SP              COMPENSA
+  23/77 Jaci/SP                    AVALIAR
+  24/77 Sertãozinho/SP             COMPENSA
+  25/77 Igarapava/SP               AVALIAR
+  26/77 Guatapará/SP               NÃO COMPENSA
+  27/77 Pindorama/SP               AVALIAR
+  28/77 Guaraci/SP                 AVALIAR
+  29/77 Bebedouro/SP               AVALIAR
+   descartado (registro de preços no edital): Reforma do Velório Municipal
+  30/77 Icém/SP                    AVALIAR
+  31/77 Santa Rosa de Viterbo/SP   AVALIAR
+  32/77 Bauru/SP                   COMPENSA
+   descartado (registro de preços no edital): Reforma para adequação de copa seca - CTI
+  33/77 Cássia/MG                  AVALIAR
+  34/77 Passos/MG                  AVALIAR
+  35/77 Santa Rita do Passa Quatro/SP AVALIAR
+  36/77 Delfinópolis/MG            AVALIAR
+  37/77 Pirassununga/SP            AVALIAR
+  38/77 Jaú/SP                     AVALIAR
+  39/77 Mococa/SP                  AVALIAR
+   descartado (registro de preços no edital): Iluminação e construção de pista de caminhada do Ginásio Russão
+  40/77 Lençóis Paulista/SP        COMPENSA
+  41/77 Lins/SP                    AVALIAR
+  42/77 Passos/MG                  COMPENSA
+  43/77 Araguari/MG                AVALIAR
+   descartado (registro de preços no edital): Revitalização da Seção Técnica e da 4ª seção
+  44/77 São Carlos/SP              AVALIAR
+  45/77 Leme/SP                    AVALIAR
+   descartado (registro de preços no edital): Construção da Praça Itamaraty e Monumento ao Peregrino
+  46/77 Jaú/SP                     AVALIAR
+  47/77 Lençóis Paulista/SP        COMPENSA
+  48/77 Leme/SP                    AVALIAR
+   descartado (registro de preços no edital): Adequação da travessia de pedestres na Praça 9 de Julho
+  49/77 São Carlos/SP              AVALIAR
+  50/77 Bauru/SP                   AVALIAR
+   descartado (registro de preços no edital): Projeto + demolição e construção de muro de arrimo, pisos e paredes (e
+  51/77 Araras/SP                  LER EDITAL
+  52/77 Votuporanga/SP             AVALIAR
+  53/77 Igarapava/SP               AVALIAR
+  54/77 Brodowski/SP               AVALIAR
+  55/77 Batatais/SP                AVALIAR
+  56/77 Nuporanga/SP               AVALIAR
+  57/77 Mirassolândia/SP           AVALIAR
+  58/77 São Sebastião do Paraíso/MG AVALIAR
+  59/77 Monte Carmelo/MG           AVALIAR
+  60/77 Pirassununga/SP            AVALIAR
+  61/77 Araçatuba/SP               NÃO COMPENSA
+  62/77 Avanhandava/SP             AVALIAR
+  63/77 Delfinópolis/MG            AVALIAR
+  64/77 Uberlândia/MG              AVALIAR
+   descartado (registro de preços no edital): Semi-integrada: projeto + quadra poliesportiva de escola
+  65/77 Alpinópolis/MG             NÃO COMPENSA
+  66/77 Muzambinho/MG              AVALIAR
+  67/77 Brejo Alegre/SP            COMPENSA
+  68/77 Leme/SP                    NÃO COMPENSA
+   descartado (registro de preços no edital): Reforma do CMI
+  69/77 Tambaú/SP                  NÃO COMPENSA
+  70/77 Brejo Alegre/SP            COMPENSA
+  71/77 Palmeira d'Oeste/SP        AVALIAR
+  72/77 Lençóis Paulista/SP        AVALIAR
+  73/77 Meridiano/SP               AVALIAR
+  74/77 São Carlos/SP              AVALIAR
+   descartado (registro de preços no edital): Manutenção predial contínua (gerenciamento e operação)
+  75/77 Rio Claro/SP               AVALIAR
+  76/77 Floreal/SP                 AVALIAR
+   descartado (registro de preços no edital): Reforma da Praça da Matriz (piso em petit pavé)
+  77/77 Marília/SP                 NÃO COMPENSA
+
+Reanálise concluída: 64 licitações.
