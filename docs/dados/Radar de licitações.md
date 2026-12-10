@@ -7,9 +7,9 @@ tags: [licitacao, radar]
 
 # Radar de licitações
 
-Rodado em **10/12/2026 12:09** · fonte: PNCP · propostas abertas em SP, MG a até **300 km de Barretos** · sem registro de preços · cada edital foi lido e analisado.
+Rodado em **10/12/2026 12:40** · fonte: PNCP · propostas abertas em SP, MG a até **300 km de Barretos** · sem registro de preços · cada edital foi lido e analisado.
 
-> [!info] 72 licitações · ✅ 32 compensam · ⚠️ 33 para avaliar · 📄 3 sem leitura automática · ❌ 4 não compensam
+> [!info] 73 licitações · ✅ 32 compensam · ⚠️ 33 para avaliar · 📄 4 sem leitura automática · ❌ 4 não compensam
 > 1652 licitações abertas analisadas · 0 registros de preços descartados · 0 fora do raio.
 
 ## ✅ Compensa (32)
@@ -87,13 +87,14 @@ Rodado em **10/12/2026 12:09** · fonte: PNCP · propostas abertas em SP, MG a a
 |  | 39 | Itirapina/SP | 256 | **Pref. ITIRAPINA** · contratação de empresa especializada para execução de obras de infraestrutura preliminares para empreendimento habitacional nos loteamentos … | R$ 1.186.643,61 | 28/12/2026 08:00 | ⚠️ Obra de R$ 1.186.644: acima de R$ 500.000, grande para a equipe atual (mestre + 2 pedreiros).; ⚠️ Pede arquiteto no quadro técnico; a empresa tem só engenheiro civil.; ⚠️ Prazo de execução: 6 meses → R$ 197.774/mês, acima do que a equipe atual costuma tocar (≈ R$ 150.000/mês).; ❓ O edital fala em parcela de maior relevância, mas não consegui ler quais serviços/quantidades: ver no termo de refer | [PNCP]() · [edital](https://lanceeletronico.blob.core.windows.net/processfiles/cd9d172e23ad43d7b40cc65488041354.pdf) · [plataforma](https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DjNSffck3BD5PP_WAneqFtNaQ_n%2Fj44ezMY6rRg7fVqGDMVs1BiqECDQfwZM6seNbGD9VfMbWZfjg0m4u7l8gbJ3y1aSzpR4sROx5mBtGU04%3D) |
 | 🆕 | 39 | Marília/SP | 292 | **Pref. Marília** · Implantação de praça no bairro Cavalari | R$ 534.602,00 | 20/01/2027 09:00 | ⚠️ Obra de R$ 534.602: acima de R$ 500.000, grande para a equipe atual (mestre + 2 pedreiros).; ⚠️ Exige garantia de proposta (caução, seguro-garantia ou fiança antes da disputa). | [PNCP](https://pncp.gov.br/app/editais/44477909000100/2027/2) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/44477909000100/compras/2027/2/arquivos/2) · [plataforma](https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98668103000022027) |
 
-## 📄 Ler o edital (sem leitura automática) (3)
+## 📄 Ler o edital (sem leitura automática) (4)
 
 | | Nota | Município | km | Objeto | Valor | Encerra | Motivos | Links |
 |---|---|---|---|---|---|---|---|---|
 | 🆕 | 79 | Casa Branca/SP | 256 | **Pref. Casa Branca** · Reforma de quadra no Conj. Res. Dr. Odenir Buzatto | R$ 50.986,00 | 14/12/2026 09:00 | ⚠️ Obra pequena (R$ 50.986) e longe (256 km): deslocamento e estadia comem a margem.; ❓ Não consegui ler o texto do edital (arquivo escaneado, compactado em RAR ou fora do PNCP). Ler manualmente. | [PNCP](https://pncp.gov.br/app/editais/45735479000142/2026/23) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/45735479000142/compras/2026/23/arquivos/1) · [plataforma](https://bllcompras.com/Process/ProcessView?param1=[gkz]DsNShMUckwu0lIjuwpye0A_9H0Qp6mAM7_2xczsg5HFXKyI5LNsCN5o55tgxrAXsXupnXPJa6TPL6GSs376vwdE54ndGUnvYnuNLlUaAwN4=) |
 | 🆕 | 71 | Araras/SP | 294 | **Pref. Araras** · Rampas de acessibilidade e reforço de marquise - Centro Cultural | R$ 149.855,00 | 20/01/2027 08:00 | ❓ Não consegui ler o texto do edital (arquivo escaneado, compactado em RAR ou fora do PNCP). Ler manualmente. | [PNCP](https://pncp.gov.br/app/editais/44215846000114/2026/248) · [edital](https://pncp.gov.br/pncp-api/v1/orgaos/44215846000114/compras/2026/248/arquivos/1) · [plataforma](http://www.comprasararas.com.br) |
 |  | 66 | Serra Azul/SP | 168 | **Pref. SERRA AZUL** · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DE OBRA DE ADEQUAÇÃO E REFORMA PREDIAL DAS ESCOLAS MUNICIPAIS DE SERRA AZUL/SP. | R$ 1.433.830,71 | 23/12/2026 08:00 | ⚠️ Obra de R$ 1.433.831: acima de R$ 500.000, grande para a equipe atual (mestre + 2 pedreiros).; ❓ Não consegui ler o texto do edital (arquivo escaneado, compactado em RAR ou fora do PNCP). Ler manualmente. | [PNCP]() · [edital](https://lanceeletronico.blob.core.windows.net/processfiles/8d29d1d1d8ee464f84c41819b10f5c24.pdf) · [plataforma](https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DtapAN6ZkUgspVqbf_4SYSJfNhNHOkyVwbWyzk2VJktdXfzYKtSBQ1pAlTrUOMnI8ZpNMGm9ksbxbouRRor_jTDdPEKo191f6HyWWRFt9Y08%3D) |
+|  | 66 | Serra Azul/SP | 168 | **Pref. SERRA AZUL** · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DE SERVIÇOS DE ADEQUAÇÃO E REFORMA PREDIAL DA EMEB PROFª. ANTONIETA DE MATTOS GUARYANAS… | R$ 918.517,94 | 23/12/2026 09:00 | ⚠️ Obra de R$ 918.518: acima de R$ 500.000, grande para a equipe atual (mestre + 2 pedreiros).; ❓ Não consegui ler o texto do edital (arquivo escaneado, compactado em RAR ou fora do PNCP). Ler manualmente. | [PNCP]() · [edital](https://lanceeletronico.blob.core.windows.net/processfiles/9979ffe78f274411a04fd97ca619e8c6.pdf) · [plataforma](https://bllcompras.com/Process/ProcessView?param1=%5Bgkz%5DWW142VbnG5pL%2FuqC4CQknUkk_Nmyp_45X7RaQ06psu6O_hsFQ_ftesIHxY5FAdDa%2FEw6WQZV4Tv1Zm96Tn9BHBJIuQvSQU_FXDPqrLUk6ME%3D) |
 
 ## ❌ Não compensa (4)
 
