@@ -1,65 +1,103 @@
+Multiple definitions in dictionary at byte 0x3ecca for key /PageMode
+Multiple definitions in dictionary at byte 0x23136 for key /PageMode
+Multiple definitions in dictionary at byte 0x1be9d for key /PageMode
+Multiple definitions in dictionary at byte 0x24098 for key /PageMode
+Multiple definitions in dictionary at byte 0x366e2 for key /PageMode
+Multiple definitions in dictionary at byte 0x45f6e for key /PageMode
+Multiple definitions in dictionary at byte 0x30f8f for key /PageMode
+Multiple definitions in dictionary at byte 0x2622d for key /PageMode
+Multiple definitions in dictionary at byte 0x283d5 for key /PageMode
+Multiple definitions in dictionary at byte 0x27e75 for key /PageMode
+Multiple definitions in dictionary at byte 0x20b937 for key /PageMode
+Ignoring wrong pointing object 6 0 (offset 0)
+Ignoring wrong pointing object 8 0 (offset 0)
+Ignoring wrong pointing object 14 0 (offset 0)
+Ignoring wrong pointing object 16 0 (offset 0)
+Ignoring wrong pointing object 19 0 (offset 0)
+Ignoring wrong pointing object 21 0 (offset 0)
+Ignoring wrong pointing object 55 0 (offset 0)
+Ignoring wrong pointing object 57 0 (offset 0)
+Ignoring wrong pointing object 128 0 (offset 0)
+Ignoring wrong pointing object 130 0 (offset 0)
+Ignoring wrong pointing object 132 0 (offset 0)
+Ignoring wrong pointing object 141 0 (offset 0)
+Ignoring wrong pointing object 216 0 (offset 0)
 Radar de licitações - Construtora Esquadro
-Consultando o PNCP (leva alguns minutos)...
-  SP | Concorrência eletrônica  | página 1/13
-  SP | Concorrência eletrônica  | página 2/13
-  SP | Concorrência eletrônica  | página 3/13
-  SP | Concorrência eletrônica  | página 4/13
-  SP | Concorrência eletrônica  | página 5/13
-  SP | Concorrência eletrônica  | página 6/13
-  SP | Concorrência eletrônica  | página 7/13
-  SP | Concorrência eletrônica  | página 8/13
-  SP | Concorrência eletrônica  | página 9/13
-  SP | Concorrência eletrônica  | página 10/13
-  SP | Concorrência eletrônica  | página 11/13
-  SP | Concorrência eletrônica  | página 12/13
-  SP | Concorrência eletrônica  | página 13/13
-  SP | Concorrência presencial  | página 1/2
-  SP | Concorrência presencial  | página 2/2
-  SP | Pregão eletrônico        | página 1/72
-  SP | Pregão eletrônico        | página 2/72
-  SP | Pregão eletrônico        | página 3/72
-  SP | Pregão eletrônico        | página 4/72
-  SP | Pregão eletrônico        | página 5/70
-  SP | Pregão eletrônico        | página 6/70
-  SP | Pregão eletrônico        | página 7/70
-  SP | Pregão eletrônico        | página 8/70
-  SP | Pregão eletrônico        | página 9/70
-Traceback (most recent call last):
-  File "/home/runner/work/radar-licita-o-/radar-licita-o-/radar_licitacoes.py", line 535, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/home/runner/work/radar-licita-o-/radar-licita-o-/radar_licitacoes.py", line 497, in main
-    brutos = buscar_pncp(perfil)
-             ^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/radar-licita-o-/radar-licita-o-/radar_licitacoes.py", line 121, in buscar_pncp
-    resp = baixar_pagina(uf, mod, pag, data_final)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/radar-licita-o-/radar-licita-o-/radar_licitacoes.py", line 96, in baixar_pagina
-    with urllib.request.urlopen(req, timeout=90) as resp:
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
-    return opener.open(url, data, timeout)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 515, in open
-    response = self._open(req, data)
-               ^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 532, in _open
-    result = self._call_chain(self.handle_open, protocol, protocol +
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
-    result = func(*args)
-             ^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1405, in https_open
-    return self.do_open(http.client.HTTPSConnection, req,
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1361, in do_open
-    r = h.getresponse()
-        ^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1478, in getresponse
-    response.begin()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 343, in begin
-    version, status, reason = self._read_status()
-                              ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 312, in _read_status
-    raise RemoteDisconnected("Remote end closed connection without"
-http.client.RemoteDisconnected: Remote end closed connection without response
+BLL: 21 processos lidos, 16 novos que não estavam no PNCP.
+Analisando os editais de 73 licitações...
+  1/73 Araraquara/SP              COMPENSA
+  2/73 Miguelópolis/SP            COMPENSA
+  3/73 Icém/SP                    COMPENSA
+  4/73 Barretos/SP                COMPENSA
+  5/73 Taiaçu/SP                  COMPENSA
+  6/73 Lençóis Paulista/SP        COMPENSA
+  7/73 Dois Córregos/SP           COMPENSA
+  8/73 Ibitinga/SP                COMPENSA
+  9/73 Votuporanga/SP             COMPENSA
+  10/73 Serrana/SP                 COMPENSA
+  11/73 Araraquara/SP              COMPENSA
+  12/73 Sertãozinho/SP             COMPENSA
+  13/73 Igarapava/SP               COMPENSA
+  14/73 Guatapará/SP               COMPENSA
+  15/73 Passos/MG                  COMPENSA
+  16/73 Santa Rita do Passa Quatro/SP COMPENSA
+  17/73 Delfinópolis/MG            COMPENSA
+  18/73 Jaú/SP                     COMPENSA
+  19/73 Lençóis Paulista/SP        COMPENSA
+  20/73 Passos/MG                  COMPENSA
+  21/73 São Carlos/SP              COMPENSA
+  22/73 Jaú/SP                     COMPENSA
+  23/73 Lençóis Paulista/SP        COMPENSA
+  24/73 São Carlos/SP              COMPENSA
+  25/73 Batatais/SP                COMPENSA
+  26/73 Avanhandava/SP             COMPENSA
+  27/73 Serrana/SP                 AVALIAR
+  28/73 Bom Jesus da Penha/MG      AVALIAR
+  29/73 Arceburgo/MG               AVALIAR
+  30/73 Pirassununga/SP            AVALIAR
+  31/73 Jaci/SP                    AVALIAR
+  32/73 Guaraci/SP                 AVALIAR
+  33/73 Icém/SP                    AVALIAR
+  34/73 Pirassununga/SP            AVALIAR
+  35/73 Lins/SP                    AVALIAR
+  36/73 Votuporanga/SP             AVALIAR
+  37/73 Igarapava/SP               AVALIAR
+  38/73 Brodowski/SP               AVALIAR
+  39/73 Nuporanga/SP               AVALIAR
+  40/73 Mirassolândia/SP           AVALIAR
+  41/73 São Sebastião do Paraíso/MG AVALIAR
+  42/73 Pirassununga/SP            AVALIAR
+  43/73 Delfinópolis/MG            AVALIAR
+  44/73 Muzambinho/MG              AVALIAR
+  45/73 Alpinópolis/MG             AVALIAR
+  46/73 Brejo Alegre/SP            AVALIAR
+  47/73 Brejo Alegre/SP            AVALIAR
+  48/73 Palmeira d'Oeste/SP        AVALIAR
+  49/73 Lençóis Paulista/SP        AVALIAR
+  50/73 Meridiano/SP               AVALIAR
+  51/73 Rio Claro/SP               AVALIAR
+  52/73 Marília/SP                 AVALIAR
+  53/73 Casa Branca/SP             LER EDITAL
+  54/73 Araras/SP                  LER EDITAL
+  55/73 Ituverava/SP               NÃO COMPENSA
+  56/73 Araçatuba/SP               NÃO COMPENSA
+  57/73 Tambaú/SP                  NÃO COMPENSA
+  58/73 Araraquara/SP              COMPENSA
+  59/73 Serra Azul/SP              LER EDITAL
+  60/73 Icém/SP                    AVALIAR
+  61/73 Indiaporã/SP               AVALIAR
+  62/73 Serra Azul/SP              AVALIAR
+  63/73 Pindorama/SP               AVALIAR
+  64/73 Araraquara/SP              COMPENSA
+  65/73 Mococa/SP                  AVALIAR
+   descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DE SERVIÇOS DE ENGENHARIA DESTINA
+  66/73 Guzolândia/SP              COMPENSA
+  67/73 Colina/SP                  AVALIAR
+  68/73 Araraquara/SP              COMPENSA
+  69/73 Araraquara/SP              COMPENSA
+  70/73 Araraquara/SP              COMPENSA
+  71/73 Nova Granada/SP            AVALIAR
+  72/73 Guaraci/SP                 NÃO COMPENSA
+  73/73 Itirapina/SP               AVALIAR
+
+Reanálise concluída: 72 licitações.
