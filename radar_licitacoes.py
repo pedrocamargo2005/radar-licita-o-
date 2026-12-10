@@ -565,8 +565,8 @@ def juntar_bll(achados, caminho, perfil, contagem):
         if res["controle_pncp"] in ja or chave_dup(res["municipio"], res["numero"]) in ja:
             continue
         mun = normalizar(res["municipio"]).split("/")[0]
-        if any(normalizar(a["municipio"]).split("/")[0] == mun and mesmo_objeto(a["objeto"], res["objeto"])
-               for a in achados):
+        if any(a.get("fonte") != "BLL" and normalizar(a["municipio"]).split("/")[0] == mun
+               and mesmo_objeto(a["objeto"], res["objeto"]) for a in achados):
             contagem["BLL já no PNCP"] = contagem.get("BLL já no PNCP", 0) + 1
             continue
         ja.add(res["controle_pncp"])
