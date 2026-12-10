@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar de licitações · Construtora Esquadro</title>
+<meta name="robots" content="noindex">
+<style>
+  :root{
+    --bg:#f6f5f1; --card:#fff; --ink:#1d1f22; --muted:#6b6f76; --line:#e4e2dc;
+    --brand:#1f4e5f; --alta:#1d7a4f; --media:#b7791f; --baixa:#8a8f98; --risk:#b42318;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+  header{background:var(--brand);color:#fff;padding:22px 20px 18px}
+  header h1{margin:0;font-size:22px;letter-spacing:.2px}
+  header p{margin:6px 0 0;opacity:.85;font-size:13.5px}
+  main{max-width:1180px;margin:0 auto;padding:18px 16px 60px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:16px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .stat b{display:block;font-size:24px}
+  .stat span{color:var(--muted);font-size:12.5px}
+  .filtros{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:14px}
+  .filtros label{display:flex;flex-direction:column;font-size:12px;color:var(--muted);gap:4px}
+  .filtros input[type=search]{min-width:220px}
+  input,select{font:inherit;padding:7px 9px;border:1px solid var(--line);border-radius:7px;background:#fff;color:var(--ink)}
+  .chk{flex-direction:row!important;align-items:center;gap:6px!important;padding-bottom:8px}
+  .lista{display:flex;flex-direction:column;gap:10px}
+  .item{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--baixa);border-radius:10px;padding:12px 14px;display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:start}
+  .item.ALTA{border-left-color:var(--alta)} .item.MÉDIA{border-left-color:var(--media)}
+  .nota{font-size:24px;font-weight:700;text-align:center;line-height:1}
+  .nota small{display:block;font-size:10.5px;font-weight:600;color:var(--muted);margin-top:4px;letter-spacing:.4px}
+  .obj{font-weight:600;margin:2px 0 4px}
+  .meta{color:var(--muted);font-size:13px}
+  .tags{margin-top:6px;display:flex;flex-wrap:wrap;gap:5px}
+  .tag{font-size:11.5px;padding:2px 7px;border-radius:20px;background:#eef1f3;color:#33414a}
+  .tag.risk{background:#fdecea;color:var(--risk)} .tag.novo{background:#e6f4ec;color:var(--alta);font-weight:700}
+  .dir{text-align:right;min-width:150px}
+  .valor{font-weight:700;font-size:16px}
+  .enc{font-size:12.5px;color:var(--muted);margin:3px 0 8px}
+  .enc.urg{color:var(--risk);font-weight:600}
+  a.btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;padding:6px 12px;border-radius:7px;font-size:13px}
+  .acoes{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+  a.btn.sec{background:#fff;color:var(--brand);border:1px solid var(--brand)}
+  a.btn.ter{background:none;color:var(--muted);padding:2px 0;font-size:12px;text-decoration:underline}
+  details.docs{border:0;padding:0;margin:8px 0 0;background:none;font-size:12px;text-align:right}
+  details.docs summary{font-weight:500;color:var(--muted)}
+  details.docs a{display:block;color:var(--brand);margin-top:3px;max-width:260px;margin-left:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .vazio{padding:30px;text-align:center;color:var(--muted)}
+  details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-top:20px;font-size:13.5px}
+  summary{cursor:pointer;font-weight:600}
+  @media (max-width:640px){
+    .item{grid-template-columns:48px 1fr}
+    .dir{grid-column:1 / -1;text-align:left;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+    .enc{margin:0}
+    .acoes{flex-direction:row;flex-wrap:wrap;align-items:center}
+    details.docs{text-align:left} details.docs a{margin-left:0}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Radar de licitações · Construtora Esquadro</h1>
+  <p id="sub">Carregando…</p>
+</header>
+<main>
+  <div class="stats" id="stats"></div>
+
+  <div class="filtros">
+    <label>Buscar<input type="search" id="q" placeholder="cidade, órgão, objeto…"></label>
+    <label>Prioridade
+      <select id="prio"><option value="">todas</option><option>ALTA</option><option>MÉDIA</option><option>BAIXA</option></select>
+    </label>
+    <label>Estado<select id="uf"><option value="">todos</option><option>SP</option><option>MG</option></select></label>
+    <label><span>Até <span id="kmv"></span> km</span><input type="range" id="km" min="0" max="300" step="10" value="300"></label>
+    <label>Valor máximo
+      <select id="vmax">
+        <option value="">qualquer</option><option value="80000">até R$ 80 mil (cota ME)</option>
+        <option value="500000">até R$ 500 mil</option><option value="1500000" selected>até R$ 1,5 mi (capital OK)</option>
+      </select>
+    </label>
+    <label>Ordenar
+      <select id="ord"><option value="nota">maior nota</option><option value="enc">encerra primeiro</option><option value="km">mais perto</option><option value="valor">maior valor</option></select>
+    </label>
+    <label class="chk"><input type="checkbox" id="prazo" checked> esconder as que encerram em menos de 2 dias</label>
+  </div>
+
+  <div class="lista" id="lista"></div>
+
+  <details>
+    <summary>Como a nota é calculada</summary>
+    <ul>
+      <li><b>Aderência às CATs</b>: 45 pontos se o serviço é do tipo forte do acervo (cobertura e estrutura metálica, galpão, reforma, construção pequena, pintura e acabamentos); 25 se é instalação ou urbanização leve.</li>
+      <li><b>Distância de Barretos</b> (estrada estimada): 20 até 100 km · 13 até 200 km · 6 até 300 km.</li>
+      <li><b>Valor</b>: 20 entre R$ 15 mil e R$ 500 mil · 8 até R$ 1,5 mi · 0 acima; +8 se cabe na cota exclusiva ME (até R$ 80 mil).</li>
+      <li>Capital social de R$ 150 mil: atende exigência de capital/PL mínimo (até 10% do valor, art. 69, § 4º, Lei 14.133) em licitações de até R$ 1,5 milhão.</li>
+      <li>A cidade é a do órgão: para USP, UNESP, Exército e Secretarias do Estado, confira no edital onde é a obra.</li>
+      <li>Antes de entrar: achar a parcela de maior relevância no edital e comparar com as CATs (o edital só pode exigir até 50% da quantidade, art. 67, § 2º).</li>
+    </ul>
+    <p>Fonte: <a href="https://pncp.gov.br" target="_blank" rel="noopener">PNCP</a>. A busca roda sozinha a cada 24 horas (às 6h). <b>Baixar edital</b> abre o arquivo publicado no PNCP; <b>Ir para a licitação</b> leva à plataforma onde a disputa acontece (BLL, Licitanet, Compras.gov etc.).</p>
+  </details>
+</main>
+
+<script>
+const R$ = v => v > 0 ? v.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0}) : 'valor sigiloso';
+const norm = s => (s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let D = null;
+
+function dias(iso){ return (new Date(iso) - new Date()) / 864e5; }
+function encTxt(iso){
+  const d = new Date(iso); if (isNaN(d)) return '';
+  return d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit',year:'numeric'}) + ' ' + d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+}
+
+function render(){
+  const q = norm(document.getElementById('q').value);
+  const prio = document.getElementById('prio').value;
+  const uf = document.getElementById('uf').value;
+  const km = +document.getElementById('km').value;
+  const vmax = +document.getElementById('vmax').value || Infinity;
+  const ord = document.getElementById('ord').value;
+  const prazo = document.getElementById('prazo').checked;
+  document.getElementById('kmv').textContent = km;
+
+  let it = D.itens.filter(a => dias(a.encerramento_iso) > 0)
+    .filter(a => !prazo || dias(a.encerramento_iso) >= 2)
+    .filter(a => !prio || a.prioridade === prio)
+    .filter(a => !uf || a.municipio.endsWith('/' + uf))
+    .filter(a => a.km_estrada <= km)
+    .filter(a => (a.valor || 0) <= vmax)
+    .filter(a => !q || norm(a.municipio + ' ' + a.orgao + ' ' + a.objeto + ' ' + a.categorias).includes(q));
+
+  const s = {nota:(a,b)=>b.nota-a.nota||a.encerramento_iso.localeCompare(b.encerramento_iso),
+             enc:(a,b)=>a.encerramento_iso.localeCompare(b.encerramento_iso),
+             km:(a,b)=>a.km_estrada-b.km_estrada, valor:(a,b)=>(b.valor||0)-(a.valor||0)}[ord];
+  it.sort(s);
+
+  const el = document.getElementById('lista');
+  if (!it.length){ el.innerHTML = '<div class="vazio">Nenhuma licitação com esses filtros.</div>'; return; }
+  el.innerHTML = it.map(a => {
+    const urg = dias(a.encerramento_iso) < 3;
+    const tags = [];
+    if (a.novo) tags.push('<span class="tag novo">NOVA</span>');
+    tags.push(`<span class="tag">${esc(a.modalidade)} ${esc(a.numero)}</span>`);
+    (a.categorias||'').split('; ').filter(Boolean).forEach(c => tags.push(`<span class="tag">${esc(c)}</span>`));
+    (a.alertas||'').split('; ').filter(Boolean).filter(x=>!/ENCERRA/.test(x))
+      .forEach(x => tags.push(`<span class="tag ${/capital|grande|sigiloso|baixo/.test(x)?'risk':''}">${esc(x)}</span>`));
+    return `<article class="item ${esc(a.prioridade)}">
+      <div class="nota">${a.nota}<small>${esc(a.prioridade)}</small></div>
+      <div>
+        <div class="meta"><b>${esc(a.municipio)}</b> · ${a.km_estrada} km · ${esc(a.orgao)}</div>
+        <div class="obj">${esc(a.objeto)}</div>
+        <div class="tags">${tags.join('')}</div>
+      </div>
+      <div class="dir">
+        <div class="valor">${R$(a.valor)}</div>
+        <div class="enc ${urg?'urg':''}">encerra ${encTxt(a.encerramento_iso)}</div>
+        <div class="acoes">
+          ${a.edital ? `<a class="btn" href="${esc(a.edital)}" target="_blank" rel="noopener">📄 Baixar edital</a>` : ''}
+          ${a.link_sistema ? `<a class="btn sec" href="${esc(a.link_sistema)}" target="_blank" rel="noopener">➜ Ir para a licitação</a>` : ''}
+          <a class="btn ter" href="${esc(a.link_pncp)}" target="_blank" rel="noopener">Ver no PNCP</a>
+        </div>
+        ${(a.documentos||[]).length > 1 ? `<details class="docs"><summary>${a.documentos.length} documentos</summary>${a.documentos.map(d=>`<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.titulo)}</a>`).join('')}</details>` : ''}
+      </div>
+    </article>`;
+  }).join('');
+}
+
+fetch('dados/radar.json', {cache:'no-store'}).then(r => r.json()).then(d => {
+  D = d;
+  const abertos = d.itens.filter(a => dias(a.encerramento_iso) > 0);
+  const capOk = abertos.filter(a => (a.valor||0) <= d.teto_capital);
+  document.getElementById('sub').textContent =
+    `Atualizado em ${d.atualizado} · licitações com proposta aberta em ${d.ufs.join(' e ')} a até ${d.raio_km} km de Barretos · fonte: PNCP`;
+  document.getElementById('stats').innerHTML = [
+    [d.analisadas.toLocaleString('pt-BR'), 'licitações abertas analisadas'],
+    [abertos.length, 'combinam com o acervo'],
+    [capOk.filter(a=>a.prioridade==='ALTA').length, 'prioridade alta (capital OK)'],
+    [abertos.filter(a=>a.novo).length, 'novas desde a última busca'],
+  ].map(([n,t]) => `<div class="stat"><b>${n}</b><span>${t}</span></div>`).join('');
+  ['q','prio','uf','km','vmax','ord','prazo'].forEach(id => document.getElementById(id).addEventListener('input', render));
+  render();
+}).catch(() => { document.getElementById('sub').textContent = 'Não consegui carregar os dados (dados/radar.json).'; });
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+name: Radar de licitações
+
+on:
+  schedule:
+    - cron: "17 9 * * *"     # todo dia, 06:17 de Brasília (a cada 24 h)
+  workflow_dispatch:          # botão "Run workflow" para rodar na hora
+
+permissions:
+  contents: write
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Buscar licitações no PNCP
+        run: python radar_licitacoes.py --saida docs/dados
+      - name: Publicar no site
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add docs/dados
+          git commit -m "Radar $(TZ=America/Sao_Paulo date +'%d/%m/%Y %H:%M')" || echo "nada mudou"
+          git push
