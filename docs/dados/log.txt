@@ -12,62 +12,62 @@ Multiple definitions in dictionary at byte 0x20b937 for key /PageMode
 Radar de licitações - Construtora Esquadro
 Analisando os editais de 64 licitações...
   1/64 Pitangueiras/SP            COMPENSA
-  2/64 Araraquara/SP              COMPENSA
-  3/64 Miguelópolis/SP            COMPENSA
-  4/64 Icém/SP                    COMPENSA
-  5/64 Lençóis Paulista/SP        COMPENSA
-  6/64 Dois Córregos/SP           COMPENSA
-  7/64 Ibitinga/SP                COMPENSA
-  8/64 Votuporanga/SP             COMPENSA
-  9/64 Serrana/SP                 COMPENSA
-  10/64 Araraquara/SP              COMPENSA
-  11/64 Sertãozinho/SP             COMPENSA
-  12/64 Jaú/SP                     COMPENSA
-  13/64 Lençóis Paulista/SP        COMPENSA
-  14/64 Passos/MG                  COMPENSA
-  15/64 Lençóis Paulista/SP        COMPENSA
-  16/64 Brejo Alegre/SP            COMPENSA
-  17/64 Brejo Alegre/SP            COMPENSA
-  18/64 Guariba/SP                 COMPENSA
-  19/64 Serrana/SP                 AVALIAR
-  20/64 Barretos/SP                COMPENSA
-  21/64 Taiaçu/SP                  COMPENSA
-  22/64 Bom Jesus da Penha/MG      AVALIAR
-  23/64 Arceburgo/MG               AVALIAR
-  24/64 Pirassununga/SP            AVALIAR
-  25/64 Franca/SP                  COMPENSA
-  26/64 Jaci/SP                    AVALIAR
-  27/64 Igarapava/SP               COMPENSA
-  28/64 Guatapará/SP               COMPENSA
-  29/64 Pindorama/SP               AVALIAR
-  30/64 Guaraci/SP                 COMPENSA
-  31/64 Icém/SP                    AVALIAR
-  32/64 Santa Rosa de Viterbo/SP   AVALIAR
-  33/64 Cássia/MG                  COMPENSA
-  34/64 Passos/MG                  COMPENSA
-  35/64 Santa Rita do Passa Quatro/SP COMPENSA
-  36/64 Delfinópolis/MG            COMPENSA
-  37/64 Pirassununga/SP            AVALIAR
-  38/64 Lins/SP                    AVALIAR
-  39/64 São Carlos/SP              COMPENSA
-  40/64 Jaú/SP                     COMPENSA
-  41/64 São Carlos/SP              COMPENSA
-  42/64 Votuporanga/SP             AVALIAR
-  43/64 Igarapava/SP               AVALIAR
-  44/64 Brodowski/SP               AVALIAR
-  45/64 Batatais/SP                COMPENSA
-  46/64 Nuporanga/SP               AVALIAR
-  47/64 Mirassolândia/SP           AVALIAR
-  48/64 São Sebastião do Paraíso/MG AVALIAR
-  49/64 Monte Carmelo/MG           AVALIAR
-  50/64 Pirassununga/SP            AVALIAR
-  51/64 Avanhandava/SP             COMPENSA
-  52/64 Delfinópolis/MG            AVALIAR
-  53/64 Muzambinho/MG              AVALIAR
-  54/64 Alpinópolis/MG             AVALIAR
-  55/64 Palmeira d'Oeste/SP        AVALIAR
-  56/64 Lençóis Paulista/SP        COMPENSA
-  57/64 Meridiano/SP               COMPENSA
+  2/64 Guariba/SP                 COMPENSA
+  3/64 Araraquara/SP              COMPENSA
+  4/64 Miguelópolis/SP            COMPENSA
+  5/64 Icém/SP                    COMPENSA
+  6/64 Barretos/SP                COMPENSA
+  7/64 Taiaçu/SP                  COMPENSA
+  8/64 Lençóis Paulista/SP        COMPENSA
+  9/64 Dois Córregos/SP           COMPENSA
+  10/64 Franca/SP                  COMPENSA
+  11/64 Ibitinga/SP                COMPENSA
+  12/64 Votuporanga/SP             COMPENSA
+  13/64 Serrana/SP                 COMPENSA
+  14/64 Araraquara/SP              COMPENSA
+  15/64 Sertãozinho/SP             COMPENSA
+  16/64 Igarapava/SP               COMPENSA
+  17/64 Guatapará/SP               COMPENSA
+  18/64 Guaraci/SP                 AVALIAR
+  19/64 Cássia/MG                  COMPENSA
+  20/64 Passos/MG                  COMPENSA
+  21/64 Santa Rita do Passa Quatro/SP COMPENSA
+  22/64 Delfinópolis/MG            COMPENSA
+  23/64 Jaú/SP                     COMPENSA
+  24/64 Lençóis Paulista/SP        COMPENSA
+  25/64 Passos/MG                  COMPENSA
+  26/64 São Carlos/SP              COMPENSA
+  27/64 Jaú/SP                     COMPENSA
+  28/64 Lençóis Paulista/SP        COMPENSA
+  29/64 São Carlos/SP              COMPENSA
+  30/64 Batatais/SP                COMPENSA
+  31/64 Avanhandava/SP             COMPENSA
+  32/64 Brejo Alegre/SP            AVALIAR
+  33/64 Brejo Alegre/SP            AVALIAR
+  34/64 Lençóis Paulista/SP        AVALIAR
+  35/64 Meridiano/SP               AVALIAR
+  36/64 Serrana/SP                 AVALIAR
+  37/64 Bom Jesus da Penha/MG      AVALIAR
+  38/64 Arceburgo/MG               AVALIAR
+  39/64 Pirassununga/SP            AVALIAR
+  40/64 Jaci/SP                    AVALIAR
+  41/64 Pindorama/SP               AVALIAR
+  42/64 Icém/SP                    AVALIAR
+  43/64 Santa Rosa de Viterbo/SP   AVALIAR
+  44/64 Pirassununga/SP            AVALIAR
+  45/64 Lins/SP                    AVALIAR
+  46/64 Votuporanga/SP             AVALIAR
+  47/64 Igarapava/SP               AVALIAR
+  48/64 Brodowski/SP               AVALIAR
+  49/64 Nuporanga/SP               AVALIAR
+  50/64 Mirassolândia/SP           AVALIAR
+  51/64 São Sebastião do Paraíso/MG AVALIAR
+  52/64 Monte Carmelo/MG           AVALIAR
+  53/64 Pirassununga/SP            AVALIAR
+  54/64 Delfinópolis/MG            AVALIAR
+  55/64 Muzambinho/MG              AVALIAR
+  56/64 Alpinópolis/MG             AVALIAR
+  57/64 Palmeira d'Oeste/SP        AVALIAR
   58/64 Rio Claro/SP               AVALIAR
   59/64 Marília/SP                 AVALIAR
   60/64 Casa Branca/SP             LER EDITAL
