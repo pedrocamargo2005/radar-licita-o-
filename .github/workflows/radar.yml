@@ -2,27 +2,42 @@ name: Radar de licitações
 
 on:
   schedule:
-    - cron: "17 9 * * *"     # todo dia, 06:17 de Brasília (a cada 24 h)
-  workflow_dispatch:          # botão "Run workflow" para rodar na hora
+    - cron: "17 9 * * *"     # todo dia, 06:17 de Brasília (a cada 24 h): busca + análise dos editais
+  workflow_dispatch:          # botão "Run workflow": busca completa na hora
+  push:                       # mudou o robô ou o perfil: só refaz a análise dos editais já encontrados
+    branches: [main]
+    paths: ["radar_licitacoes.py", "analise_edital.py", "perfil.json"]
 
 permissions:
   contents: write
 
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Buscar licitações no PNCP
-        run: python radar_licitacoes.py --saida docs/dados
+      - name: Instalar leitor de PDF
+        run: pip install pypdf
+      - name: Busca completa + análise dos editais
+        if: github.event_name != 'push'
+        run: python radar_licitacoes.py --saida docs/dados 2>&1 | tee docs/dados/log.txt
+      - name: Reanálise dos editais
+        if: github.event_name == 'push'
+        run: python radar_licitacoes.py --saida docs/dados --reanalisar 2>&1 | tee docs/dados/log.txt
       - name: Publicar no site
+        if: always()
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
           git add docs/dados
           git commit -m "Radar $(TZ=America/Sao_Paulo date +'%d/%m/%Y %H:%M')" || echo "nada mudou"
+          git pull --rebase -q origin main || true
           git push

@@ -46,6 +46,17 @@
   details.docs{border:0;padding:0;margin:8px 0 0;background:none;font-size:12px;text-align:right}
   details.docs summary{font-weight:500;color:var(--muted)}
   details.docs a{display:block;color:var(--brand);margin-top:3px;max-width:260px;margin-left:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .ver{font-size:12px;font-weight:700;padding:2px 9px;border-radius:20px}
+  .ver.v-ok{background:#e6f4ec;color:#1d7a4f} .ver.v-av{background:#fff4e0;color:#9a5b00}
+  .ver.v-ler{background:#eef1f3;color:#33414a} .ver.v-no{background:#fdecea;color:#b42318}
+  .item.v-no{opacity:.72}
+  .resumo{margin-top:8px;font-size:13px;color:#4a4f56}
+  details.analise{border:0;background:#f8f8f6;border-radius:8px;padding:6px 10px;margin:8px 0 0;font-size:13px}
+  details.analise summary{font-weight:600;color:var(--brand)}
+  details.analise ul{list-style:none;padding:0;margin:8px 0}
+  details.analise li{display:grid;grid-template-columns:22px 1fr;gap:4px;margin:0 0 8px}
+  details.analise q{display:block;margin-top:3px;font-size:11.5px;color:var(--muted);font-style:italic;quotes:"“" "”"}
+  .lidos{font-size:11.5px;color:var(--muted);margin-top:4px}
   .vazio{padding:30px;text-align:center;color:var(--muted)}
   details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-top:20px;font-size:13.5px}
   summary{cursor:pointer;font-weight:600}
@@ -68,8 +79,11 @@
 
   <div class="filtros">
     <label>Buscar<input type="search" id="q" placeholder="cidade, órgão, objeto…"></label>
-    <label>Prioridade
-      <select id="prio"><option value="">todas</option><option>ALTA</option><option>MÉDIA</option><option>BAIXA</option></select>
+    <label>Compensa?
+      <select id="ver">
+        <option value="ok">compensa + avaliar</option><option value="COMPENSA">só as que compensam</option>
+        <option value="">todas (inclui não compensa)</option><option value="NÃO COMPENSA">só as que não compensam</option>
+      </select>
     </label>
     <label>Estado<select id="uf"><option value="">todos</option><option>SP</option><option>MG</option></select></label>
     <label><span>Até <span id="kmv"></span> km</span><input type="range" id="km" min="0" max="300" step="10" value="300"></label>
@@ -80,7 +94,7 @@
       </select>
     </label>
     <label>Ordenar
-      <select id="ord"><option value="nota">maior nota</option><option value="enc">encerra primeiro</option><option value="km">mais perto</option><option value="valor">maior valor</option></select>
+      <select id="ord"><option value="melhor">melhor oportunidade</option><option value="nota">maior nota</option><option value="enc">encerra primeiro</option><option value="km">mais perto</option><option value="valor">maior valor</option></select>
     </label>
     <label class="chk"><input type="checkbox" id="prazo" checked> esconder as que encerram em menos de 2 dias</label>
   </div>
@@ -88,7 +102,18 @@
   <div class="lista" id="lista"></div>
 
   <details>
-    <summary>Como a nota é calculada</summary>
+    <summary>Como funciona a análise e a nota</summary>
+    <p><b>Compensa?</b> O robô baixa o edital e o termo de referência de cada licitação no PNCP, lê o texto e confere:</p>
+    <ul>
+      <li>registro de preços: <b>descartado</b>, a empresa não participa;</li>
+      <li>capital social ou patrimônio líquido mínimo exigido × R$ 150 mil da empresa;</li>
+      <li>índices contábeis exigidos × balanço 2025 (LG, LC e SG ≈ 75; endividamento ≈ 0,01);</li>
+      <li>parcelas de maior relevância (quantidades) × soma das CATs do Eng. Murilo;</li>
+      <li>certidão de acervo operacional (CAO), profissional de outra modalidade, visita técnica obrigatória, garantia de proposta;</li>
+      <li>prazo de execução × ritmo da equipe (≈ R$ 150 mil/mês) e distância × tamanho da obra; sessão presencial longe.</li>
+    </ul>
+    <p>❌ <b>Não compensa</b>: algo impede a habilitação (capital, índice ou quantidade das CATs). ⚠️ <b>Avaliar</b>: dá para entrar, mas há custo ou risco a pesar, ou um ponto que a leitura automática não resolveu. 📄 <b>Ler edital</b>: o arquivo não pôde ser lido (escaneado, RAR ou fora do PNCP). ✅ <b>Compensa</b>: nada encontrado contra.</p>
+    <p><b>Nota (0 a 100)</b>:</p>
     <ul>
       <li><b>Aderência às CATs</b>: 45 pontos se o serviço é do tipo forte do acervo (cobertura e estrutura metálica, galpão, reforma, construção pequena, pintura e acabamentos); 25 se é instalação ou urbanização leve.</li>
       <li><b>Distância de Barretos</b> (estrada estimada): 20 até 100 km · 13 até 200 km · 6 até 300 km.</li>
@@ -97,7 +122,7 @@
       <li>A cidade é a do órgão: para USP, UNESP, Exército e Secretarias do Estado, confira no edital onde é a obra.</li>
       <li>Antes de entrar: achar a parcela de maior relevância no edital e comparar com as CATs (o edital só pode exigir até 50% da quantidade, art. 67, § 2º).</li>
     </ul>
-    <p>Fonte: <a href="https://pncp.gov.br" target="_blank" rel="noopener">PNCP</a>. A busca roda sozinha a cada 24 horas (às 6h). <b>Baixar edital</b> abre o arquivo publicado no PNCP; <b>Ir para a licitação</b> leva à plataforma onde a disputa acontece (BLL, Licitanet, Compras.gov etc.).</p>
+    <p>Fonte: <a href="https://pncp.gov.br" target="_blank" rel="noopener">PNCP</a>. A busca e a análise rodam sozinhas a cada 24 horas (às 6h). <b>Baixar edital</b> abre o arquivo publicado no PNCP; <b>Ir para a licitação</b> leva à plataforma onde a disputa acontece (BLL, Licitanet, Compras.gov etc.).</p>
   </details>
 </main>
 
@@ -107,6 +132,20 @@ const norm = s => (s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let D = null;
 
+const ORD = {'COMPENSA':0,'AVALIAR':1,'LER EDITAL':2,'NÃO COMPENSA':3};
+const VER = {'COMPENSA':['v-ok','✅ Compensa'],'AVALIAR':['v-av','⚠️ Avaliar'],'LER EDITAL':['v-ler','📄 Ler edital'],'NÃO COMPENSA':['v-no','❌ Não compensa']};
+const ICO = {bloqueio:'❌',alerta:'⚠️',conferir:'❓',ok:'✅',info:'ℹ️'};
+const veredito = a => (a.analise && a.analise.veredito) || 'LER EDITAL';
+function blocoAnalise(a){
+  const an = a.analise; if (!an || !(an.pontos||[]).length) return '';
+  const resumo = an.pontos.filter(p => ['bloqueio','alerta','conferir'].includes(p.nivel)).slice(0,2).map(p => ICO[p.nivel]+' '+esc(p.texto)).join('<br>');
+  const lidos = (an.lidos||[]).length ? `<div class="lidos">Documentos lidos: ${an.lidos.map(esc).join(' · ')}</div>` : '';
+  return `${resumo ? `<div class="resumo">${resumo}</div>` : ''}
+    <details class="analise"><summary>Análise do edital (${an.pontos.length} pontos)</summary>
+      <ul>${an.pontos.map(p => `<li class="p-${p.nivel}"><span>${ICO[p.nivel]||''}</span><div>${esc(p.texto)}${p.trecho ? `<q>${esc(p.trecho)}</q>` : ''}</div></li>`).join('')}</ul>
+      ${lidos}<div class="lidos">Leitura automática: confira no edital antes de decidir.</div>
+    </details>`;
+}
 function dias(iso){ return (new Date(iso) - new Date()) / 864e5; }
 function encTxt(iso){
   const d = new Date(iso); if (isNaN(d)) return '';
@@ -115,7 +154,7 @@ function encTxt(iso){
 
 function render(){
   const q = norm(document.getElementById('q').value);
-  const prio = document.getElementById('prio').value;
+  const ver = document.getElementById('ver').value;
   const uf = document.getElementById('uf').value;
   const km = +document.getElementById('km').value;
   const vmax = +document.getElementById('vmax').value || Infinity;
@@ -125,13 +164,14 @@ function render(){
 
   let it = D.itens.filter(a => dias(a.encerramento_iso) > 0)
     .filter(a => !prazo || dias(a.encerramento_iso) >= 2)
-    .filter(a => !prio || a.prioridade === prio)
+    .filter(a => !ver || (ver === 'ok' ? veredito(a) !== 'NÃO COMPENSA' : veredito(a) === ver))
     .filter(a => !uf || a.municipio.endsWith('/' + uf))
     .filter(a => a.km_estrada <= km)
     .filter(a => (a.valor || 0) <= vmax)
     .filter(a => !q || norm(a.municipio + ' ' + a.orgao + ' ' + a.objeto + ' ' + a.categorias).includes(q));
 
-  const s = {nota:(a,b)=>b.nota-a.nota||a.encerramento_iso.localeCompare(b.encerramento_iso),
+  const s = {melhor:(a,b)=>(ORD[veredito(a)]-ORD[veredito(b)])||b.nota-a.nota||a.encerramento_iso.localeCompare(b.encerramento_iso),
+             nota:(a,b)=>b.nota-a.nota||a.encerramento_iso.localeCompare(b.encerramento_iso),
              enc:(a,b)=>a.encerramento_iso.localeCompare(b.encerramento_iso),
              km:(a,b)=>a.km_estrada-b.km_estrada, valor:(a,b)=>(b.valor||0)-(a.valor||0)}[ord];
   it.sort(s);
@@ -146,12 +186,13 @@ function render(){
     (a.categorias||'').split('; ').filter(Boolean).forEach(c => tags.push(`<span class="tag">${esc(c)}</span>`));
     (a.alertas||'').split('; ').filter(Boolean).filter(x=>!/ENCERRA/.test(x))
       .forEach(x => tags.push(`<span class="tag ${/capital|grande|sigiloso|baixo/.test(x)?'risk':''}">${esc(x)}</span>`));
-    return `<article class="item ${esc(a.prioridade)}">
+    return `<article class="item ${esc(a.prioridade)} ${VER[veredito(a)][0]}">
       <div class="nota">${a.nota}<small>${esc(a.prioridade)}</small></div>
       <div>
         <div class="meta"><b>${esc(a.municipio)}</b> · ${a.km_estrada} km · ${esc(a.orgao)}</div>
         <div class="obj">${esc(a.objeto)}</div>
-        <div class="tags">${tags.join('')}</div>
+        <div class="tags"><span class="ver ${VER[veredito(a)][0]}">${VER[veredito(a)][1]}</span>${tags.join('')}</div>
+        ${blocoAnalise(a)}
       </div>
       <div class="dir">
         <div class="valor">${R$(a.valor)}</div>
@@ -175,11 +216,13 @@ fetch('dados/radar.json', {cache:'no-store'}).then(r => r.json()).then(d => {
     `Atualizado em ${d.atualizado} · licitações com proposta aberta em ${d.ufs.join(' e ')} a até ${d.raio_km} km de Barretos · fonte: PNCP`;
   document.getElementById('stats').innerHTML = [
     [d.analisadas.toLocaleString('pt-BR'), 'licitações abertas analisadas'],
-    [abertos.length, 'combinam com o acervo'],
-    [capOk.filter(a=>a.prioridade==='ALTA').length, 'prioridade alta (capital OK)'],
+    [abertos.length, 'combinam com o acervo (sem registro de preços)'],
+    [abertos.filter(a=>veredito(a)==='COMPENSA').length, '✅ compensam'],
+    [abertos.filter(a=>veredito(a)==='AVALIAR').length, '⚠️ para avaliar'],
+    [abertos.filter(a=>veredito(a)==='NÃO COMPENSA').length, '❌ não compensam'],
     [abertos.filter(a=>a.novo).length, 'novas desde a última busca'],
   ].map(([n,t]) => `<div class="stat"><b>${n}</b><span>${t}</span></div>`).join('');
-  ['q','prio','uf','km','vmax','ord','prazo'].forEach(id => document.getElementById(id).addEventListener('input', render));
+  ['q','ver','uf','km','vmax','ord','prazo'].forEach(id => document.getElementById(id).addEventListener('input', render));
   render();
 }).catch(() => { document.getElementById('sub').textContent = 'Não consegui carregar os dados (dados/radar.json).'; });
 </script>

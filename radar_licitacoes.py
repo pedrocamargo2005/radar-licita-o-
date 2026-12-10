@@ -36,6 +36,8 @@ import urllib.parse
 import urllib.request
 
 PASTA = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, PASTA)
+import analise_edital  # noqa: E402
 API = "https://pncp.gov.br/api/consulta/v1/contratacoes/proposta"
 MODALIDADES = {4: "Concorrência eletrônica", 5: "Concorrência presencial",
                6: "Pregão eletrônico", 7: "Pregão presencial", 8: "Dispensa"}
@@ -204,6 +206,10 @@ def analisar(reg, perfil, municipios):
     if estrada > perfil["raio_km"]:
         return None, "fora do raio"
 
+    if perfil.get("excluir_registro_de_precos") and (reg.get("srp") or "registro de preco" in
+                                                      normalizar(reg.get("objetoCompra", ""))):
+        return None, "registro de preços"
+
     texto = normalizar(f'{reg.get("objetoCompra", "")} {reg.get("informacaoComplementar", "")}')
     objeto = normalizar(reg.get("objetoCompra", ""))
 
@@ -291,91 +297,176 @@ def analisar(reg, perfil, municipios):
 
 
 # ------------------------------------------------------------------- saídas
+ORDEM_VEREDITO = {"COMPENSA": 0, "AVALIAR": 1, "LER EDITAL": 2, "NÃO COMPENSA": 3}
+ICONE = {"bloqueio": "❌", "alerta": "⚠️", "conferir": "❓", "ok": "✅", "info": "ℹ️"}
+
+
+def consulta_compra(controle):
+    """Dados atualizados de uma licitação (inclui o campo srp = registro de preços)."""
+    try:
+        cnpj, _, resto = controle.split("-")
+        seq, ano = resto.split("/")
+        url = f"https://pncp.gov.br/api/consulta/v1/orgaos/{cnpj}/compras/{ano}/{int(seq)}"
+        req = urllib.request.Request(url, headers={"Accept": "application/json",
+                                                   "User-Agent": "radar-licitacoes-esquadro/1.0"})
+        for t in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    return json.loads(r.read() or b"{}")
+            except urllib.error.HTTPError as e:
+                if e.code == 404:
+                    return None
+                time.sleep(20 if e.code == 429 else 5)
+            except Exception:
+                time.sleep(5)
+    except ValueError:
+        pass
+    return None
+
+
+def analisar_editais(achados, perfil, saida, forcar=False):
+    """Lê o edital de cada licitação e decide se compensa. Reaproveita a análise anterior
+    quando os documentos não mudaram. Tira da lista o que for registro de preços."""
+    cache = {}
+    anterior = os.path.join(saida, "radar.json")
+    if os.path.exists(anterior) and not forcar:
+        try:
+            with open(anterior, encoding="utf-8") as f:
+                for it in json.load(f).get("itens", []):
+                    if it.get("analise"):
+                        cache[it["controle_pncp"]] = (len(it.get("documentos") or []), it["analise"])
+        except (ValueError, OSError):
+            pass
+    print(f"Analisando os editais de {len(achados)} licitações...")
+    ficam = []
+    for n, a in enumerate(achados, 1):
+        c = cache.get(a["controle_pncp"])
+        if c and c[0] == len(a.get("documentos") or []):
+            an = c[1]
+        else:
+            try:
+                an = analise_edital.analisar_item(a, perfil)
+            except Exception as e:  # um edital ruim não derruba a rodada
+                print(f"   aviso: análise de {a['controle_pncp']} falhou: {e}")
+                an = {"veredito": "LER EDITAL", "srp_texto": False, "lidos": [],
+                      "pontos": [{"nivel": "conferir", "texto": "A análise automática falhou; ler o edital.",
+                                  "trecho": ""}]}
+            print(f"  {n}/{len(achados)} {a['municipio']:<26} {an['veredito']}")
+        if an.get("srp_texto") and perfil.get("excluir_registro_de_precos"):
+            print(f"   descartado (registro de preços no edital): {a['objeto'][:70]}")
+            continue
+        a["analise"] = an
+        ficam.append(a)
+    return ficam
+
+
+def ordenar(achados):
+    achados.sort(key=lambda a: (ORDEM_VEREDITO.get((a.get("analise") or {}).get("veredito"), 2),
+                                -a["nota"], a.get("encerramento_iso") or ""))
+
+
+# ------------------------------------------------------------------- saídas
 def gravar(achados, perfil, saida, novos, contagem, total_bruto):
     os.makedirs(saida, exist_ok=True)
     hoje = dt.datetime.now().strftime("%d/%m/%Y %H:%M")
 
     with open(os.path.join(saida, "radar.csv"), "w", newline="", encoding="utf-8-sig") as f:
-        campos = ["novo", "prioridade", "nota", "municipio", "km_estrada", "orgao", "modalidade", "numero",
-                  "objeto", "valor", "capital", "categorias", "abertura", "encerramento", "alertas",
-                  "link_pncp", "link_sistema", "controle_pncp"]
+        campos = ["novo", "veredito", "prioridade", "nota", "municipio", "km_estrada", "orgao", "modalidade",
+                  "numero", "objeto", "valor", "encerramento", "motivos", "edital", "link_sistema", "link_pncp",
+                  "controle_pncp"]
         w = csv.DictWriter(f, fieldnames=campos, delimiter=";", extrasaction="ignore")
         w.writeheader()
         for a in achados:
+            an = a.get("analise") or {}
             w.writerow({**a, "novo": "NOVO" if a["controle_pncp"] in novos else "",
+                        "veredito": an.get("veredito", ""),
+                        "motivos": " | ".join(p["texto"] for p in an.get("pontos", [])
+                                              if p["nivel"] in ("bloqueio", "alerta", "conferir")),
                         "valor": f'{a["valor"]:.2f}'.replace(".", ",")})
 
     def celula(s):
         return str(s).replace("|", "/").replace("\n", " ")
 
     teto = perfil["capital_social"] / perfil["pct_capital_exigivel"]
-    L = []
-    L.append("---")
-    L.append("tipo: nota")
-    L.append('projeto: "[[Licitações]]"')
-    L.append(f"atualizado: {dt.date.today().isoformat()}")
-    L.append("tags: [licitacao, radar]")
-    L.append("---")
+    L = ["---", "tipo: nota", 'projeto: "[[Licitações]]"', f"atualizado: {dt.date.today().isoformat()}",
+         "tags: [licitacao, radar]", "---", "", "# Radar de licitações", "",
+         f"Rodado em **{hoje}** · fonte: PNCP · propostas abertas em {', '.join(perfil['ufs'])} a até "
+         f"**{perfil['raio_km']} km de Barretos** · sem registro de preços · cada edital foi lido e analisado.", ""]
+    cont = {}
+    for a in achados:
+        v = (a.get("analise") or {}).get("veredito", "LER EDITAL")
+        cont[v] = cont.get(v, 0) + 1
+    L.append(f"> [!info] {len(achados)} licitações · ✅ {cont.get('COMPENSA', 0)} compensam · "
+             f"⚠️ {cont.get('AVALIAR', 0)} para avaliar · 📄 {cont.get('LER EDITAL', 0)} sem leitura automática · "
+             f"❌ {cont.get('NÃO COMPENSA', 0)} não compensam")
+    L.append(f"> {total_bruto} licitações abertas analisadas · {contagem.get('registro de preços', 0)} registros de "
+             f"preços descartados · {contagem.get('fora do raio', 0)} fora do raio.")
     L.append("")
-    L.append("# Radar de licitações")
-    L.append("")
-    L.append(f"Rodado em **{hoje}** · fonte: PNCP · licitações com proposta aberta em {', '.join(perfil['ufs'])} "
-             f"a até **{perfil['raio_km']} km de Barretos** (estrada estimada) · "
-             f"capital social {reais(perfil['capital_social'])} → atende exigência de capital até **{reais(teto)}**.")
-    L.append("")
-    L.append(f"> [!info] {len(achados)} oportunidades · {len(novos)} novas desde a última rodada")
-    L.append(f"> Analisadas {total_bruto} licitações abertas: {contagem.get('fora do raio', 0)} fora do raio, "
-             f"{contagem.get('não é obra', 0) + contagem.get('sem categoria', 0)} não são obra do nosso tipo, "
-             f"{contagem.get('fora do acervo', 0)} são obra fora do acervo (asfalto, rede, ponte etc.).")
-    L.append("")
-    for prio in ("ALTA", "MÉDIA", "BAIXA"):
-        grupo = [a for a in achados if a["prioridade"] == prio]
+    for ver, titulo in (("COMPENSA", "✅ Compensa"), ("AVALIAR", "⚠️ Avaliar"),
+                        ("LER EDITAL", "📄 Ler o edital (sem leitura automática)"), ("NÃO COMPENSA", "❌ Não compensa")):
+        grupo = [a for a in achados if (a.get("analise") or {}).get("veredito", "LER EDITAL") == ver]
         if not grupo:
             continue
-        L.append(f"## Prioridade {prio.lower()} ({len(grupo)})")
-        L.append("")
-        L.append("| | Nota | Município | km | Objeto | Valor estimado | Encerra | Alertas | Edital |")
-        L.append("|---|---|---|---|---|---|---|---|---|")
+        L += [f"## {titulo} ({len(grupo)})", "",
+              "| | Nota | Município | km | Objeto | Valor | Encerra | Motivos | Links |",
+              "|---|---|---|---|---|---|---|---|---|"]
         for a in grupo:
-            obj = a["objeto"][:160] + ("…" if len(a["objeto"]) > 160 else "")
-            marca = "🆕" if a["controle_pncp"] in novos else ""
-            L.append(f"| {marca} | {a['nota']} | {celula(a['municipio'])} | {a['km_estrada']} | "
-                     f"**{celula(a['orgao'])}** · {celula(a['modalidade'])} {celula(a['numero'])} · {celula(obj)} | "
-                     f"{reais(a['valor'])} | {a['encerramento']} | {celula(a['alertas'])} | "
-                     f"[PNCP]({a['link_pncp']})"
-                     + (f" · [edital]({a['edital']})" if a.get("edital") else "")
-                     + (f" · [plataforma]({a['link_sistema']})" if a.get("link_sistema") else "") + " |")
+            an = a.get("analise") or {}
+            mot = "; ".join(ICONE[p["nivel"]] + " " + p["texto"] for p in an.get("pontos", [])
+                            if p["nivel"] in ("bloqueio", "alerta", "conferir"))[:400] or "—"
+            obj = a["objeto"][:140] + ("…" if len(a["objeto"]) > 140 else "")
+            links = f"[PNCP]({a['link_pncp']})" + (f" · [edital]({a['edital']})" if a.get("edital") else "") + \
+                    (f" · [plataforma]({a['link_sistema']})" if a.get("link_sistema") else "")
+            L.append(f"| {'🆕' if a['controle_pncp'] in novos else ''} | {a['nota']} | {celula(a['municipio'])} | "
+                     f"{a['km_estrada']} | **{celula(a['orgao'])}** · {celula(obj)} | {reais(a['valor'])} | "
+                     f"{data_br(a.get('encerramento_iso'))} | {celula(mot)} | {links} |")
         L.append("")
-    L.append("## Como ler a nota")
-    L.append("- **Aderência às CATs** (45 se o serviço é do tipo forte do acervo: cobertura/galpão, reforma, "
-             "construção pequena, pintura e acabamentos; 25 se é instalação ou urbanização leve)")
-    L.append("- **Distância** (20 até 100 km · 13 até 200 km · 6 até 300 km)")
-    L.append(f"- **Valor** (20 entre {reais(perfil['valor_min'])} e {reais(perfil['valor_ideal_max'])} · "
-             f"8 até {reais(teto)} · 0 acima) + 8 se cabe na cota exclusiva ME (até R$ 80 mil)")
-    L.append("")
-    L.append("## Antes de entrar em qualquer uma")
-    L.append("1. Abrir o edital e achar a **parcela de maior relevância** e a quantidade exigida.")
-    L.append("2. Comparar com [[Acervo técnico - CATs]]: o edital só pode pedir até **50%** da quantidade "
-             "da parcela (art. 67, § 2º); a soma das CATs tem de chegar lá.")
-    L.append("3. Ver se pede **capital/PL mínimo** ou índices (art. 69) e se é **exclusiva ME/EPP**.")
-    L.append("4. Gostou? Criar a nota do certame com o [[Modelo - Certame]] e seguir o [[Checklist de habilitação]].")
-    L.append("")
+    L += ["## Como é feita a análise",
+          "O robô baixa o edital (e o termo de referência) do PNCP, lê o texto e confere: registro de preços "
+          "(descarta), capital/PL mínimo × R$ 150 mil, índices × balanço 2025, parcelas de maior relevância × soma das "
+          "[[Acervo técnico - CATs|CATs]], CAO, profissional de outra modalidade, visita técnica obrigatória, garantia "
+          "de proposta, prazo × ritmo da equipe e distância × tamanho da obra. É triagem: confira no edital.", ""]
     with open(os.path.join(saida, "Radar de licitações.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(L))
 
-    # dados para o site (docs/index.html lê este arquivo)
+    campos_site = ("nota", "prioridade", "municipio", "km_estrada", "orgao", "modalidade", "numero", "objeto",
+                   "valor", "categorias", "encerramento_iso", "alertas", "link_pncp", "link_sistema", "edital",
+                   "documentos", "controle_pncp", "analise")
     site = {
-        "atualizado": dt.datetime.now().strftime("%d/%m/%Y %H:%M"),
-        "raio_km": perfil["raio_km"], "ufs": perfil["ufs"],
-        "teto_capital": teto, "analisadas": total_bruto, "contagem": contagem,
-        "itens": [{**{k: a[k] for k in ("nota", "prioridade", "municipio", "km_estrada", "orgao", "modalidade",
-                                         "numero", "objeto", "valor", "capital", "categorias", "encerramento",
-                                         "encerramento_iso", "alertas", "link_pncp", "link_sistema",
-                                         "edital", "documentos", "controle_pncp")},
-                   "novo": a["controle_pncp"] in novos} for a in achados],
+        "atualizado": hoje, "raio_km": perfil["raio_km"], "ufs": perfil["ufs"], "teto_capital": teto,
+        "analisadas": total_bruto, "contagem": contagem,
+        "itens": [{**{k: a.get(k) for k in campos_site}, "novo": a["controle_pncp"] in novos} for a in achados],
     }
     with open(os.path.join(saida, "radar.json"), "w", encoding="utf-8") as f:
         json.dump(site, f, ensure_ascii=False)
+
+
+def reanalisar(perfil, saida):
+    """Refaz só a análise dos editais da última busca (rápido; não consulta a lista inteira do PNCP)."""
+    with open(os.path.join(saida, "radar.json"), encoding="utf-8") as f:
+        dados = json.load(f)
+    agora = dt.datetime.now().isoformat()
+    achados, contagem = [], dict(dados.get("contagem") or {})
+    for a in dados["itens"]:
+        if (a.get("encerramento_iso") or "9999") < agora:
+            continue
+        info = consulta_compra(a["controle_pncp"])
+        time.sleep(0.3)
+        if info and perfil.get("excluir_registro_de_precos") and info.get("srp"):
+            contagem["registro de preços"] = contagem.get("registro de preços", 0) + 1
+            print(f"   descartado (registro de preços): {a['municipio']} - {a['objeto'][:60]}")
+            continue
+        if info and not a.get("link_sistema"):
+            a["link_sistema"] = arrumar_link(info.get("linkSistemaOrigem") or info.get("linkProcessoEletronico"))
+        achados.append(a)
+    sem_docs = [a for a in achados if not a.get("documentos")]
+    if sem_docs:
+        anexar_editais(sem_docs, saida)
+    achados = analisar_editais(achados, perfil, saida, forcar=True)
+    ordenar(achados)
+    novos = {a["controle_pncp"] for a in achados if a.get("novo")}
+    gravar(achados, perfil, saida, novos, contagem, dados.get("analisadas", 0))
+    return achados
 
 
 def main():
@@ -383,7 +474,9 @@ def main():
     ap.add_argument("--saida", default=os.path.join(PASTA, "saida"),
                     help="pasta onde gravar o relatório (pode ser a pasta do cofre do Obsidian)")
     ap.add_argument("--entrada", help="(teste) arquivo JSON com registros do PNCP já baixados")
-    ap.add_argument("--com-editais", action="store_true", help="(teste) buscar os editais mesmo com --entrada")
+    ap.add_argument("--com-editais", action="store_true", help="(teste) buscar e analisar os editais com --entrada")
+    ap.add_argument("--reanalisar", action="store_true",
+                    help="só refaz a análise dos editais da última busca (não consulta a lista do PNCP)")
     args = ap.parse_args()
 
     with open(os.path.join(PASTA, "perfil.json"), encoding="utf-8") as f:
@@ -391,6 +484,11 @@ def main():
     municipios = carregar_municipios()
 
     print("Radar de licitações - Construtora Esquadro")
+    if args.reanalisar:
+        achados = reanalisar(perfil, args.saida)
+        print(f"\nReanálise concluída: {len(achados)} licitações.")
+        return
+
     if args.entrada:
         with open(args.entrada, encoding="utf-8") as f:
             brutos = json.load(f)
@@ -412,13 +510,15 @@ def main():
         contagem[motivo] = contagem.get(motivo, 0) + 1
         if res:
             achados.append(res)
-    achados.sort(key=lambda a: (-a["nota"], a["encerramento_iso"]))
     novos = {a["controle_pncp"] for a in achados} - vistos
     if not args.entrada or args.com_editais:
         anexar_editais(achados, args.saida)
+        achados = analisar_editais(achados, perfil, args.saida)
     else:
         for a in achados:
-            a.setdefault("documentos", []); a.setdefault("edital", "")
+            a.setdefault("documentos", [])
+            a.setdefault("edital", "")
+    ordenar(achados)
 
     gravar(achados, perfil, args.saida, novos, contagem, len(unicos))
     with open(vistos_arq, "w", encoding="utf-8") as f:
@@ -427,7 +527,8 @@ def main():
     print(f"\n{len(unicos)} licitações abertas analisadas -> {len(achados)} oportunidades "
           f"({len(novos)} novas). Relatório em: {args.saida}")
     for a in achados[:10]:
-        print(f'  [{a["nota"]:>3}] {a["municipio"]:<28} {reais(a["valor"]):>18}  {a["objeto"][:70]}')
+        v = (a.get("analise") or {}).get("veredito", "-")
+        print(f'  [{a["nota"]:>3}] {v:<13} {a["municipio"]:<26} {reais(a["valor"]):>16}  {a["objeto"][:60]}')
 
 
 if __name__ == "__main__":

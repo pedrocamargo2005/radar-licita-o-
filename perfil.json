@@ -247,7 +247,8 @@
     "canalizacao",
     "aduelas",
     "corrego",
-    "locacao"
+    "locacao",
+    "registro de preco"
   ],
   "excluir_se_nao_for_execucao": [
     "aquisicao",
@@ -274,5 +275,320 @@
     "obra de",
     "obras de"
   ],
-  "_excluir": "excluir_sempre: descarta direto. excluir_se_nao_for_execucao: descarta 'aquisição de cimento' ou 'elaboração de projeto', mas mantém 'aquisição de materiais e execução de obra'."
+  "_excluir": "excluir_sempre: descarta direto. excluir_se_nao_for_execucao: descarta 'aquisição de cimento' ou 'elaboração de projeto', mas mantém 'aquisição de materiais e execução de obra'.",
+  "excluir_registro_de_precos": true,
+  "_registro_de_precos": "A empresa não participa de registro de preços (SRP): descartados pelo campo srp do PNCP, pelo objeto e pelo texto do edital.",
+  "indices": {
+    "LG": 75.6,
+    "LC": 75.6,
+    "SG": 75.6,
+    "GE": 0.013
+  },
+  "_indices": "Balanço 2025 (ECD): ativo circulante R$ 152.008,77; passivo circulante R$ 2.008,77; sem exigível a longo prazo; PL R$ 150.000.",
+  "capacidade_mensal": 150000,
+  "_capacidade_mensal": "Estimativa de quanto a equipe atual executa por mês (em 2026 tocou duas obras de R$ 137 mil e R$ 173 mil em ~5 semanas). Ajuste se mudar a equipe.",
+  "acervo_quantidades": [
+    {
+      "servico": "edificação (construção 280 m² + reforma 145 m²)",
+      "unidade": "m2",
+      "quantidade": 425,
+      "palavras": [
+        "edificacao",
+        "construcao",
+        "reforma",
+        "obra",
+        "area construida",
+        "predio"
+      ]
+    },
+    {
+      "servico": "cobertura / telhamento",
+      "unidade": "m2",
+      "quantidade": 398,
+      "palavras": [
+        "cobertura",
+        "telha",
+        "telhado",
+        "telhamento",
+        "estrutura metalica",
+        "estrutura de cobertura"
+      ]
+    },
+    {
+      "servico": "estrutura metálica (aço)",
+      "unidade": "kg",
+      "quantidade": 2240,
+      "palavras": [
+        "estrutura metalica",
+        "estrutura em aco",
+        "estruturas metalicas",
+        "aco astm",
+        "perfis",
+        "metalica"
+      ]
+    },
+    {
+      "servico": "estrutura metálica (aço)",
+      "unidade": "t",
+      "quantidade": 2.24,
+      "palavras": [
+        "estrutura metalica",
+        "estrutura em aco",
+        "estruturas metalicas",
+        "aco astm",
+        "perfis",
+        "metalica"
+      ]
+    },
+    {
+      "servico": "armadura de aço CA-50/CA-60",
+      "unidade": "kg",
+      "quantidade": 1853,
+      "palavras": [
+        "armadura",
+        "aco ca",
+        "ca-50",
+        "ca 50",
+        "ca-60",
+        "ca 60",
+        "vergalh"
+      ]
+    },
+    {
+      "servico": "armadura de aço CA-50/CA-60",
+      "unidade": "t",
+      "quantidade": 1.85,
+      "palavras": [
+        "armadura",
+        "aco ca",
+        "ca-50",
+        "ca 50",
+        "ca-60",
+        "ca 60",
+        "vergalh"
+      ]
+    },
+    {
+      "servico": "calha / rufo",
+      "unidade": "m",
+      "quantidade": 250,
+      "palavras": [
+        "calha",
+        "rufo",
+        "algeroz"
+      ]
+    },
+    {
+      "servico": "pilar metálico",
+      "unidade": "m",
+      "quantidade": 192,
+      "palavras": [
+        "pilar metalico",
+        "pilares metalicos"
+      ]
+    },
+    {
+      "servico": "estaca / broca",
+      "unidade": "m",
+      "quantidade": 480,
+      "palavras": [
+        "estaca",
+        "broca",
+        "fundacao profunda"
+      ]
+    },
+    {
+      "servico": "tubulação hidráulica/esgoto PVC",
+      "unidade": "m",
+      "quantidade": 400,
+      "palavras": [
+        "tubo",
+        "tubulac",
+        "esgoto",
+        "agua fria",
+        "pluvial"
+      ]
+    },
+    {
+      "servico": "cabos elétricos",
+      "unidade": "m",
+      "quantidade": 480,
+      "palavras": [
+        "cabo",
+        "fio",
+        "condutor"
+      ]
+    },
+    {
+      "servico": "eletroduto",
+      "unidade": "m",
+      "quantidade": 129,
+      "palavras": [
+        "eletroduto"
+      ]
+    },
+    {
+      "servico": "alvenaria",
+      "unidade": "m2",
+      "quantidade": 982,
+      "palavras": [
+        "alvenaria",
+        "bloco ceramico",
+        "bloco de concreto",
+        "blocos"
+      ]
+    },
+    {
+      "servico": "chapisco",
+      "unidade": "m2",
+      "quantidade": 1648,
+      "palavras": [
+        "chapisco"
+      ]
+    },
+    {
+      "servico": "reboco / emboço / massa única",
+      "unidade": "m2",
+      "quantidade": 1566,
+      "palavras": [
+        "reboco",
+        "emboco",
+        "massa unica",
+        "argamassa",
+        "revestimento argamassado"
+      ]
+    },
+    {
+      "servico": "pintura (látex/acrílica)",
+      "unidade": "m2",
+      "quantidade": 2961,
+      "palavras": [
+        "pintura",
+        "latex",
+        "acrilica",
+        "selador",
+        "tinta",
+        "textura"
+      ]
+    },
+    {
+      "servico": "pintura esmalte",
+      "unidade": "m2",
+      "quantidade": 405,
+      "palavras": [
+        "esmalte"
+      ]
+    },
+    {
+      "servico": "forro",
+      "unidade": "m2",
+      "quantidade": 465,
+      "palavras": [
+        "forro",
+        "gesso acartonado"
+      ]
+    },
+    {
+      "servico": "drywall",
+      "unidade": "m2",
+      "quantidade": 8,
+      "palavras": [
+        "drywall",
+        "dry wall",
+        "divisoria"
+      ]
+    },
+    {
+      "servico": "piso cerâmico / porcelanato",
+      "unidade": "m2",
+      "quantidade": 375,
+      "palavras": [
+        "porcelanato",
+        "ceramic",
+        "piso ceramico",
+        "revestimento ceramico",
+        "placa ceramica",
+        "revestimento de piso"
+      ]
+    },
+    {
+      "servico": "piso de concreto / polido",
+      "unidade": "m2",
+      "quantidade": 415,
+      "palavras": [
+        "piso de concreto",
+        "piso em concreto",
+        "concreto polido",
+        "polimento",
+        "piso industrial",
+        "radier",
+        "laje sobre solo"
+      ]
+    },
+    {
+      "servico": "laje",
+      "unidade": "m2",
+      "quantidade": 57,
+      "palavras": [
+        "laje"
+      ]
+    },
+    {
+      "servico": "concreto estrutural",
+      "unidade": "m3",
+      "quantidade": 65,
+      "palavras": [
+        "concreto"
+      ]
+    },
+    {
+      "servico": "impermeabilização",
+      "unidade": "m2",
+      "quantidade": 626,
+      "palavras": [
+        "impermeabiliza"
+      ]
+    },
+    {
+      "servico": "forma de madeira",
+      "unidade": "m2",
+      "quantidade": 353,
+      "palavras": [
+        "forma",
+        "formas"
+      ]
+    },
+    {
+      "servico": "demolição",
+      "unidade": "m2",
+      "quantidade": 161,
+      "palavras": [
+        "demolicao",
+        "demolir"
+      ]
+    },
+    {
+      "servico": "escavação / terraplenagem",
+      "unidade": "m3",
+      "quantidade": 311,
+      "palavras": [
+        "escavacao",
+        "terraplenagem",
+        "aterro",
+        "reaterro",
+        "movimento de terra"
+      ]
+    },
+    {
+      "servico": "esquadrias de alumínio",
+      "unidade": "m2",
+      "quantidade": 8.6,
+      "palavras": [
+        "esquadria",
+        "janela",
+        "caixilho",
+        "porta de aluminio"
+      ]
+    }
+  ]
 }
