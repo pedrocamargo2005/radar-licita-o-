@@ -152,7 +152,7 @@ UNIDADES = [
     (r"unidades?|unid|und|un", "un"),
 ]
 RE_QTD = re.compile(
-    r"(\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?)\s*(" + "|".join(u for u, _ in UNIDADES) + r")(?![a-z0-9])")
+    r"(?<![\d/_.,])(\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?)\s*(" + "|".join(u for u, _ in UNIDADES) + r")(?![a-z0-9])")
 
 
 def unidade(u):
@@ -165,6 +165,16 @@ def unidade(u):
 def palavra_mais_proxima(antes, depois, u, acervo):
     """Serviço do acervo cuja palavra-chave está mais perto da quantidade."""
     melhor, dist = None, 10 ** 6
+    if re.match(r"\s*(de|em)\s", depois):          # "1.129,49 m2 de reboco": o serviço vem depois
+        for s in acervo:
+            if s["unidade"] != u:
+                continue
+            for p in s["palavras"]:
+                j = depois.find(p)
+                if 0 <= j < 45 and j < dist:
+                    melhor, dist = s, j
+        if melhor:
+            return melhor
     for s in acervo:
         if s["unidade"] != u:
             continue
@@ -212,9 +222,18 @@ def analisar_texto(t, item, perfil):
                 exig.append(("pct", pct, trecho(t, m.start(), m.start() + p.end(), 60, 120)))
         elif r and re.search(r"minim|nao inferior|igual ou superior", janela[:r.start()]):
             v = num_br(r.group(1))
+            colado = re.search(r"(minim[oa]|nao inferior|igual ou superior)\s*(a|de)?\s*$", janela[:r.start()])
             if v and v >= 1000:
-                exig.append(("valor", v, trecho(t, m.start(), m.start() + r.end(), 60, 120)))
+                exig.append(("valor" if colado else "valor?", v, trecho(t, m.start(), m.start() + r.end(), 60, 120)))
+    if exig and not any(e[0] in ("pct", "valor") for e in exig):
+        e = max(exig, key=lambda e: e[1])
+        if e[1] > cap:
+            add("conferir", f"Pode exigir capital/PL de {reais(e[1])} (tabela do edital não ficou clara); "
+                            f"a empresa tem {reais(cap)}.", e[2])
+        exig = []
     if exig:
+        if any(e[0] == "pct" for e in exig):
+            exig = [e for e in exig if e[0] == "pct"]
         if any(e[0] == "valor" for e in exig):
             req = max(e[1] for e in exig if e[0] == "valor")
             tr = next(e[2] for e in exig if e[0] == "valor" and e[1] == req)
@@ -234,9 +253,9 @@ def analisar_texto(t, item, perfil):
     ind = perfil.get("indices", {})
     achou_ind = []
     for m in re.finditer(r"\b(liquidez geral|liquidez corrente|solvencia geral|grau de endividamento|"
-                         r"ilg|ilc|isg|lg|lc|sg|ge)\b[^0-9]{0,60}?(\d+(?:,\d+)?)", t):
+                         r"ilg|ilc|isg|lg|lc|sg|ge)\b[^0-9]{0,60}?(\d+(?:,\s?\d+)?)", t):
         nome = m.group(1)
-        lim = num_br(m.group(2))
+        lim = num_br(m.group(2).replace(" ", ""))
         if lim is None or lim > 10:
             continue
         chave = {"liquidez geral": "LG", "ilg": "LG", "lg": "LG", "liquidez corrente": "LC", "ilc": "LC",
@@ -265,7 +284,12 @@ def analisar_texto(t, item, perfil):
                           r"declaracao|dos? documentos? de)", janela[200:])
         if corte:
             janela = janela[: 200 + corte.start()]
+        fim_anterior = 0
         for q in RE_QTD.finditer(janela):
+            ini_ctx = max(fim_anterior, q.start() - 140)
+            fim_anterior = q.end()
+            if re.search(r"%\s*(de|do|da)\s*$", janela[max(0, q.start() - 12): q.start()]):
+                continue
             v = num_br(q.group(1))
             u = unidade(q.group(2))
             if not v or v < 1 or u in ("un",) and v > 500:
@@ -275,7 +299,7 @@ def analisar_texto(t, item, perfil):
             if chave in vistos:
                 continue
             vistos.add(chave)
-            servico = palavra_mais_proxima(janela[max(0, q.start() - 140): q.start()],
+            servico = palavra_mais_proxima(janela[ini_ctx: q.start()],
                                            janela[q.end(): q.end() + 60], u, acervo)
             tr = "…" + ctx.strip() + "…"
             if servico:
@@ -294,10 +318,15 @@ def analisar_texto(t, item, perfil):
         add("info", "Não achei parcelas de maior relevância com quantidade: deve bastar atestado/CAT de serviço semelhante.")
 
     # --- CAO (acervo operacional da empresa)
-    m = re.search(r"certidao de acervo operacional|\bcao\b", t)
+    m = re.search(r"certidao de acervo operacional|atestados? de acervo operacional", t)
     if m:
-        add("alerta", "O edital menciona Certidão de Acervo Operacional (CAO); a empresa ainda não tem a dela.",
-            trecho(t, m.start(), m.end()))
+        jan = t[max(0, m.start() - 300): m.end() + 300]
+        if re.search(r"\bou\b[^.]{0,80}(acervo operacional|cao)|atestado[^.]{0,200}\bou\b|juntamente com o atestado", jan):
+            add("info", "Aceita atestado de capacidade técnica ou CAO: os atestados das CATs servem.",
+                trecho(t, m.start(), m.end()))
+        else:
+            add("alerta", "Exige Certidão de Acervo Operacional (CAO) da empresa, que ela ainda não tem.",
+                trecho(t, m.start(), m.end()))
 
     # --- profissional de outra modalidade
     for prof in ("engenheiro eletricista", "engenheiro mecanico", "engenheiro de seguranca do trabalho",
@@ -315,16 +344,22 @@ def analisar_texto(t, item, perfil):
             add("info", "Visita técnica facultativa (pode substituir por declaração).", trecho(t, m.start(), m.end()))
             break
         if re.search(r"obrigatori", jan):
-            add("alerta", f"Visita técnica OBRIGATÓRIA ao local — {km} km de Barretos (ida e volta ≈ {2 * km} km).",
+            add("alerta" if km > 60 else "info",
+                f"Visita técnica OBRIGATÓRIA ao local — {km} km de Barretos (ida e volta ≈ {2 * km} km).",
                 trecho(t, m.start(), m.end()))
             break
 
     # --- garantias
-    m = re.search(r"garantia (de|da) proposta", t)
-    if m and not re.search(r"nao (sera|e) exigid", t[max(0, m.start() - 80): m.end() + 80]):
-        p = re.search(r"(\d(?:,\d+)?)\s*%", t[m.end(): m.end() + 250])
-        add("alerta", "Exige garantia de proposta" + (f" de {p.group(1)}% do valor" if p else "") +
-            " (caução, seguro-garantia ou fiança antes da disputa).", trecho(t, m.start(), m.end()))
+    for m in re.finditer(r"garantia (de|da) proposta", t):
+        antes, depois = t[max(0, m.start() - 120): m.start()], t[m.end(): m.end() + 200]
+        if re.search(r"perda d[ae]|execucao d[ae]|devolu|liberad|restituid", antes[-40:]) or \
+                re.search(r"nao (sera|e|serao) exigid|dispensad", antes + depois[:80]):
+            continue
+        p = re.search(r"(\d(?:,\d+)?)\s*%", depois)
+        if p or re.search(r"(sera|serao) exigid|devera(o)? (apresentar|prestar|recolher)|exigencia", antes + depois[:120]):
+            add("alerta", "Exige garantia de proposta" + (f" de {p.group(1)}% do valor" if p else "") +
+                " (caução, seguro-garantia ou fiança antes da disputa).", trecho(t, m.start(), m.end()))
+            break
     m = re.search(r"garantia (contratual|de execucao|da execucao|do contrato)", t)
     if m:
         p = re.search(r"(\d{1,2}(?:,\d+)?)\s*%", t[m.end(): m.end() + 300])
