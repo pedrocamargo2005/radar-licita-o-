@@ -34,6 +34,7 @@
   .meta{color:var(--muted);font-size:13px}
   .tags{margin-top:6px;display:flex;flex-wrap:wrap;gap:5px}
   .tag{font-size:11.5px;padding:2px 7px;border-radius:20px;background:#eef1f3;color:#33414a}
+  .tag.bll{background:#e8eefc;color:#2a4fa8;font-weight:700}
   .tag.risk{background:#fdecea;color:var(--risk)} .tag.novo{background:#e6f4ec;color:var(--alta);font-weight:700}
   .dir{text-align:right;min-width:150px}
   .valor{font-weight:700;font-size:16px}
@@ -122,7 +123,7 @@
       <li>A cidade é a do órgão: para USP, UNESP, Exército e Secretarias do Estado, confira no edital onde é a obra.</li>
       <li>Antes de entrar: achar a parcela de maior relevância no edital e comparar com as CATs (o edital só pode exigir até 50% da quantidade, art. 67, § 2º).</li>
     </ul>
-    <p>Fonte: <a href="https://pncp.gov.br" target="_blank" rel="noopener">PNCP</a>. A busca e a análise rodam sozinhas a cada 24 horas (às 6h). <b>Baixar edital</b> abre o arquivo publicado no PNCP; <b>Ir para a licitação</b> leva à plataforma onde a disputa acontece (BLL, Licitanet, Compras.gov etc.).</p>
+    <p>Fontes: <a href="https://pncp.gov.br" target="_blank" rel="noopener">PNCP</a> (busca automática todo dia) e <a href="https://bllcompras.com" target="_blank" rel="noopener">BLL Compras</a> (varredura feita no navegador quando pedida; as licitações vindas só do BLL têm o selo <b>BLL</b>). A busca e a análise rodam sozinhas a cada 24 horas (às 6h). <b>Baixar edital</b> abre o arquivo publicado no PNCP; <b>Ir para a licitação</b> leva à plataforma onde a disputa acontece (BLL, Licitanet, Compras.gov etc.).</p>
   </details>
 </main>
 
@@ -182,6 +183,7 @@ function render(){
     const urg = dias(a.encerramento_iso) < 3;
     const tags = [];
     if (a.novo) tags.push('<span class="tag novo">NOVA</span>');
+    if (a.fonte === 'BLL') tags.push('<span class="tag bll">BLL</span>');
     tags.push(`<span class="tag">${esc(a.modalidade)} ${esc(a.numero)}</span>`);
     (a.categorias||'').split('; ').filter(Boolean).forEach(c => tags.push(`<span class="tag">${esc(c)}</span>`));
     (a.alertas||'').split('; ').filter(Boolean).filter(x=>!/ENCERRA/.test(x))
@@ -200,7 +202,7 @@ function render(){
         <div class="acoes">
           ${a.edital ? `<a class="btn" href="${esc(a.edital)}" target="_blank" rel="noopener">📄 Baixar edital</a>` : ''}
           ${a.link_sistema ? `<a class="btn sec" href="${esc(a.link_sistema)}" target="_blank" rel="noopener">➜ Ir para a licitação</a>` : ''}
-          <a class="btn ter" href="${esc(a.link_pncp)}" target="_blank" rel="noopener">Ver no PNCP</a>
+          ${a.link_pncp ? `<a class="btn ter" href="${esc(a.link_pncp)}" target="_blank" rel="noopener">Ver no PNCP</a>` : ''}
         </div>
         ${(a.documentos||[]).length > 1 ? `<details class="docs"><summary>${a.documentos.length} documentos</summary>${a.documentos.map(d=>`<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.titulo)}</a>`).join('')}</details>` : ''}
       </div>
@@ -213,7 +215,7 @@ fetch('dados/radar.json', {cache:'no-store'}).then(r => r.json()).then(d => {
   const abertos = d.itens.filter(a => dias(a.encerramento_iso) > 0);
   const capOk = abertos.filter(a => (a.valor||0) <= d.teto_capital);
   document.getElementById('sub').textContent =
-    `Atualizado em ${d.atualizado} · licitações com proposta aberta em ${d.ufs.join(' e ')} a até ${d.raio_km} km de Barretos · fonte: PNCP`;
+    `Atualizado em ${d.atualizado} · licitações com proposta aberta em ${d.ufs.join(' e ')} a até ${d.raio_km} km de Barretos · fontes: PNCP + BLL`;
   document.getElementById('stats').innerHTML = [
     [d.analisadas.toLocaleString('pt-BR'), 'licitações abertas analisadas'],
     [abertos.length, 'combinam com o acervo (sem registro de preços)'],

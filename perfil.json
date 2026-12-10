@@ -248,7 +248,11 @@
     "aduelas",
     "corrego",
     "locacao",
-    "registro de preco"
+    "registro de preco",
+    "avaliacao socioeconomica",
+    "selecao de familias",
+    "coordenacao de projetos",
+    "projetos executivos de arquitetura"
   ],
   "excluir_se_nao_for_execucao": [
     "aquisicao",

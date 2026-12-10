@@ -28,6 +28,7 @@ import datetime as dt
 import json
 import math
 import os
+import re
 import sys
 import time
 import unicodedata
@@ -431,7 +432,7 @@ def gravar(achados, perfil, saida, novos, contagem, total_bruto):
 
     campos_site = ("nota", "prioridade", "municipio", "km_estrada", "orgao", "modalidade", "numero", "objeto",
                    "valor", "categorias", "encerramento_iso", "alertas", "link_pncp", "link_sistema", "edital",
-                   "documentos", "controle_pncp", "analise")
+                   "documentos", "controle_pncp", "analise", "fonte")
     site = {
         "atualizado": hoje, "raio_km": perfil["raio_km"], "ufs": perfil["ufs"], "teto_capital": teto,
         "analisadas": total_bruto, "contagem": contagem,
@@ -441,7 +442,157 @@ def gravar(achados, perfil, saida, novos, contagem, total_bruto):
         json.dump(site, f, ensure_ascii=False)
 
 
-def reanalisar(perfil, saida):
+# ------------------------------------------------------------------- BLL
+def chave_dup(municipio, numero):
+    """Chave para achar a mesma licitação vinda do PNCP e do BLL (ignora o ano no número)."""
+    m = re.split(r"[/-]", normalizar(municipio))[0].strip()
+    n = [int(x) for x in re.findall(r"\d+", numero or "") if not 2020 <= int(x) <= 2035]
+    return f"{m}|{n[0] if n else ''}"
+
+
+def mesmo_objeto(a, b):
+    """Objetos parecidos (palavras em comum) - pega a mesma obra publicada com números diferentes."""
+    pal = lambda t: {w for w in re.findall(r"[a-z]{4,}", normalizar(t))} - {
+        "contratacao", "empresa", "especializada", "execucao", "servicos", "para", "municipio", "obra", "obras",
+        "engenharia", "fornecimento", "materiais", "localizado", "localizada", "conforme"}
+    x, y = pal(a), pal(b)
+    return bool(x and y) and len(x & y) / min(len(x), len(y)) >= 0.6
+
+
+BLL_BLOB = "https://lanceeletronico.blob.core.windows.net/processfiles/"
+BLL_VIEW = "https://bllcompras.com/Process/ProcessView?param1="
+
+
+def expandir_bll(it):
+    """Aceita o formato compacto da varredura (chaves curtas) e devolve o formato longo."""
+    if "obj" in it:
+        return it
+    return {"promotor": it.get("p", ""), "numero": it.get("n", ""), "modalidade": it.get("m", ""),
+            "cidade": it.get("c", ""), "km": it.get("km", 0), "obj": it.get("o", ""), "valor": it.get("v", ""),
+            "me": it.get("me", ""), "fim": it.get("f", ""), "link": BLL_VIEW + it.get("l", ""),
+            "arquivos": [{"titulo": x.split("~")[0], "url": BLL_BLOB + x.split("~")[1]} for x in it.get("a", [])
+                         if "~" in x]}
+
+
+def data_iso_br(txt):
+    try:
+        return dt.datetime.strptime(txt.strip()[:16], "%d/%m/%Y %H:%M").isoformat()
+    except (ValueError, AttributeError):
+        return ""
+
+
+def converter_bll(item, perfil, nomes):
+    """Transforma um processo coletado no BLL (varredura no navegador) no formato do radar."""
+    objeto = " ".join((item.get("obj") or "").split())
+    o = normalizar(objeto)
+    if not objeto:
+        return None, "sem objeto"
+    if perfil.get("excluir_registro_de_precos") and ("registro de preco" in o or
+                                                     "registro de preco" in normalizar(item.get("tipo", ""))):
+        return None, "registro de preços"
+    if tem(o, perfil["excluir_sempre"]):
+        return None, "não é obra"
+    if tem(o, perfil["excluir_se_nao_for_execucao"]) and not tem(o, perfil["palavras_de_execucao"]):
+        return None, "não é obra"
+    if not tem(o, perfil["precisa_ser_obra"]):
+        return None, "não é obra"
+    if tem(o, perfil["fora_do_acervo"]):
+        return None, "fora do acervo"
+    cats = [(c["forca"], c["nome"]) for c in perfil["categorias"] if tem(o, c["palavras"])]
+    if not cats:
+        return None, "sem categoria"
+    forca = "A" if any(f == "A" for f, _ in cats) else "B"
+    km = int(item.get("km") or 0)
+    try:
+        valor = float(re.sub(r"[^\d,]", "", item.get("valor") or "0").replace(",", ".") or 0)
+    except ValueError:
+        valor = 0.0
+    teto = perfil["capital_social"] / perfil["pct_capital_exigivel"]
+    alertas = []
+    nota = (45 if forca == "A" else 25) + (20 if km <= 100 else 13 if km <= 200 else 6)
+    if valor <= 0:
+        nota += 8
+        alertas.append("valor sigiloso/não informado")
+    elif valor < perfil["valor_min"]:
+        nota += 3
+    elif valor <= perfil["valor_ideal_max"]:
+        nota += 20
+    elif valor <= teto:
+        nota += 8
+    if 0 < valor <= perfil["limite_exclusivo_me"] or (item.get("me") or "").upper().startswith("SIM"):
+        nota += 8
+        alertas.append("exclusiva ME/EPP" if (item.get("me") or "").upper().startswith("SIM")
+                       else "pode ser exclusiva ME/EPP (até R$ 80 mil)")
+    cidade = item.get("cidade", "")
+    nome = nomes.get(normalizar(cidade).replace("'", "").upper(), cidade.title().replace("-", "/"))
+    docs = [{"titulo": d.get("titulo", "arquivo"), "tipo": "", "url": d["url"]} for d in item.get("arquivos") or []]
+    docs.sort(key=lambda d: 0 if "edital" in normalizar(d["titulo"]) else 1)
+    enc = data_iso_br(item.get("fim") or "") or data_iso_br(item.get("disputa") or "")
+    mod = (item.get("modalidade") or "").title()
+    return {
+        "nota": min(nota, 100), "prioridade": "ALTA" if nota >= 70 else "MÉDIA" if nota >= 50 else "BAIXA",
+        "municipio": nome, "km_estrada": km, "orgao": item.get("promotor", ""),
+        "modalidade": mod + " (BLL)", "numero": item.get("numero", ""), "objeto": objeto, "valor": valor,
+        "capital": "OK" if valor <= teto else "atenção", "categorias": "; ".join(sorted({n for _, n in cats})),
+        "encerramento": data_br(enc), "encerramento_iso": enc, "alertas": "; ".join(alertas),
+        "link_pncp": "", "link_sistema": item.get("link", ""), "documentos": docs[:8],
+        "edital": docs[0]["url"] if docs else "", "fonte": "BLL",
+        "controle_pncp": "BLL|" + chave_dup(nome, item.get("numero", "")) + "|" + normalizar(mod),
+    }, "ok"
+
+
+def juntar_bll(achados, caminho, perfil, contagem):
+    """Acrescenta os processos da varredura do BLL que ainda não estão na lista (vindos do PNCP)."""
+    if not caminho or not os.path.exists(caminho):
+        return achados
+    with open(caminho, encoding="utf-8") as f:
+        brutos = json.load(f)
+    if isinstance(brutos, dict):
+        brutos = brutos.get("itens", [])
+    brutos = [expandir_bll(b) for b in brutos]
+    nomes = {}
+    with open(os.path.join(PASTA, "municipios_raio.csv"), encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            nomes[normalizar(r["municipio"]).replace("'", "").upper() + "-" + r["uf"]] = f'{r["municipio"]}/{r["uf"]}'
+    ja = {chave_dup(a["municipio"], a["numero"]) for a in achados} | {a["controle_pncp"] for a in achados}
+    agora = dt.datetime.now().isoformat()
+    novos = 0
+    for it in brutos:
+        res, motivo = converter_bll(it, perfil, nomes)
+        contagem["BLL " + motivo] = contagem.get("BLL " + motivo, 0) + 1
+        if not res or (res["encerramento_iso"] and res["encerramento_iso"] < agora):
+            continue
+        if res["controle_pncp"] in ja or chave_dup(res["municipio"], res["numero"]) in ja:
+            continue
+        mun = normalizar(res["municipio"]).split("/")[0]
+        if any(normalizar(a["municipio"]).split("/")[0] == mun and mesmo_objeto(a["objeto"], res["objeto"])
+               for a in achados):
+            contagem["BLL já no PNCP"] = contagem.get("BLL já no PNCP", 0) + 1
+            continue
+        ja.add(res["controle_pncp"])
+        achados.append(res)
+        novos += 1
+    print(f"BLL: {len(brutos)} processos lidos, {novos} novos que não estavam no PNCP.")
+    return achados
+
+
+def manter_bll_anteriores(achados, saida):
+    """Na busca diária (PNCP), mantém os achados do BLL ainda abertos da última varredura."""
+    p = os.path.join(saida, "radar.json")
+    if not os.path.exists(p):
+        return achados
+    with open(p, encoding="utf-8") as f:
+        ant = json.load(f).get("itens", [])
+    agora = dt.datetime.now().isoformat()
+    ja = {chave_dup(a["municipio"], a["numero"]) for a in achados}
+    for a in ant:
+        if a.get("fonte") == "BLL" and (a.get("encerramento_iso") or "9999") > agora and \
+                chave_dup(a["municipio"], a["numero"]) not in ja:
+            achados.append(a)
+    return achados
+
+
+def reanalisar(perfil, saida, bll=None, forcar=True):
     """Refaz só a análise dos editais da última busca (rápido; não consulta a lista inteira do PNCP)."""
     with open(os.path.join(saida, "radar.json"), encoding="utf-8") as f:
         dados = json.load(f)
@@ -450,7 +601,10 @@ def reanalisar(perfil, saida):
     for a in dados["itens"]:
         if (a.get("encerramento_iso") or "9999") < agora:
             continue
-        info = consulta_compra(a["controle_pncp"])
+        if a.get("fonte") == "BLL":
+            achados.append(a)
+            continue
+        info = consulta_compra(a["controle_pncp"]) if forcar else None
         time.sleep(0.3)
         if info and perfil.get("excluir_registro_de_precos") and info.get("srp"):
             contagem["registro de preços"] = contagem.get("registro de preços", 0) + 1
@@ -459,10 +613,11 @@ def reanalisar(perfil, saida):
         if info and not a.get("link_sistema"):
             a["link_sistema"] = arrumar_link(info.get("linkSistemaOrigem") or info.get("linkProcessoEletronico"))
         achados.append(a)
-    sem_docs = [a for a in achados if not a.get("documentos")]
+    achados = juntar_bll(achados, bll, perfil, contagem)
+    sem_docs = [a for a in achados if not a.get("documentos") and a.get("fonte") != "BLL"]
     if sem_docs:
         anexar_editais(sem_docs, saida)
-    achados = analisar_editais(achados, perfil, saida, forcar=True)
+    achados = analisar_editais(achados, perfil, saida, forcar=forcar)
     ordenar(achados)
     novos = {a["controle_pncp"] for a in achados if a.get("novo")}
     gravar(achados, perfil, saida, novos, contagem, dados.get("analisadas", 0))
@@ -477,6 +632,9 @@ def main():
     ap.add_argument("--com-editais", action="store_true", help="(teste) buscar e analisar os editais com --entrada")
     ap.add_argument("--reanalisar", action="store_true",
                     help="só refaz a análise dos editais da última busca (não consulta a lista do PNCP)")
+    ap.add_argument("--bll", help="JSON da varredura do BLL (feita no navegador) para juntar à lista")
+    ap.add_argument("--so-novos", action="store_true",
+                    help="com --reanalisar: não refaz a análise de quem já tem (só dos que entraram agora)")
     args = ap.parse_args()
 
     with open(os.path.join(PASTA, "perfil.json"), encoding="utf-8") as f:
@@ -485,7 +643,7 @@ def main():
 
     print("Radar de licitações - Construtora Esquadro")
     if args.reanalisar:
-        achados = reanalisar(perfil, args.saida)
+        achados = reanalisar(perfil, args.saida, bll=args.bll, forcar=not args.so_novos)
         print(f"\nReanálise concluída: {len(achados)} licitações.")
         return
 
@@ -510,9 +668,10 @@ def main():
         contagem[motivo] = contagem.get(motivo, 0) + 1
         if res:
             achados.append(res)
+    achados = manter_bll_anteriores(achados, args.saida)
     novos = {a["controle_pncp"] for a in achados} - vistos
     if not args.entrada or args.com_editais:
-        anexar_editais(achados, args.saida)
+        anexar_editais([a for a in achados if a.get("fonte") != "BLL"], args.saida)
         achados = analisar_editais(achados, perfil, args.saida)
     else:
         for a in achados:

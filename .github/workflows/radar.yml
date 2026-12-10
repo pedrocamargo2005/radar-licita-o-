@@ -6,7 +6,7 @@ on:
   workflow_dispatch:          # botão "Run workflow": busca completa na hora
   push:                       # mudou o robô ou o perfil: só refaz a análise dos editais já encontrados
     branches: [main]
-    paths: ["radar_licitacoes.py", "analise_edital.py", "perfil.json"]
+    paths: ["radar_licitacoes.py", "analise_edital.py", "perfil.json", "bll/varredura.json"]
 
 permissions:
   contents: write
@@ -21,6 +21,8 @@ jobs:
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -29,9 +31,16 @@ jobs:
       - name: Busca completa + análise dos editais
         if: github.event_name != 'push'
         run: python radar_licitacoes.py --saida docs/dados 2>&1 | tee docs/dados/log.txt
-      - name: Reanálise dos editais
+      - name: Reanálise (mudou o robô) ou varredura do BLL (só os novos)
         if: github.event_name == 'push'
-        run: python radar_licitacoes.py --saida docs/dados --reanalisar 2>&1 | tee docs/dados/log.txt
+        run: |
+          MUDOU=$(git diff --name-only HEAD~1 HEAD)
+          echo "$MUDOU"
+          if echo "$MUDOU" | grep -qE "radar_licitacoes.py|analise_edital.py|perfil.json"; then
+            python radar_licitacoes.py --saida docs/dados --reanalisar --bll bll/varredura.json 2>&1 | tee docs/dados/log.txt
+          else
+            python radar_licitacoes.py --saida docs/dados --reanalisar --so-novos --bll bll/varredura.json 2>&1 | tee docs/dados/log.txt
+          fi
       - name: Publicar no site
         if: always()
         run: |

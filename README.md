@@ -23,6 +23,15 @@ Site que mostra, todo dia, as licitações **abertas** de obras e serviços de e
 
 A busca inteira leva de 30 a 60 minutos, porque o PNCP é lento e limita pedidos seguidos.
 
+## BLL Compras (varredura sob demanda)
+A busca do BLL é protegida por reCAPTCHA, então não roda sozinha no GitHub. Quando você abre o BLL no navegador e pede a varredura, o Claude:
+1. usa a busca pública do BLL (SP e MG, situação "recepção de propostas");
+2. guarda só as cidades a até 300 km e aplica os mesmos filtros do perfil (tipo de obra, acervo, **sem registro de preços**);
+3. pega o objeto, o valor e os links dos arquivos (edital, TR) de cada processo;
+4. grava em `bll/varredura.json` e faz o push.
+
+O GitHub então baixa os editais (os arquivos do BLL ficam num armazenamento público), analisa se compensa e publica no site com o selo **BLL**. O que já veio pelo PNCP não é duplicado. Na busca diária, os itens do BLL ficam no site até a data de encerramento.
+
 ## Rodar na hora
 Aba **Actions** → **Radar de licitações** → **Run workflow** (busca completa). Ao alterar `perfil.json` ou o robô, o GitHub refaz sozinho só a análise dos editais já encontrados (mais rápido).
 
