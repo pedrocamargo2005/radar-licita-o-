@@ -206,7 +206,7 @@ def analisar_texto(t, item, perfil):
     # --- exclusiva ME/EPP
     m = re.search(r"(exclusiva\w*|exclusivamente)\s+(a|as|para|de)\s+(participacao\s+de\s+)?"
                   r"(me|mes|microempresas?|micro\s?empresas?)\b", t)
-    if m and not re.search(r"nao\s+(sera|e)\s+$", t[max(0, m.start() - 20):m.start()]):
+    if m and not re.search(r"\bnao\b", t[max(0, m.start() - 25):m.start()]):
         add("ok", "Participação exclusiva para ME/EPP (concorrência menor).", trecho(t, m.start(), m.end()))
 
     # --- capital social / patrimônio líquido mínimo
@@ -435,6 +435,9 @@ def pontos_gerais(item, perfil):
         pts.append({"nivel": "alerta", "texto": f"Obra pequena ({reais(valor)}) e longe ({km} km): "
                                                 "deslocamento e estadia comem a margem.", "trecho": ""})
     teto = perfil["capital_social"] / perfil["pct_capital_exigivel"]
+    if perfil.get("valor_ideal_max") and perfil["valor_ideal_max"] < valor <= teto:
+        pts.append({"nivel": "alerta", "texto": f"Obra de {reais(valor)}: acima de {reais(perfil['valor_ideal_max'])}, "
+                                                "grande para a equipe atual (mestre + 2 pedreiros).", "trecho": ""})
     if valor > teto:
         pts.append({"nivel": "alerta", "texto": f"Valor acima de {reais(teto)}: se o edital pedir 10% de capital/PL, "
                                                 "a empresa não alcança.", "trecho": ""})
