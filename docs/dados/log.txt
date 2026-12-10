@@ -1,79 +1,65 @@
-Multiple definitions in dictionary at byte 0x3ecca for key /PageMode
-Multiple definitions in dictionary at byte 0x23136 for key /PageMode
-Multiple definitions in dictionary at byte 0x1be9d for key /PageMode
-Multiple definitions in dictionary at byte 0x24098 for key /PageMode
-Multiple definitions in dictionary at byte 0x366e2 for key /PageMode
-Multiple definitions in dictionary at byte 0x45f6e for key /PageMode
-Multiple definitions in dictionary at byte 0x30f8f for key /PageMode
-Multiple definitions in dictionary at byte 0x2622d for key /PageMode
-Multiple definitions in dictionary at byte 0x283d5 for key /PageMode
-Multiple definitions in dictionary at byte 0x27e75 for key /PageMode
-Multiple definitions in dictionary at byte 0x20b937 for key /PageMode
 Radar de licitações - Construtora Esquadro
-Analisando os editais de 64 licitações...
-  1/64 Pitangueiras/SP            COMPENSA
-  2/64 Guariba/SP                 COMPENSA
-  3/64 Araraquara/SP              COMPENSA
-  4/64 Miguelópolis/SP            COMPENSA
-  5/64 Icém/SP                    COMPENSA
-  6/64 Barretos/SP                COMPENSA
-  7/64 Taiaçu/SP                  COMPENSA
-  8/64 Lençóis Paulista/SP        COMPENSA
-  9/64 Dois Córregos/SP           COMPENSA
-  10/64 Franca/SP                  COMPENSA
-  11/64 Ibitinga/SP                COMPENSA
-  12/64 Votuporanga/SP             COMPENSA
-  13/64 Serrana/SP                 COMPENSA
-  14/64 Araraquara/SP              COMPENSA
-  15/64 Sertãozinho/SP             COMPENSA
-  16/64 Igarapava/SP               COMPENSA
-  17/64 Guatapará/SP               COMPENSA
-  18/64 Guaraci/SP                 AVALIAR
-  19/64 Cássia/MG                  COMPENSA
-  20/64 Passos/MG                  COMPENSA
-  21/64 Santa Rita do Passa Quatro/SP COMPENSA
-  22/64 Delfinópolis/MG            COMPENSA
-  23/64 Jaú/SP                     COMPENSA
-  24/64 Lençóis Paulista/SP        COMPENSA
-  25/64 Passos/MG                  COMPENSA
-  26/64 São Carlos/SP              COMPENSA
-  27/64 Jaú/SP                     COMPENSA
-  28/64 Lençóis Paulista/SP        COMPENSA
-  29/64 São Carlos/SP              COMPENSA
-  30/64 Batatais/SP                COMPENSA
-  31/64 Avanhandava/SP             COMPENSA
-  32/64 Brejo Alegre/SP            AVALIAR
-  33/64 Brejo Alegre/SP            AVALIAR
-  34/64 Lençóis Paulista/SP        AVALIAR
-  35/64 Meridiano/SP               AVALIAR
-  36/64 Serrana/SP                 AVALIAR
-  37/64 Bom Jesus da Penha/MG      AVALIAR
-  38/64 Arceburgo/MG               AVALIAR
-  39/64 Pirassununga/SP            AVALIAR
-  40/64 Jaci/SP                    AVALIAR
-  41/64 Pindorama/SP               AVALIAR
-  42/64 Icém/SP                    AVALIAR
-  43/64 Santa Rosa de Viterbo/SP   AVALIAR
-  44/64 Pirassununga/SP            AVALIAR
-  45/64 Lins/SP                    AVALIAR
-  46/64 Votuporanga/SP             AVALIAR
-  47/64 Igarapava/SP               AVALIAR
-  48/64 Brodowski/SP               AVALIAR
-  49/64 Nuporanga/SP               AVALIAR
-  50/64 Mirassolândia/SP           AVALIAR
-  51/64 São Sebastião do Paraíso/MG AVALIAR
-  52/64 Monte Carmelo/MG           AVALIAR
-  53/64 Pirassununga/SP            AVALIAR
-  54/64 Delfinópolis/MG            AVALIAR
-  55/64 Muzambinho/MG              AVALIAR
-  56/64 Alpinópolis/MG             AVALIAR
-  57/64 Palmeira d'Oeste/SP        AVALIAR
-  58/64 Rio Claro/SP               AVALIAR
-  59/64 Marília/SP                 AVALIAR
-  60/64 Casa Branca/SP             LER EDITAL
-  61/64 Araras/SP                  LER EDITAL
-  62/64 Ituverava/SP               NÃO COMPENSA
-  63/64 Araçatuba/SP               NÃO COMPENSA
-  64/64 Tambaú/SP                  NÃO COMPENSA
-
-Reanálise concluída: 64 licitações.
+Consultando o PNCP (leva alguns minutos)...
+  SP | Concorrência eletrônica  | página 1/13
+  SP | Concorrência eletrônica  | página 2/13
+  SP | Concorrência eletrônica  | página 3/13
+  SP | Concorrência eletrônica  | página 4/13
+  SP | Concorrência eletrônica  | página 5/13
+  SP | Concorrência eletrônica  | página 6/13
+  SP | Concorrência eletrônica  | página 7/13
+  SP | Concorrência eletrônica  | página 8/13
+  SP | Concorrência eletrônica  | página 9/13
+  SP | Concorrência eletrônica  | página 10/13
+  SP | Concorrência eletrônica  | página 11/13
+  SP | Concorrência eletrônica  | página 12/13
+  SP | Concorrência eletrônica  | página 13/13
+  SP | Concorrência presencial  | página 1/2
+  SP | Concorrência presencial  | página 2/2
+  SP | Pregão eletrônico        | página 1/72
+  SP | Pregão eletrônico        | página 2/72
+  SP | Pregão eletrônico        | página 3/72
+  SP | Pregão eletrônico        | página 4/72
+  SP | Pregão eletrônico        | página 5/70
+  SP | Pregão eletrônico        | página 6/70
+  SP | Pregão eletrônico        | página 7/70
+  SP | Pregão eletrônico        | página 8/70
+  SP | Pregão eletrônico        | página 9/70
+Traceback (most recent call last):
+  File "/home/runner/work/radar-licita-o-/radar-licita-o-/radar_licitacoes.py", line 535, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/radar-licita-o-/radar-licita-o-/radar_licitacoes.py", line 497, in main
+    brutos = buscar_pncp(perfil)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/radar-licita-o-/radar-licita-o-/radar_licitacoes.py", line 121, in buscar_pncp
+    resp = baixar_pagina(uf, mod, pag, data_final)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/radar-licita-o-/radar-licita-o-/radar_licitacoes.py", line 96, in baixar_pagina
+    with urllib.request.urlopen(req, timeout=90) as resp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1405, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1361, in do_open
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1478, in getresponse
+    response.begin()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 343, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 312, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
