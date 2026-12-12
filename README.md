@@ -17,7 +17,7 @@ Site que mostra, todo dia, as licitações **abertas** de obras e serviços de e
    - índices contábeis × balanço 2025;
    - parcelas de maior relevância (quantidades) × soma das CATs (`acervo_quantidades` no `perfil.json`);
    - CAO, profissional de outra modalidade, visita técnica obrigatória, garantia de proposta;
-   - prazo × ritmo da equipe, distância × tamanho da obra, sessão presencial longe.
+   - prazo de execução (informativo), distância × tamanho da obra, sessão presencial longe.
    Resultado: ✅ **Compensa**, ⚠️ **Avaliar**, 📄 **Ler edital** (arquivo ilegível) ou ❌ **Não compensa**, com o trecho do edital que justifica cada ponto.
 6. Dá uma nota de 0 a 100 e publica tudo em `docs/dados/radar.json`, que o site lê.
 

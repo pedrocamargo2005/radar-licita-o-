@@ -12,7 +12,7 @@ extrai o texto e confere, com base no perfil da Construtora Esquadro:
   - exigências que pesam: visita técnica obrigatória, garantia de proposta,
     certidão de acervo operacional (CAO), profissional de outra modalidade
   - exclusividade ME/EPP
-  - prazo de execução x ritmo que a equipe aguenta
+  - prazo de execução (informativo, com o valor por mês)
   - distância x tamanho da obra; sessão presencial longe
 
 Resultado: veredito "COMPENSA", "AVALIAR" ou "NÃO COMPENSA" + lista de pontos com o
@@ -411,12 +411,7 @@ def analisar_texto(t, item, perfil):
             txt = f"Prazo de execução: {n} {m.group(5)}"
             if valor and meses >= 0.5:
                 ritmo = valor / meses
-                cap_m = perfil.get("capacidade_mensal", 150000)
-                if ritmo > cap_m:
-                    add("alerta", txt + f" → {reais(ritmo)}/mês, acima do que a equipe atual costuma tocar "
-                                         f"(≈ {reais(cap_m)}/mês).", trecho(t, m.start(), m.end()))
-                else:
-                    add("info", txt + f" → {reais(ritmo)}/mês.", trecho(t, m.start(), m.end()))
+                add("info", txt + f" → {reais(ritmo)}/mês.", trecho(t, m.start(), m.end()))
             else:
                 add("info", txt + ".", trecho(t, m.start(), m.end()))
 
@@ -435,9 +430,6 @@ def pontos_gerais(item, perfil):
         pts.append({"nivel": "alerta", "texto": f"Obra pequena ({reais(valor)}) e longe ({km} km): "
                                                 "deslocamento e estadia comem a margem.", "trecho": ""})
     teto = perfil["capital_social"] / perfil["pct_capital_exigivel"]
-    if perfil.get("valor_ideal_max") and perfil["valor_ideal_max"] < valor <= teto:
-        pts.append({"nivel": "alerta", "texto": f"Obra de {reais(valor)}: acima de {reais(perfil['valor_ideal_max'])}, "
-                                                "grande para a equipe atual (mestre + 2 pedreiros).", "trecho": ""})
     if valor > teto:
         pts.append({"nivel": "alerta", "texto": f"Valor acima de {reais(teto)}: se o edital pedir 10% de capital/PL, "
                                                 "a empresa não alcança.", "trecho": ""})

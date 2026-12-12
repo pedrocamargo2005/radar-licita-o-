@@ -28,8 +28,6 @@
   "_capital": "Lei 14.133, art. 69, §4º: o edital pode exigir capital ou PL mínimo de até 10% do valor estimado. Com R$ 150 mil, a empresa atende essa exigência em qualquer licitação de até R$ 1,5 milhão.",
   "pct_capital_exigivel": 0.1,
   "valor_min": 15000,
-  "valor_ideal_max": 500000,
-  "_valor": "valor_ideal_max: teto de obra que a equipe atual (mestre + 2 pedreiros) toca com folga; maiores aparecem com menos pontos.",
   "limite_exclusivo_me": 80000,
   "acervo": [
     {
@@ -289,8 +287,6 @@
     "GE": 0.013
   },
   "_indices": "Balanço 2025 (ECD): ativo circulante R$ 152.008,77; passivo circulante R$ 2.008,77; sem exigível a longo prazo; PL R$ 150.000.",
-  "capacidade_mensal": 150000,
-  "_capacidade_mensal": "Estimativa de quanto a equipe atual executa por mês (em 2026 tocou duas obras de R$ 137 mil e R$ 173 mil em ~5 semanas). Ajuste se mudar a equipe.",
   "acervo_quantidades": [
     {
       "servico": "edificação (construção 280 m² + reforma 145 m²)",
