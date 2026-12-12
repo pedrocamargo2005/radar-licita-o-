@@ -1,98 +1,92 @@
 Radar de licitações - Construtora Esquadro
 Consultando o PNCP (leva alguns minutos)...
-  SP | Concorrência eletrônica  | página 1/13
-  SP | Concorrência eletrônica  | página 2/13
-  SP | Concorrência eletrônica  | página 3/13
-  SP | Concorrência eletrônica  | página 4/13
-  SP | Concorrência eletrônica  | página 5/13
-  SP | Concorrência eletrônica  | página 6/13
-  SP | Concorrência eletrônica  | página 7/13
-  SP | Concorrência eletrônica  | página 8/13
-  SP | Concorrência eletrônica  | página 9/13
-  SP | Concorrência eletrônica  | página 10/13
-  SP | Concorrência eletrônica  | página 11/13
-   aviso: SP/4 pág. 12: HTTP 429 - esperando 30s
-  SP | Concorrência eletrônica  | página 12/13
-  SP | Concorrência eletrônica  | página 13/13
+  SP | Concorrência eletrônica  | página 1/12
+  SP | Concorrência eletrônica  | página 2/12
+  SP | Concorrência eletrônica  | página 3/12
+  SP | Concorrência eletrônica  | página 4/12
+  SP | Concorrência eletrônica  | página 5/12
+  SP | Concorrência eletrônica  | página 6/12
+  SP | Concorrência eletrônica  | página 7/12
+  SP | Concorrência eletrônica  | página 8/12
+  SP | Concorrência eletrônica  | página 9/12
+  SP | Concorrência eletrônica  | página 10/12
+  SP | Concorrência eletrônica  | página 11/12
+  SP | Concorrência eletrônica  | página 12/12
   SP | Concorrência presencial  | página 1/2
   SP | Concorrência presencial  | página 2/2
-  SP | Pregão eletrônico        | página 1/68
-  SP | Pregão eletrônico        | página 2/68
-  SP | Pregão eletrônico        | página 3/68
-  SP | Pregão eletrônico        | página 4/68
-   aviso: SP/6 pág. 5: HTTP 429 - esperando 30s
-  SP | Pregão eletrônico        | página 5/68
-  SP | Pregão eletrônico        | página 6/68
-  SP | Pregão eletrônico        | página 7/68
-  SP | Pregão eletrônico        | página 8/68
-  SP | Pregão eletrônico        | página 9/68
-  SP | Pregão eletrônico        | página 10/68
-   aviso: SP/6 pág. 11: HTTP 429 - esperando 30s
-  SP | Pregão eletrônico        | página 11/68
-  SP | Pregão eletrônico        | página 12/68
-  SP | Pregão eletrônico        | página 13/68
-  SP | Pregão eletrônico        | página 14/68
-  SP | Pregão eletrônico        | página 15/68
-  SP | Pregão eletrônico        | página 16/68
-  SP | Pregão eletrônico        | página 17/68
-  SP | Pregão eletrônico        | página 18/68
-  SP | Pregão eletrônico        | página 19/68
-  SP | Pregão eletrônico        | página 20/68
-  SP | Pregão eletrônico        | página 21/68
-  SP | Pregão eletrônico        | página 22/68
-  SP | Pregão eletrônico        | página 23/68
-  SP | Pregão eletrônico        | página 24/68
-  SP | Pregão eletrônico        | página 25/68
-  SP | Pregão eletrônico        | página 26/68
-  SP | Pregão eletrônico        | página 27/68
-  SP | Pregão eletrônico        | página 28/68
-  SP | Pregão eletrônico        | página 29/68
-  SP | Pregão eletrônico        | página 30/68
-  SP | Pregão eletrônico        | página 31/68
-  SP | Pregão eletrônico        | página 32/68
-  SP | Pregão eletrônico        | página 33/68
-  SP | Pregão eletrônico        | página 34/68
-  SP | Pregão eletrônico        | página 35/68
-  SP | Pregão eletrônico        | página 36/68
-  SP | Pregão eletrônico        | página 37/68
-  SP | Pregão eletrônico        | página 38/68
-  SP | Pregão eletrônico        | página 39/68
-  SP | Pregão eletrônico        | página 40/68
-  SP | Pregão eletrônico        | página 41/68
-  SP | Pregão eletrônico        | página 42/68
-  SP | Pregão eletrônico        | página 43/68
-  SP | Pregão eletrônico        | página 44/68
-  SP | Pregão eletrônico        | página 45/68
-  SP | Pregão eletrônico        | página 46/68
-  SP | Pregão eletrônico        | página 47/68
-  SP | Pregão eletrônico        | página 48/68
-  SP | Pregão eletrônico        | página 49/68
-  SP | Pregão eletrônico        | página 50/68
-  SP | Pregão eletrônico        | página 51/68
-  SP | Pregão eletrônico        | página 52/68
-  SP | Pregão eletrônico        | página 53/68
-  SP | Pregão eletrônico        | página 54/68
-  SP | Pregão eletrônico        | página 55/68
-  SP | Pregão eletrônico        | página 56/68
-  SP | Pregão eletrônico        | página 57/68
-  SP | Pregão eletrônico        | página 58/68
-  SP | Pregão eletrônico        | página 59/68
-  SP | Pregão eletrônico        | página 60/68
-  SP | Pregão eletrônico        | página 61/68
-   aviso: SP/6 pág. 62: HTTP 429 - esperando 30s
-  SP | Pregão eletrônico        | página 62/68
-  SP | Pregão eletrônico        | página 63/68
-  SP | Pregão eletrônico        | página 64/68
-  SP | Pregão eletrônico        | página 65/68
-  SP | Pregão eletrônico        | página 66/68
-  SP | Pregão eletrônico        | página 67/68
-   aviso: SP/6 pág. 68: HTTP 429 - esperando 30s
-  SP | Pregão eletrônico        | página 68/68
-  SP | Pregão presencial        | página 1/2
-  SP | Pregão presencial        | página 2/2
+  SP | Pregão eletrônico        | página 1/66
+  SP | Pregão eletrônico        | página 2/66
+  SP | Pregão eletrônico        | página 3/66
+  SP | Pregão eletrônico        | página 4/66
+  SP | Pregão eletrônico        | página 5/66
+  SP | Pregão eletrônico        | página 6/66
+  SP | Pregão eletrônico        | página 7/66
+  SP | Pregão eletrônico        | página 8/66
+  SP | Pregão eletrônico        | página 9/66
+  SP | Pregão eletrônico        | página 10/66
+  SP | Pregão eletrônico        | página 11/66
+  SP | Pregão eletrônico        | página 12/66
+  SP | Pregão eletrônico        | página 13/66
+  SP | Pregão eletrônico        | página 14/66
+  SP | Pregão eletrônico        | página 15/66
+  SP | Pregão eletrônico        | página 16/66
+  SP | Pregão eletrônico        | página 17/66
+  SP | Pregão eletrônico        | página 18/66
+  SP | Pregão eletrônico        | página 19/66
+  SP | Pregão eletrônico        | página 20/66
+  SP | Pregão eletrônico        | página 21/66
+  SP | Pregão eletrônico        | página 22/66
+  SP | Pregão eletrônico        | página 23/66
+  SP | Pregão eletrônico        | página 24/66
+  SP | Pregão eletrônico        | página 25/66
+  SP | Pregão eletrônico        | página 26/66
+  SP | Pregão eletrônico        | página 27/66
+  SP | Pregão eletrônico        | página 28/66
+  SP | Pregão eletrônico        | página 29/66
+  SP | Pregão eletrônico        | página 30/66
+  SP | Pregão eletrônico        | página 31/66
+  SP | Pregão eletrônico        | página 32/66
+   aviso: SP/6 pág. 33: HTTP 429 - esperando 30s
+  SP | Pregão eletrônico        | página 33/66
+  SP | Pregão eletrônico        | página 34/66
+  SP | Pregão eletrônico        | página 35/66
+  SP | Pregão eletrônico        | página 36/66
+  SP | Pregão eletrônico        | página 37/66
+   aviso: SP/6 pág. 38: HTTP 429 - esperando 30s
+  SP | Pregão eletrônico        | página 38/66
+  SP | Pregão eletrônico        | página 39/66
+  SP | Pregão eletrônico        | página 40/66
+  SP | Pregão eletrônico        | página 41/66
+  SP | Pregão eletrônico        | página 42/66
+  SP | Pregão eletrônico        | página 43/66
+  SP | Pregão eletrônico        | página 44/66
+   aviso: SP/6 pág. 45: HTTP 429 - esperando 30s
+  SP | Pregão eletrônico        | página 45/66
+  SP | Pregão eletrônico        | página 46/66
+  SP | Pregão eletrônico        | página 47/66
+  SP | Pregão eletrônico        | página 48/66
+  SP | Pregão eletrônico        | página 49/66
+  SP | Pregão eletrônico        | página 50/66
+  SP | Pregão eletrônico        | página 51/66
+  SP | Pregão eletrônico        | página 52/66
+  SP | Pregão eletrônico        | página 53/66
+  SP | Pregão eletrônico        | página 54/66
+  SP | Pregão eletrônico        | página 55/66
+   aviso: SP/6 pág. 56: HTTP 429 - esperando 30s
+  SP | Pregão eletrônico        | página 56/66
+  SP | Pregão eletrônico        | página 57/66
+  SP | Pregão eletrônico        | página 58/66
+  SP | Pregão eletrônico        | página 59/66
+  SP | Pregão eletrônico        | página 60/66
+  SP | Pregão eletrônico        | página 61/66
+  SP | Pregão eletrônico        | página 62/66
+  SP | Pregão eletrônico        | página 63/66
+  SP | Pregão eletrônico        | página 64/66
+  SP | Pregão eletrônico        | página 65/66
+  SP | Pregão eletrônico        | página 66/66
+  SP | Pregão presencial        | página 1/1
   SP | Dispensa                 | página 1/10
   SP | Dispensa                 | página 2/10
-   aviso: SP/8 pág. 3: HTTP 429 - esperando 30s
   SP | Dispensa                 | página 3/10
   SP | Dispensa                 | página 4/10
   SP | Dispensa                 | página 5/10
@@ -113,127 +107,101 @@ Consultando o PNCP (leva alguns minutos)...
   MG | Concorrência eletrônica  | página 10/11
   MG | Concorrência eletrônica  | página 11/11
   MG | Concorrência presencial  | página 1/1
-  MG | Pregão eletrônico        | página 1/42
-  MG | Pregão eletrônico        | página 2/42
-  MG | Pregão eletrônico        | página 3/42
-  MG | Pregão eletrônico        | página 4/42
-  MG | Pregão eletrônico        | página 5/42
-  MG | Pregão eletrônico        | página 6/42
-   aviso: MG/6 pág. 7: HTTP 429 - esperando 30s
-  MG | Pregão eletrônico        | página 7/42
-  MG | Pregão eletrônico        | página 8/42
-  MG | Pregão eletrônico        | página 9/42
-  MG | Pregão eletrônico        | página 10/42
-  MG | Pregão eletrônico        | página 11/42
-  MG | Pregão eletrônico        | página 12/42
-  MG | Pregão eletrônico        | página 13/42
-  MG | Pregão eletrônico        | página 14/42
-  MG | Pregão eletrônico        | página 15/42
-  MG | Pregão eletrônico        | página 16/42
-  MG | Pregão eletrônico        | página 17/42
-  MG | Pregão eletrônico        | página 18/42
-  MG | Pregão eletrônico        | página 19/42
-  MG | Pregão eletrônico        | página 20/42
-  MG | Pregão eletrônico        | página 21/42
-  MG | Pregão eletrônico        | página 22/42
-  MG | Pregão eletrônico        | página 23/42
-  MG | Pregão eletrônico        | página 24/42
-  MG | Pregão eletrônico        | página 25/42
-  MG | Pregão eletrônico        | página 26/42
-   aviso: MG/6 pág. 27: HTTP 429 - esperando 30s
-  MG | Pregão eletrônico        | página 27/42
-  MG | Pregão eletrônico        | página 28/42
-  MG | Pregão eletrônico        | página 29/42
-  MG | Pregão eletrônico        | página 30/42
-  MG | Pregão eletrônico        | página 31/42
-  MG | Pregão eletrônico        | página 32/42
-  MG | Pregão eletrônico        | página 33/42
-  MG | Pregão eletrônico        | página 34/42
-  MG | Pregão eletrônico        | página 35/42
-  MG | Pregão eletrônico        | página 36/42
-  MG | Pregão eletrônico        | página 37/42
-  MG | Pregão eletrônico        | página 38/42
-  MG | Pregão eletrônico        | página 39/42
-  MG | Pregão eletrônico        | página 40/42
-   aviso: MG/6 pág. 41: HTTP 429 - esperando 30s
-  MG | Pregão eletrônico        | página 41/42
-  MG | Pregão eletrônico        | página 42/42
+  MG | Pregão eletrônico        | página 1/41
+  MG | Pregão eletrônico        | página 2/41
+  MG | Pregão eletrônico        | página 3/41
+  MG | Pregão eletrônico        | página 4/41
+  MG | Pregão eletrônico        | página 5/41
+   aviso: MG/6 pág. 6: HTTP 429 - esperando 30s
+  MG | Pregão eletrônico        | página 6/41
+  MG | Pregão eletrônico        | página 7/41
+  MG | Pregão eletrônico        | página 8/41
+  MG | Pregão eletrônico        | página 9/41
+  MG | Pregão eletrônico        | página 10/41
+  MG | Pregão eletrônico        | página 11/41
+  MG | Pregão eletrônico        | página 12/41
+  MG | Pregão eletrônico        | página 13/41
+  MG | Pregão eletrônico        | página 14/41
+  MG | Pregão eletrônico        | página 15/41
+  MG | Pregão eletrônico        | página 16/41
+  MG | Pregão eletrônico        | página 17/41
+  MG | Pregão eletrônico        | página 18/41
+  MG | Pregão eletrônico        | página 19/41
+  MG | Pregão eletrônico        | página 20/41
+  MG | Pregão eletrônico        | página 21/41
+  MG | Pregão eletrônico        | página 22/41
+  MG | Pregão eletrônico        | página 23/41
+  MG | Pregão eletrônico        | página 24/41
+  MG | Pregão eletrônico        | página 25/41
+  MG | Pregão eletrônico        | página 26/41
+  MG | Pregão eletrônico        | página 27/41
+  MG | Pregão eletrônico        | página 28/41
+  MG | Pregão eletrônico        | página 29/41
+  MG | Pregão eletrônico        | página 30/41
+  MG | Pregão eletrônico        | página 31/41
+  MG | Pregão eletrônico        | página 32/41
+  MG | Pregão eletrônico        | página 33/41
+  MG | Pregão eletrônico        | página 34/41
+  MG | Pregão eletrônico        | página 35/41
+  MG | Pregão eletrônico        | página 36/41
+  MG | Pregão eletrônico        | página 37/41
+  MG | Pregão eletrônico        | página 38/41
+  MG | Pregão eletrônico        | página 39/41
+  MG | Pregão eletrônico        | página 40/41
+  MG | Pregão eletrônico        | página 41/41
   MG | Pregão presencial        | página 1/1
   MG | Dispensa                 | página 1/8
   MG | Dispensa                 | página 2/8
   MG | Dispensa                 | página 3/8
   MG | Dispensa                 | página 4/8
   MG | Dispensa                 | página 5/8
-   aviso: MG/8 pág. 6: HTTP 429 - esperando 30s
   MG | Dispensa                 | página 6/8
   MG | Dispensa                 | página 7/8
   MG | Dispensa                 | página 8/8
-Buscando os editais de 94 licitações...
-Analisando os editais de 106 licitações...
-  2/106 Bauru/SP                   COMPENSA
+Buscando os editais de 89 licitações...
+Analisando os editais de 101 licitações...
+  2/101 Bauru/SP                   COMPENSA
    descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA ELABORAÇÃO DE PROJETO E EXEC
-  3/106 Araraquara/SP              NÃO COMPENSA
-  4/106 Guaimbê/SP                 NÃO COMPENSA
-  8/106 Guaraci/SP                 NÃO COMPENSA
-  10/106 Jaú/SP                     NÃO COMPENSA
-  14/106 Pirassununga/SP            AVALIAR
-  15/106 Pirassununga/SP            AVALIAR
-  16/106 Barretos/SP                AVALIAR
-  23/106 Pindorama/SP               AVALIAR
-  24/106 Leme/SP                    NÃO COMPENSA
+  12/101 Catanduva/SP               AVALIAR
+  19/101 Leme/SP                    NÃO COMPENSA
    descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA ESPECIALIZADA DE ENGENHARIA PARA EXECUÇÃO DA RE
-  25/106 Bebedouro/SP               AVALIAR
+  20/101 Bebedouro/SP               AVALIAR
    descartado (registro de preços no edital): Contratação de empresa especializada em engenharia civil, devidamente 
-  30/106 Mococa/SP                  AVALIAR
+  25/101 Mococa/SP                  AVALIAR
    descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA PASRA EXECUÇÃO DE SERVIÇOS DE ENGENHARIA DESTIN
-  36/106 Leme/SP                    COMPENSA
+  31/101 Leme/SP                    COMPENSA
    descartado (registro de preços no edital): CONSTRUÇÃO DA PRAÇA ITAMARATY E MONUMENTO AO PEREGRINO NO MUNICÍPIO DE
-  37/106 Leme/SP                    AVALIAR
+  32/101 Leme/SP                    AVALIAR
    descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DA OBRA DE ADEQUAÇÃ
-  38/106 Floreal/SP                 AVALIAR
+  33/101 Floreal/SP                 AVALIAR
    descartado (registro de preços no edital): Contratação de empresa especializada para a execução de obra de reform
-  51/106 Araraquara/SP              AVALIAR
-  52/106 Franca/SP                  NÃO COMPENSA
+  47/101 Franca/SP                  NÃO COMPENSA
    descartado (registro de preços no edital): [Portal de Compras Públicas] - Contratação de empresa de engenharia pa
-  54/106 Pirassununga/SP            AVALIAR
-  55/106 São Carlos/SP              COMPENSA
-  56/106 Altinópolis/SP             LER EDITAL
-  57/106 Monte Alto/SP              COMPENSA
+  52/101 Monte Alto/SP              COMPENSA
    descartado (registro de preços no edital): Contratação de empresa especializada na prestação de serviços de const
-  58/106 Guaimbê/SP                 COMPENSA
-  61/106 São Carlos/SP              AVALIAR
+  54/101 Ribeirão Corrente/SP       COMPENSA
+  57/101 São Carlos/SP              AVALIAR
    descartado (registro de preços no edital): Contratação de empresa especializada, no ramo de manutenção, engenhari
-  63/106 São José do Rio Preto/SP   AVALIAR
-   descartado (registro de preços no edital): Serviço de Reforma Predial da sede do 1ºGP DA 2ªCia do 16ºBPMI
-  67/106 São José do Rio Preto/SP   NÃO COMPENSA
+  62/101 São José do Rio Preto/SP   NÃO COMPENSA
    descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA NO RAMO DE ENGENHARIA PARA PRESTAÇÃO DE SERVIÇO
-  70/106 Icém/SP                    AVALIAR
-  71/106 Leme/SP                    AVALIAR
+  66/101 Bauru/SP                   AVALIAR
+  67/101 Leme/SP                    AVALIAR
    descartado (registro de preços no edital): Contratação de serviço de engenharia para a execução da construção de 
-  74/106 Cravinhos/SP               AVALIAR
-  76/106 Uberlândia/MG              AVALIAR
+  72/101 Uberlândia/MG              AVALIAR
    descartado (registro de preços no edital): CONTRATAÇÃO SEMI-INTEGRADA DE EMPRESA DE ENGENHARIA PARA EXECUÇÃO DE P
-  78/106 Uberlândia/MG              NÃO COMPENSA
-  79/106 Uberlândia/MG              LER EDITAL
-  81/106 Limeira do Oeste/MG        LER EDITAL
-  83/106 Alpinópolis/MG             AVALIAR
-  86/106 Uberlândia/MG              LER EDITAL
-  87/106 Guaranésia/MG              AVALIAR
-  88/106 Guaxupé/MG                 AVALIAR
+  83/101 Guaxupé/MG                 AVALIAR
    descartado (registro de preços no edital): Contratação de empresa especializada na área de engenharia civil e/ou 
-  92/106 Uberaba/MG                 NÃO COMPENSA
-  93/106 Araguari/MG                COMPENSA
+  88/101 Araguari/MG                COMPENSA
    descartado (registro de preços no edital): Contratação de serviços de engenharia comum de revitalização da Seção 
-  94/106 Frutal/MG                  COMPENSA
 
-7498 licitações abertas analisadas -> 90 oportunidades (39 novas). Relatório em: docs/dados
+7385 licitações abertas analisadas -> 86 oportunidades (7 novas). Relatório em: docs/dados
   [ 93] COMPENSA      Frutal/MG                      R$ 20.224,33  [LICITANET] - Refere-se a contratação de empresa para constr
   [ 86] COMPENSA      Araraquara/SP                  R$ 62.391,00  FORNECIMENTO E INSTALAÇÃO DE PISO DE BORRACHA, RUFO E CALHAS
-  [ 85] COMPENSA      Miguelópolis/SP               R$ 149.321,26  Contratação de empresa especializada para execução da reform
-  [ 85] COMPENSA      Icém/SP                       R$ 108.778,73  Contratação de empresa especializada para execução da obra d
   [ 85] COMPENSA      Barretos/SP                    R$ 86.065,85  Contratação de empresa especializada para a execução de serv
   [ 85] COMPENSA      Taiaçu/SP                     R$ 202.907,75  [Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECI
   [ 79] COMPENSA      Lençóis Paulista/SP            R$ 64.391,51  SERVICOS DE REFORMA DE IMOVEIS
   [ 78] COMPENSA      Votuporanga/SP                R$ 150.000,00  Contratação de empresa para fornecimento e instalação de equ
   [ 78] COMPENSA      Serrana/SP                     R$ 99.509,77  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRA C
   [ 78] COMPENSA      Araraquara/SP                 R$ 244.791,16  CONSTRUÇÃO DE CASA DE QUÍMICA DO CPR PARQUE SÃO PAULO E RESE
+  [ 78] COMPENSA      Sertãozinho/SP                R$ 340.853,88  Contratação de serviço de engenharia para construção da casa
+  [ 78] COMPENSA      Igarapava/SP                  R$ 172.131,26  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE ENGENHAR
