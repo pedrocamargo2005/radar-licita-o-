@@ -28,71 +28,71 @@ Analisando os editais de 87 licitações...
   4/87 Taiaçu/SP                  COMPENSA
   5/87 Lençóis Paulista/SP        COMPENSA
   6/87 Votuporanga/SP             COMPENSA
-  7/87 Serrana/SP                 LER EDITAL
-  8/87 Araraquara/SP              COMPENSA
+  7/87 Araraquara/SP              COMPENSA
+  8/87 Jaci/SP                    COMPENSA
   9/87 Sertãozinho/SP             COMPENSA
   10/87 Igarapava/SP               COMPENSA
   11/87 Ribeirão Corrente/SP       COMPENSA
   12/87 Guatapará/SP               COMPENSA
-  13/87 Guzolândia/SP              COMPENSA
-  14/87 Passos/MG                  COMPENSA
-  15/87 Santa Rita do Passa Quatro/SP COMPENSA
-  16/87 Delfinópolis/MG            COMPENSA
-  17/87 Jaú/SP                     COMPENSA
-  18/87 Lençóis Paulista/SP        COMPENSA
-  19/87 Passos/MG                  COMPENSA
-  20/87 São Carlos/SP              COMPENSA
-  21/87 Jaú/SP                     COMPENSA
-  22/87 Lençóis Paulista/SP        COMPENSA
-  23/87 Guaimbê/SP                 COMPENSA
-  24/87 São Carlos/SP              COMPENSA
+  13/87 Guaraci/SP                 COMPENSA
+  14/87 Guzolândia/SP              COMPENSA
+  15/87 Passos/MG                  COMPENSA
+  16/87 Santa Rita do Passa Quatro/SP COMPENSA
+  17/87 Delfinópolis/MG            COMPENSA
+  18/87 Jaú/SP                     COMPENSA
+  19/87 Lençóis Paulista/SP        COMPENSA
+  20/87 Passos/MG                  COMPENSA
+  21/87 São Carlos/SP              COMPENSA
+  22/87 Jaú/SP                     COMPENSA
+  23/87 Lençóis Paulista/SP        COMPENSA
+  24/87 Guaimbê/SP                 COMPENSA
   25/87 São Carlos/SP              COMPENSA
-  26/87 Araraquara/SP              COMPENSA
+  26/87 São Carlos/SP              COMPENSA
   27/87 Araraquara/SP              COMPENSA
   28/87 Araraquara/SP              COMPENSA
   29/87 Araraquara/SP              COMPENSA
-  30/87 Batatais/SP                COMPENSA
-  31/87 Avanhandava/SP             COMPENSA
-  32/87 Araraquara/SP              COMPENSA
-  33/87 Cravinhos/SP               AVALIAR
-  34/87 Serrana/SP                 AVALIAR
-  35/87 Icém/SP                    AVALIAR
-  36/87 Arceburgo/MG               AVALIAR
-  37/87 Bauru/SP                   AVALIAR
-  38/87 Pirassununga/SP            AVALIAR
-  39/87 Serra Azul/SP              AVALIAR
-  40/87 Jaci/SP                    COMPENSA
-  41/87 Guaraci/SP                 COMPENSA
+  30/87 Araraquara/SP              COMPENSA
+  31/87 Batatais/SP                COMPENSA
+  32/87 Avanhandava/SP             COMPENSA
+  33/87 Delfinópolis/MG            COMPENSA
+  34/87 Brejo Alegre/SP            COMPENSA
+  35/87 Brejo Alegre/SP            COMPENSA
+  36/87 Lençóis Paulista/SP        COMPENSA
+  37/87 Guaranésia/MG              COMPENSA
+  38/87 Meridiano/SP               COMPENSA
+  39/87 Araraquara/SP              COMPENSA
+  40/87 Cravinhos/SP               AVALIAR
+  41/87 Serrana/SP                 AVALIAR
   42/87 Icém/SP                    AVALIAR
-  43/87 Pirassununga/SP            AVALIAR
-  44/87 Lins/SP                    AVALIAR
+  43/87 Arceburgo/MG               AVALIAR
+  44/87 Bauru/SP                   AVALIAR
   45/87 Pirassununga/SP            AVALIAR
-  46/87 Igarapava/SP               AVALIAR
-  47/87 Brodowski/SP               AVALIAR
-  48/87 Nuporanga/SP               AVALIAR
-  49/87 Mirassolândia/SP           AVALIAR
-  50/87 Pindorama/SP               AVALIAR
-  51/87 Barretos/SP                AVALIAR
-  52/87 Catanduva/SP               AVALIAR
-  53/87 Nova Granada/SP            AVALIAR
-  54/87 São Sebastião do Paraíso/MG AVALIAR
-  55/87 Delfinópolis/MG            COMPENSA
-  56/87 Alpinópolis/MG             AVALIAR
-  57/87 Alpinópolis/MG             AVALIAR
-  58/87 Muzambinho/MG              AVALIAR
-  59/87 Brejo Alegre/SP            COMPENSA
-  60/87 Brejo Alegre/SP            COMPENSA
-  61/87 Palmeira d'Oeste/SP        AVALIAR
-  62/87 Lençóis Paulista/SP        COMPENSA
-  63/87 Indiaporã/SP               AVALIAR
-  64/87 Guaranésia/MG              COMPENSA
-  65/87 Meridiano/SP               COMPENSA
-  66/87 Rio Claro/SP               AVALIAR
-  67/87 Araraquara/SP              AVALIAR
-  68/87 Pirassununga/SP            AVALIAR
-  69/87 Itirapina/SP               AVALIAR
-  70/87 Marília/SP                 AVALIAR
-  71/87 Casa Branca/SP             LER EDITAL
+  46/87 Serra Azul/SP              AVALIAR
+  47/87 Icém/SP                    AVALIAR
+  48/87 Pirassununga/SP            AVALIAR
+  49/87 Lins/SP                    AVALIAR
+  50/87 Pirassununga/SP            AVALIAR
+  51/87 Igarapava/SP               AVALIAR
+  52/87 Brodowski/SP               AVALIAR
+  53/87 Nuporanga/SP               AVALIAR
+  54/87 Mirassolândia/SP           AVALIAR
+  55/87 Pindorama/SP               AVALIAR
+  56/87 Barretos/SP                AVALIAR
+  57/87 Catanduva/SP               AVALIAR
+  58/87 Nova Granada/SP            AVALIAR
+  59/87 São Sebastião do Paraíso/MG AVALIAR
+  60/87 Alpinópolis/MG             AVALIAR
+  61/87 Alpinópolis/MG             AVALIAR
+  62/87 Muzambinho/MG              AVALIAR
+  63/87 Palmeira d'Oeste/SP        AVALIAR
+  64/87 Indiaporã/SP               AVALIAR
+  65/87 Rio Claro/SP               AVALIAR
+  66/87 Araraquara/SP              AVALIAR
+  67/87 Pirassununga/SP            AVALIAR
+  68/87 Itirapina/SP               AVALIAR
+  69/87 Marília/SP                 AVALIAR
+  70/87 Casa Branca/SP             LER EDITAL
+  71/87 Serrana/SP                 COMPENSA
   72/87 Araras/SP                  LER EDITAL
   73/87 Serra Azul/SP              LER EDITAL
   74/87 Serra Azul/SP              LER EDITAL
