@@ -587,16 +587,47 @@ def manter_bll_anteriores(achados, saida):
     return achados
 
 
+def renotar(a, novo):
+    """Atualiza nota, prioridade e alertas de um achado com o cálculo atual (mantém a análise do edital)."""
+    if novo:
+        for k in ("nota", "prioridade", "alertas", "capital"):
+            if k in novo:
+                a[k] = novo[k]
+
+
+def bll_recalculado(caminho, perfil):
+    """Recalcula, com o perfil atual, os itens da varredura do BLL (chave: controle_pncp)."""
+    if not caminho or not os.path.exists(caminho):
+        return {}
+    with open(caminho, encoding="utf-8") as f:
+        brutos = json.load(f)
+    if isinstance(brutos, dict):
+        brutos = brutos.get("itens", [])
+    nomes = {}
+    with open(os.path.join(PASTA, "municipios_raio.csv"), encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            nomes[normalizar(r["municipio"]).replace("'", "").upper() + "-" + r["uf"]] = f'{r["municipio"]}/{r["uf"]}'
+    out = {}
+    for b in brutos:
+        res, _ = converter_bll(expandir_bll(b), perfil, nomes)
+        if res:
+            out[res["controle_pncp"]] = res
+    return out
+
+
 def reanalisar(perfil, saida, bll=None, forcar=True):
     """Refaz só a análise dos editais da última busca (rápido; não consulta a lista inteira do PNCP)."""
     with open(os.path.join(saida, "radar.json"), encoding="utf-8") as f:
         dados = json.load(f)
     agora = dt.datetime.now().isoformat()
     achados, contagem = [], dict(dados.get("contagem") or {})
+    municipios = carregar_municipios() if forcar else {}
+    bll_atual = bll_recalculado(bll, perfil) if forcar else {}
     for a in dados["itens"]:
         if (a.get("encerramento_iso") or "9999") < agora:
             continue
         if a.get("fonte") == "BLL":
+            renotar(a, bll_atual.get(a["controle_pncp"]))
             achados.append(a)
             continue
         info = consulta_compra(a["controle_pncp"]) if forcar else None
@@ -607,6 +638,9 @@ def reanalisar(perfil, saida, bll=None, forcar=True):
             continue
         if info and not a.get("link_sistema"):
             a["link_sistema"] = arrumar_link(info.get("linkSistemaOrigem") or info.get("linkProcessoEletronico"))
+        if info:
+            # refaz a nota e os alertas com o perfil.json atual
+            renotar(a, analisar(info, perfil, municipios)[0])
         achados.append(a)
     achados = juntar_bll(achados, bll, perfil, contagem)
     sem_docs = [a for a in achados if not a.get("documentos") and a.get("fonte") != "BLL"]
