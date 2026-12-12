@@ -246,11 +246,8 @@ def analisar(reg, perfil, municipios):
     elif valor < perfil["valor_min"]:
         nota += 3
         alertas.append("valor muito baixo")
-    elif valor <= perfil["valor_ideal_max"]:
-        nota += 20
     elif valor <= teto_capital:
-        nota += 8
-        alertas.append("obra grande para a equipe atual")
+        nota += 20
     else:
         alertas.append(f"acima de {reais(teto_capital)}: capital pode não bastar se o edital exigir 10%")
     if 0 < valor <= perfil["limite_exclusivo_me"]:
@@ -426,7 +423,7 @@ def gravar(achados, perfil, saida, novos, contagem, total_bruto):
           "O robô baixa o edital (e o termo de referência) do PNCP, lê o texto e confere: registro de preços "
           "(descarta), capital/PL mínimo × R$ 150 mil, índices × balanço 2025, parcelas de maior relevância × soma das "
           "[[Acervo técnico - CATs|CATs]], CAO, profissional de outra modalidade, visita técnica obrigatória, garantia "
-          "de proposta, prazo × ritmo da equipe e distância × tamanho da obra. É triagem: confira no edital.", ""]
+          "de proposta, prazo de execução e distância × tamanho da obra. É triagem: confira no edital.", ""]
     with open(os.path.join(saida, "Radar de licitações.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(L))
 
@@ -515,10 +512,8 @@ def converter_bll(item, perfil, nomes):
         alertas.append("valor sigiloso/não informado")
     elif valor < perfil["valor_min"]:
         nota += 3
-    elif valor <= perfil["valor_ideal_max"]:
-        nota += 20
     elif valor <= teto:
-        nota += 8
+        nota += 20
     if 0 < valor <= perfil["limite_exclusivo_me"] or (item.get("me") or "").upper().startswith("SIM"):
         nota += 8
         alertas.append("exclusiva ME/EPP" if (item.get("me") or "").upper().startswith("SIM")
