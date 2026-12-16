@@ -1,92 +1,198 @@
 Radar de licitações - Construtora Esquadro
 Consultando o PNCP (leva alguns minutos)...
-   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de SP/4 pág. 1
-  SP | Concorrência eletrônica  | página 1/1
-   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de SP/5 pág. 1
-  SP | Concorrência presencial  | página 1/1
-   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de SP/6 pág. 1
-  SP | Pregão eletrônico        | página 1/1
-   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de SP/7 pág. 1
+  SP | Concorrência eletrônica  | página 1/11
+  SP | Concorrência eletrônica  | página 2/11
+  SP | Concorrência eletrônica  | página 3/11
+  SP | Concorrência eletrônica  | página 4/11
+  SP | Concorrência eletrônica  | página 5/11
+  SP | Concorrência eletrônica  | página 6/11
+   aviso: SP/4 pág. 7: HTTP 429 - esperando 30s
+  SP | Concorrência eletrônica  | página 7/11
+  SP | Concorrência eletrônica  | página 8/11
+  SP | Concorrência eletrônica  | página 9/11
+  SP | Concorrência eletrônica  | página 10/11
+  SP | Concorrência eletrônica  | página 11/11
+  SP | Concorrência presencial  | página 1/2
+  SP | Concorrência presencial  | página 2/2
+  SP | Pregão eletrônico        | página 1/55
+  SP | Pregão eletrônico        | página 2/55
+   aviso: SP/6 pág. 3: HTTP 429 - esperando 30s
+  SP | Pregão eletrônico        | página 3/55
+  SP | Pregão eletrônico        | página 4/55
+  SP | Pregão eletrônico        | página 5/55
+  SP | Pregão eletrônico        | página 6/55
+  SP | Pregão eletrônico        | página 7/55
+  SP | Pregão eletrônico        | página 8/55
+   aviso: SP/6 pág. 9: HTTP 429 - esperando 30s
+  SP | Pregão eletrônico        | página 9/55
+  SP | Pregão eletrônico        | página 10/55
+  SP | Pregão eletrônico        | página 11/55
+  SP | Pregão eletrônico        | página 12/55
+  SP | Pregão eletrônico        | página 13/55
+  SP | Pregão eletrônico        | página 14/55
+   aviso: SP/6 pág. 15: HTTP 429 - esperando 30s
+  SP | Pregão eletrônico        | página 15/55
+  SP | Pregão eletrônico        | página 16/55
+  SP | Pregão eletrônico        | página 17/55
+  SP | Pregão eletrônico        | página 18/55
+  SP | Pregão eletrônico        | página 19/55
+  SP | Pregão eletrônico        | página 20/55
+  SP | Pregão eletrônico        | página 21/55
+  SP | Pregão eletrônico        | página 22/55
+  SP | Pregão eletrônico        | página 23/55
+  SP | Pregão eletrônico        | página 24/55
+   aviso: SP/6 pág. 25: HTTP 429 - esperando 30s
+  SP | Pregão eletrônico        | página 25/55
+  SP | Pregão eletrônico        | página 26/55
+  SP | Pregão eletrônico        | página 27/55
+  SP | Pregão eletrônico        | página 28/55
+  SP | Pregão eletrônico        | página 29/55
+  SP | Pregão eletrônico        | página 30/55
+   aviso: SP/6 pág. 31: HTTP 429 - esperando 30s
+  SP | Pregão eletrônico        | página 31/55
+  SP | Pregão eletrônico        | página 32/55
+  SP | Pregão eletrônico        | página 33/55
+  SP | Pregão eletrônico        | página 34/55
+  SP | Pregão eletrônico        | página 35/55
+   aviso: SP/6 pág. 36: HTTP 429 - esperando 30s
+  SP | Pregão eletrônico        | página 36/55
+  SP | Pregão eletrônico        | página 37/55
+  SP | Pregão eletrônico        | página 38/55
+  SP | Pregão eletrônico        | página 39/55
+  SP | Pregão eletrônico        | página 40/55
+  SP | Pregão eletrônico        | página 41/55
+  SP | Pregão eletrônico        | página 42/55
+  SP | Pregão eletrônico        | página 43/55
+   aviso: SP/6 pág. 44: HTTP 429 - esperando 30s
+  SP | Pregão eletrônico        | página 44/55
+  SP | Pregão eletrônico        | página 45/55
+  SP | Pregão eletrônico        | página 46/55
+  SP | Pregão eletrônico        | página 47/55
+  SP | Pregão eletrônico        | página 48/55
+  SP | Pregão eletrônico        | página 49/55
+   aviso: SP/6 pág. 50: HTTP 429 - esperando 30s
+  SP | Pregão eletrônico        | página 50/55
+  SP | Pregão eletrônico        | página 51/55
+  SP | Pregão eletrônico        | página 52/55
+  SP | Pregão eletrônico        | página 53/55
+  SP | Pregão eletrônico        | página 54/55
+  SP | Pregão eletrônico        | página 55/55
   SP | Pregão presencial        | página 1/1
-   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de SP/8 pág. 1
-  SP | Dispensa                 | página 1/1
-   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de MG/4 pág. 1
-  MG | Concorrência eletrônica  | página 1/1
-   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de MG/5 pág. 1
+  SP | Dispensa                 | página 1/7
+  SP | Dispensa                 | página 2/7
+  SP | Dispensa                 | página 3/7
+  SP | Dispensa                 | página 4/7
+  SP | Dispensa                 | página 5/7
+  SP | Dispensa                 | página 6/7
+  SP | Dispensa                 | página 7/7
+  MG | Concorrência eletrônica  | página 1/9
+  MG | Concorrência eletrônica  | página 2/9
+  MG | Concorrência eletrônica  | página 3/9
+  MG | Concorrência eletrônica  | página 4/9
+   aviso: MG/4 pág. 5: HTTP 429 - esperando 30s
+  MG | Concorrência eletrônica  | página 5/9
+  MG | Concorrência eletrônica  | página 6/9
+  MG | Concorrência eletrônica  | página 7/9
+  MG | Concorrência eletrônica  | página 8/9
+  MG | Concorrência eletrônica  | página 9/9
   MG | Concorrência presencial  | página 1/1
-   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de MG/6 pág. 1
-  MG | Pregão eletrônico        | página 1/1
-   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de MG/7 pág. 1
+  MG | Pregão eletrônico        | página 1/35
+   aviso: MG/6 pág. 2: HTTP 429 - esperando 30s
+  MG | Pregão eletrônico        | página 2/35
+  MG | Pregão eletrônico        | página 3/35
+  MG | Pregão eletrônico        | página 4/35
+  MG | Pregão eletrônico        | página 5/35
+  MG | Pregão eletrônico        | página 6/35
+  MG | Pregão eletrônico        | página 7/35
+  MG | Pregão eletrônico        | página 8/35
+  MG | Pregão eletrônico        | página 9/35
+   aviso: MG/6 pág. 10: HTTP 429 - esperando 30s
+  MG | Pregão eletrônico        | página 10/35
+  MG | Pregão eletrônico        | página 11/35
+  MG | Pregão eletrônico        | página 12/35
+  MG | Pregão eletrônico        | página 13/35
+  MG | Pregão eletrônico        | página 14/35
+  MG | Pregão eletrônico        | página 15/35
+  MG | Pregão eletrônico        | página 16/35
+   aviso: MG/6 pág. 17: HTTP 429 - esperando 30s
+  MG | Pregão eletrônico        | página 17/35
+  MG | Pregão eletrônico        | página 18/35
+  MG | Pregão eletrônico        | página 19/35
+  MG | Pregão eletrônico        | página 20/35
+  MG | Pregão eletrônico        | página 21/35
+  MG | Pregão eletrônico        | página 22/35
+   aviso: MG/6 pág. 23: HTTP 429 - esperando 30s
+  MG | Pregão eletrônico        | página 23/35
+  MG | Pregão eletrônico        | página 24/35
+  MG | Pregão eletrônico        | página 25/35
+  MG | Pregão eletrônico        | página 26/35
+  MG | Pregão eletrônico        | página 27/35
+  MG | Pregão eletrônico        | página 28/35
+  MG | Pregão eletrônico        | página 29/35
+   aviso: MG/6 pág. 30: HTTP 429 - esperando 30s
+  MG | Pregão eletrônico        | página 30/35
+  MG | Pregão eletrônico        | página 31/35
+  MG | Pregão eletrônico        | página 32/35
+  MG | Pregão eletrônico        | página 33/35
+  MG | Pregão eletrônico        | página 34/35
+  MG | Pregão eletrônico        | página 35/35
   MG | Pregão presencial        | página 1/1
-   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de MG/8 pág. 1
-  MG | Dispensa                 | página 1/1
-Buscando os editais de 0 licitações...
-Analisando os editais de 6 licitações...
+   aviso: MG/8 pág. 1: HTTP 429 - esperando 30s
+  MG | Dispensa                 | página 1/7
+  MG | Dispensa                 | página 2/7
+  MG | Dispensa                 | página 3/7
+  MG | Dispensa                 | página 4/7
+  MG | Dispensa                 | página 5/7
+  MG | Dispensa                 | página 6/7
+  MG | Dispensa                 | página 7/7
+Buscando os editais de 75 licitações...
+Analisando os editais de 81 licitações...
+  1/81 Bauru/SP                   NÃO COMPENSA
+   descartado (registro de preços no edital): Construção de reservatório apoiado circular para água potável com volu
+  3/81 Bauru/SP                   COMPENSA
+   descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA ELABORAÇÃO DE PROJETO E EXEC
+  12/81 Leme/SP                    NÃO COMPENSA
+   descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA ESPECIALIZADA DE ENGENHARIA PARA EXECUÇÃO DA RE
+  13/81 Bebedouro/SP               AVALIAR
+   descartado (registro de preços no edital): Contratação de empresa especializada em engenharia civil, devidamente 
+  18/81 Mococa/SP                  AVALIAR
+   descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA PASRA EXECUÇÃO DE SERVIÇOS DE ENGENHARIA DESTIN
+  23/81 Leme/SP                    COMPENSA
+   descartado (registro de preços no edital): CONSTRUÇÃO DA PRAÇA ITAMARATY E MONUMENTO AO PEREGRINO NO MUNICÍPIO DE
+  24/81 Leme/SP                    AVALIAR
+   descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DA OBRA DE ADEQUAÇÃ
+  25/81 Floreal/SP                 AVALIAR
+   descartado (registro de preços no edital): Contratação de empresa especializada para a execução de obra de reform
+  39/81 Franca/SP                  NÃO COMPENSA
+   descartado (registro de preços no edital): [Portal de Compras Públicas] - Contratação de empresa de engenharia pa
+  44/81 Monte Alto/SP              COMPENSA
+   descartado (registro de preços no edital): Contratação de empresa especializada na prestação de serviços de const
+  49/81 Itápolis/SP                AVALIAR
+  50/81 Serrana/SP                 COMPENSA
+  51/81 Jaú/SP                     NÃO COMPENSA
+  53/81 São Carlos/SP              AVALIAR
+   descartado (registro de preços no edital): Contratação de empresa especializada, no ramo de manutenção, engenhari
+  56/81 São José do Rio Preto/SP   NÃO COMPENSA
+   descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA NO RAMO DE ENGENHARIA PARA PRESTAÇÃO DE SERVIÇO
+  61/81 Ibitinga/SP                AVALIAR
+  62/81 São José do Rio Pardo/SP   AVALIAR
+  68/81 Guaxupé/MG                 COMPENSA
+   descartado (registro de preços no edital): Contratação de empresa especializada na área de engenharia civil e/ou 
+  69/81 Guaxupé/MG                 COMPENSA
+   descartado (registro de preços no edital): Contratação de empresa especializada na área de engenharia civil e/ou 
+  71/81 Uberaba/MG                 NÃO COMPENSA
+  72/81 Araguari/MG                COMPENSA
+   descartado (registro de preços no edital): Contratação de serviços de engenharia comum de revitalização da Seção 
+  74/81 Uberaba/MG                 COMPENSA
 
-0 licitações abertas analisadas -> 6 oportunidades (0 novas). Relatório em: docs/dados
-  [ 78] AVALIAR       Serra Azul/SP                 R$ 229.999,64  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DA OBRA
-  [ 65] AVALIAR       Nova Granada/SP             R$ 2.800.000,00  Contratação de empresa especializada no ramo da construção c
-  [ 59] AVALIAR       Indiaporã/SP                  R$ 124.790,75  Contratação de empresa especializada para a execução de obra
-  [ 51] AVALIAR       Itirapina/SP                R$ 1.186.643,61  contratação de empresa especializada para execução de obras 
-  [ 78] LER EDITAL    Serra Azul/SP               R$ 1.433.830,71  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DE OBRA
-  [ 78] LER EDITAL    Serra Azul/SP                 R$ 918.517,94  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DE SERV
+6277 licitações abertas analisadas -> 66 oportunidades (12 novas). Relatório em: docs/dados
+  [ 93] COMPENSA      Frutal/MG                      R$ 20.224,33  [LICITANET] - Refere-se a contratação de empresa para constr
+  [ 86] COMPENSA      Uberaba/MG                     R$ 75.563,02  Aquisição de utensílios de cozinha e mobiliário, materiais d
+  [ 86] COMPENSA      Serrana/SP                     R$ 64.714,72  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUTAR A SEGUNDA
+  [ 85] COMPENSA      Barretos/SP                    R$ 86.065,85  Contratação de empresa especializada para a execução de serv
+  [ 85] COMPENSA      Taiaçu/SP                     R$ 202.907,75  [Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECI
+  [ 78] COMPENSA      Uberaba/MG                    R$ 114.197,39  Contratação, por dispensa de licitação, de empresa especiali
+  [ 78] COMPENSA      Serrana/SP                     R$ 99.509,77  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRA C
+  [ 78] COMPENSA      Araraquara/SP                 R$ 244.791,16  CONSTRUÇÃO DE CASA DE QUÍMICA DO CPR PARQUE SÃO PAULO E RESE
+  [ 78] COMPENSA      Jaci/SP                       R$ 365.707,86  Contratação de empresa especializada, sob o regime de emprei
+  [ 78] COMPENSA      Sertãozinho/SP                R$ 340.853,88  Contratação de serviço de engenharia para construção da casa
