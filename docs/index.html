@@ -224,6 +224,7 @@ fetch('dados/radar.json', {cache:'no-store'}).then(r => r.json()).then(d => {
     [abertos.filter(a=>veredito(a)==='NÃO COMPENSA').length, '❌ não compensam'],
     [abertos.filter(a=>a.novo).length, 'novas desde a última busca'],
   ].map(([n,t]) => `<div class="stat"><b>${n}</b><span>${t}</span></div>`).join('');
+  if (d.aviso) { const av=document.createElement('div'); av.style.cssText='background:#fff4e0;color:#9a5b00;border:1px solid #f0d199;border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:13.5px'; av.textContent='⚠️ '+d.aviso; document.querySelector('main').prepend(av); }
   ['q','ver','uf','km','vmax','ord','prazo'].forEach(id => document.getElementById(id).addEventListener('input', render));
   render();
 }).catch(() => { document.getElementById('sub').textContent = 'Não consegui carregar os dados (dados/radar.json).'; });

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:          # botão "Run workflow": busca completa na hora
   push:                       # mudou o robô ou o perfil: só refaz a análise dos editais já encontrados
     branches: [main]
-    paths: ["radar_licitacoes.py", "analise_edital.py", "perfil.json", "bll/varredura.json"]
+    paths: ["radar_licitacoes.py", "analise_edital.py", "perfil.json", "bll/varredura.json", ".rodar-busca"]
 
 permissions:
   contents: write
@@ -36,7 +36,9 @@ jobs:
         run: |
           MUDOU=$(git diff --name-only HEAD~1 HEAD)
           echo "$MUDOU"
-          if echo "$MUDOU" | grep -qE "radar_licitacoes.py|analise_edital.py|perfil.json"; then
+          if echo "$MUDOU" | grep -q ".rodar-busca"; then
+            python radar_licitacoes.py --saida docs/dados 2>&1 | tee docs/dados/log.txt
+          elif echo "$MUDOU" | grep -qE "radar_licitacoes.py|analise_edital.py|perfil.json"; then
             python radar_licitacoes.py --saida docs/dados --reanalisar --bll bll/varredura.json 2>&1 | tee docs/dados/log.txt
           else
             python radar_licitacoes.py --saida docs/dados --reanalisar --so-novos --bll bll/varredura.json 2>&1 | tee docs/dados/log.txt

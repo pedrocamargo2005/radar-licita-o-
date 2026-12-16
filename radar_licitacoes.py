@@ -109,17 +109,20 @@ def baixar_pagina(uf, modalidade, pagina, data_final, tentativas=6):
             print(f"   aviso: {uf}/{modalidade} pág. {pagina}: {e} - tentando de novo em {espera}s")
             time.sleep(espera)
     print(f"   ERRO: desisti de {uf}/{modalidade} pág. {pagina}")
-    return {"data": [], "totalPaginas": 0}
+    return {"data": [], "totalPaginas": 0, "falhou": True}
 
 
 def buscar_pncp(perfil):
     data_final = (dt.date.today() + dt.timedelta(days=perfil["dias_a_frente"])).strftime("%Y%m%d")
     registros = []
+    buscar_pncp.falhas, buscar_pncp.pedidos = 0, 0
     for uf in perfil["ufs"]:
         for mod in perfil["modalidades"]:
             pag, total = 1, 1
             while pag <= total:
                 resp = baixar_pagina(uf, mod, pag, data_final)
+                buscar_pncp.pedidos += 1
+                buscar_pncp.falhas += 1 if resp.get("falhou") else 0
                 total = resp.get("totalPaginas") or 0
                 registros.extend(resp.get("data") or [])
                 print(f"  {uf} | {MODALIDADES.get(mod, mod):<24} | página {pag}/{max(total, 1)}")
@@ -682,6 +685,20 @@ def main():
     else:
         print("Consultando o PNCP (leva alguns minutos)...")
         brutos = buscar_pncp(perfil)
+        if not brutos or buscar_pncp.falhas > buscar_pncp.pedidos / 2:
+            # PNCP fora do ar: não apaga o site; mantém a lista anterior (sem as encerradas)
+            print(f"\nPNCP não respondeu ({buscar_pncp.falhas} de {buscar_pncp.pedidos} consultas falharam). "
+                  "Mantendo a lista da última busca.")
+            p = os.path.join(args.saida, "radar.json")
+            with open(p, encoding="utf-8") as f:
+                ant = json.load(f)
+            agora = dt.datetime.now().isoformat()
+            ant["itens"] = [a for a in ant["itens"] if (a.get("encerramento_iso") or "9999") > agora]
+            ant["aviso"] = (f"O PNCP não respondeu na busca de {dt.datetime.now().strftime('%d/%m/%Y %H:%M')}; "
+                            f"a lista abaixo é a da busca de {ant.get('atualizado', '')} (sem as já encerradas).")
+            with open(p, "w", encoding="utf-8") as f:
+                json.dump(ant, f, ensure_ascii=False)
+            return 1
 
     vistos_arq = os.path.join(args.saida, "vistos.json")
     vistos = set()
