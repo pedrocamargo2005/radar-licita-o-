@@ -1,187 +1,84 @@
 Radar de licitações - Construtora Esquadro
 Consultando o PNCP (leva alguns minutos)...
-  SP | Concorrência eletrônica  | página 1/12
-  SP | Concorrência eletrônica  | página 2/12
-  SP | Concorrência eletrônica  | página 3/12
-  SP | Concorrência eletrônica  | página 4/12
-  SP | Concorrência eletrônica  | página 5/12
-  SP | Concorrência eletrônica  | página 6/12
-  SP | Concorrência eletrônica  | página 7/12
-  SP | Concorrência eletrônica  | página 8/12
-  SP | Concorrência eletrônica  | página 9/12
-  SP | Concorrência eletrônica  | página 10/12
-  SP | Concorrência eletrônica  | página 11/12
-  SP | Concorrência eletrônica  | página 12/12
+   aviso: SP/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: SP/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: SP/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: SP/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: SP/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: SP/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de SP/4 pág. 1
+  SP | Concorrência eletrônica  | página 1/1
+   aviso: SP/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: SP/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: SP/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: SP/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: SP/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: SP/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de SP/5 pág. 1
   SP | Concorrência presencial  | página 1/1
-  SP | Pregão eletrônico        | página 1/55
-  SP | Pregão eletrônico        | página 2/55
-  SP | Pregão eletrônico        | página 3/55
-  SP | Pregão eletrônico        | página 4/55
-  SP | Pregão eletrônico        | página 5/55
-  SP | Pregão eletrônico        | página 6/55
-  SP | Pregão eletrônico        | página 7/55
-  SP | Pregão eletrônico        | página 8/55
-  SP | Pregão eletrônico        | página 9/55
-  SP | Pregão eletrônico        | página 10/55
-  SP | Pregão eletrônico        | página 11/55
-  SP | Pregão eletrônico        | página 12/55
-  SP | Pregão eletrônico        | página 13/55
-  SP | Pregão eletrônico        | página 14/55
-  SP | Pregão eletrônico        | página 15/55
-  SP | Pregão eletrônico        | página 16/55
-  SP | Pregão eletrônico        | página 17/55
-  SP | Pregão eletrônico        | página 18/55
-  SP | Pregão eletrônico        | página 19/55
-  SP | Pregão eletrônico        | página 20/55
-  SP | Pregão eletrônico        | página 21/55
-  SP | Pregão eletrônico        | página 22/55
-  SP | Pregão eletrônico        | página 23/55
-  SP | Pregão eletrônico        | página 24/55
-  SP | Pregão eletrônico        | página 25/55
-  SP | Pregão eletrônico        | página 26/55
-  SP | Pregão eletrônico        | página 27/55
-  SP | Pregão eletrônico        | página 28/55
-  SP | Pregão eletrônico        | página 29/55
-  SP | Pregão eletrônico        | página 30/55
-  SP | Pregão eletrônico        | página 31/55
-  SP | Pregão eletrônico        | página 32/55
-  SP | Pregão eletrônico        | página 33/55
-  SP | Pregão eletrônico        | página 34/55
-  SP | Pregão eletrônico        | página 35/55
-  SP | Pregão eletrônico        | página 36/55
-  SP | Pregão eletrônico        | página 37/55
-  SP | Pregão eletrônico        | página 38/55
-  SP | Pregão eletrônico        | página 39/55
-  SP | Pregão eletrônico        | página 40/55
-  SP | Pregão eletrônico        | página 41/55
-  SP | Pregão eletrônico        | página 42/55
-  SP | Pregão eletrônico        | página 43/55
-  SP | Pregão eletrônico        | página 44/55
-  SP | Pregão eletrônico        | página 45/55
-  SP | Pregão eletrônico        | página 46/55
-  SP | Pregão eletrônico        | página 47/55
-  SP | Pregão eletrônico        | página 48/55
-  SP | Pregão eletrônico        | página 49/55
-  SP | Pregão eletrônico        | página 50/55
-  SP | Pregão eletrônico        | página 51/55
-  SP | Pregão eletrônico        | página 52/55
-  SP | Pregão eletrônico        | página 53/55
-  SP | Pregão eletrônico        | página 54/55
-  SP | Pregão eletrônico        | página 55/55
+   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de SP/6 pág. 1
+  SP | Pregão eletrônico        | página 1/1
+   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de SP/7 pág. 1
   SP | Pregão presencial        | página 1/1
-  SP | Dispensa                 | página 1/7
-  SP | Dispensa                 | página 2/7
-  SP | Dispensa                 | página 3/7
-  SP | Dispensa                 | página 4/7
-  SP | Dispensa                 | página 5/7
-  SP | Dispensa                 | página 6/7
-  SP | Dispensa                 | página 7/7
-  MG | Concorrência eletrônica  | página 1/9
-  MG | Concorrência eletrônica  | página 2/9
-  MG | Concorrência eletrônica  | página 3/9
-  MG | Concorrência eletrônica  | página 4/9
-  MG | Concorrência eletrônica  | página 5/9
-  MG | Concorrência eletrônica  | página 6/9
-  MG | Concorrência eletrônica  | página 7/9
-  MG | Concorrência eletrônica  | página 8/9
-  MG | Concorrência eletrônica  | página 9/9
+   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de SP/8 pág. 1
+  SP | Dispensa                 | página 1/1
+   aviso: MG/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: MG/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: MG/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: MG/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: MG/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: MG/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de MG/4 pág. 1
+  MG | Concorrência eletrônica  | página 1/1
+   aviso: MG/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: MG/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: MG/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: MG/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: MG/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: MG/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de MG/5 pág. 1
   MG | Concorrência presencial  | página 1/1
-  MG | Pregão eletrônico        | página 1/34
-  MG | Pregão eletrônico        | página 2/34
-  MG | Pregão eletrônico        | página 3/34
-  MG | Pregão eletrônico        | página 4/34
-  MG | Pregão eletrônico        | página 5/34
-  MG | Pregão eletrônico        | página 6/34
-  MG | Pregão eletrônico        | página 7/34
-  MG | Pregão eletrônico        | página 8/34
-  MG | Pregão eletrônico        | página 9/34
-  MG | Pregão eletrônico        | página 10/34
-  MG | Pregão eletrônico        | página 11/34
-  MG | Pregão eletrônico        | página 12/34
-  MG | Pregão eletrônico        | página 13/34
-  MG | Pregão eletrônico        | página 14/34
-  MG | Pregão eletrônico        | página 15/34
-  MG | Pregão eletrônico        | página 16/34
-  MG | Pregão eletrônico        | página 17/34
-  MG | Pregão eletrônico        | página 18/34
-  MG | Pregão eletrônico        | página 19/34
-  MG | Pregão eletrônico        | página 20/34
-  MG | Pregão eletrônico        | página 21/34
-  MG | Pregão eletrônico        | página 22/34
-  MG | Pregão eletrônico        | página 23/34
-  MG | Pregão eletrônico        | página 24/34
-  MG | Pregão eletrônico        | página 25/34
-  MG | Pregão eletrônico        | página 26/34
-  MG | Pregão eletrônico        | página 27/34
-  MG | Pregão eletrônico        | página 28/34
-  MG | Pregão eletrônico        | página 29/34
-  MG | Pregão eletrônico        | página 30/34
-  MG | Pregão eletrônico        | página 31/34
-  MG | Pregão eletrônico        | página 32/34
-  MG | Pregão eletrônico        | página 33/34
-  MG | Pregão eletrônico        | página 34/34
+   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de MG/6 pág. 1
+  MG | Pregão eletrônico        | página 1/1
+   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de MG/7 pág. 1
   MG | Pregão presencial        | página 1/1
-  MG | Dispensa                 | página 1/7
-  MG | Dispensa                 | página 2/7
-  MG | Dispensa                 | página 3/7
-  MG | Dispensa                 | página 4/7
-  MG | Dispensa                 | página 5/7
-  MG | Dispensa                 | página 6/7
-  MG | Dispensa                 | página 7/7
-Buscando os editais de 80 licitações...
-Analisando os editais de 85 licitações...
-  1/85 Bauru/SP                   NÃO COMPENSA
-   descartado (registro de preços no edital): Construção de reservatório apoiado circular para água potável com volu
-  3/85 Bauru/SP                   COMPENSA
-   descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA ELABORAÇÃO DE PROJETO E EXEC
-  11/85 Leme/SP                    NÃO COMPENSA
-   descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA ESPECIALIZADA DE ENGENHARIA PARA EXECUÇÃO DA RE
-  12/85 Bebedouro/SP               AVALIAR
-   descartado (registro de preços no edital): Contratação de empresa especializada em engenharia civil, devidamente 
-  20/85 Leme/SP                    COMPENSA
-   descartado (registro de preços no edital): CONSTRUÇÃO DA PRAÇA ITAMARATY E MONUMENTO AO PEREGRINO NO MUNICÍPIO DE
-  21/85 Leme/SP                    AVALIAR
-   descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DA OBRA DE ADEQUAÇÃ
-  22/85 Floreal/SP                 AVALIAR
-   descartado (registro de preços no edital): Contratação de empresa especializada para a execução de obra de reform
-  35/85 Franca/SP                  NÃO COMPENSA
-   descartado (registro de preços no edital): [Portal de Compras Públicas] - Contratação de empresa de engenharia pa
-  40/85 Monte Alto/SP              COMPENSA
-   descartado (registro de preços no edital): Contratação de empresa especializada na prestação de serviços de const
-  48/85 Monte Alto/SP              COMPENSA
-   descartado (registro de preços no edital): Contratação de empresa especializada na prestação de serviços de const
-  49/85 Monte Alto/SP              COMPENSA
-   descartado (registro de preços no edital): Contratação de empresa especializada na prestação de serviços de refor
-  50/85 Monte Alto/SP              COMPENSA
-   descartado (registro de preços no edital): Contratação de empresa especializada para construção da Fase 1 do Cami
-  51/85 Fernandópolis/SP           COMPENSA
-  52/85 Mirassol/SP                AVALIAR
-  53/85 Guariba/SP                 AVALIAR
-  54/85 Franca/SP                  NÃO COMPENSA
-   descartado (registro de preços no edital): [Portal de Compras Públicas] - Contratação de empresa de engenharia pa
-  55/85 Tambaú/SP                  NÃO COMPENSA
-  57/85 São Carlos/SP              AVALIAR
-   descartado (registro de preços no edital): Contratação de empresa especializada, no ramo de manutenção, engenhari
-  60/85 São José do Rio Preto/SP   NÃO COMPENSA
-   descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA NO RAMO DE ENGENHARIA PARA PRESTAÇÃO DE SERVIÇO
-  71/85 Guaxupé/MG                 COMPENSA
-   descartado (registro de preços no edital): Contratação de empresa especializada na área de engenharia civil e/ou 
-  72/85 Guaxupé/MG                 COMPENSA
-   descartado (registro de preços no edital): Contratação de empresa especializada na área de engenharia civil e/ou 
-  73/85 Araguari/MG                NÃO COMPENSA
-  74/85 Uberlândia/MG              COMPENSA
-   descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA ELABORAÇÃO E EXECUÇÃO DE PRO
-  77/85 Araguari/MG                COMPENSA
-   descartado (registro de preços no edital): Contratação de serviços de engenharia comum de revitalização da Seção 
+   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
+   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
+   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
+   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
+   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
+   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   ERRO: desisti de MG/8 pág. 1
+  MG | Dispensa                 | página 1/1
 
-6191 licitações abertas analisadas -> 66 oportunidades (16 novas). Relatório em: docs/dados
-  [ 93] COMPENSA      Frutal/MG                      R$ 20.224,33  [LICITANET] - Refere-se a contratação de empresa para constr
-  [ 86] COMPENSA      Uberaba/MG                     R$ 75.563,02  Aquisição de utensílios de cozinha e mobiliário, materiais d
-  [ 86] COMPENSA      Serrana/SP                     R$ 64.714,72  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUTAR A SEGUNDA
-  [ 85] COMPENSA      Taiaçu/SP                     R$ 202.907,75  [Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECI
-  [ 78] COMPENSA      Uberaba/MG                    R$ 114.197,39  Contratação, por dispensa de licitação, de empresa especiali
-  [ 78] COMPENSA      Serrana/SP                     R$ 99.509,77  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRA C
-  [ 78] COMPENSA      Araraquara/SP                 R$ 244.791,16  CONSTRUÇÃO DE CASA DE QUÍMICA DO CPR PARQUE SÃO PAULO E RESE
-  [ 78] COMPENSA      Jaci/SP                       R$ 365.707,86  Contratação de empresa especializada, sob o regime de emprei
-  [ 78] COMPENSA      Sertãozinho/SP                R$ 340.853,88  Contratação de serviço de engenharia para construção da casa
-  [ 78] COMPENSA      Igarapava/SP                  R$ 172.131,26  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE ENGENHAR
+PNCP não respondeu (10 de 10 consultas falharam). Mantendo a lista da última busca.
