@@ -1,83 +1,83 @@
 Radar de licitações - Construtora Esquadro
 Consultando o PNCP (leva alguns minutos)...
-   aviso: SP/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
-   aviso: SP/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
-   aviso: SP/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
-   aviso: SP/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
-   aviso: SP/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
-   aviso: SP/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 5s
+   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 10s
+   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 15s
+   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 20s
+   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 25s
+   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 30s
    ERRO: desisti de SP/4 pág. 1
   SP | Concorrência eletrônica  | página 1/1
-   aviso: SP/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
-   aviso: SP/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
-   aviso: SP/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
-   aviso: SP/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
-   aviso: SP/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
-   aviso: SP/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 5s
+   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 10s
+   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 15s
+   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 20s
+   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 25s
+   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 30s
    ERRO: desisti de SP/5 pág. 1
   SP | Concorrência presencial  | página 1/1
-   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
-   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
-   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
-   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
-   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
-   aviso: SP/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 5s
+   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 10s
+   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 15s
+   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 20s
+   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 25s
+   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 30s
    ERRO: desisti de SP/6 pág. 1
   SP | Pregão eletrônico        | página 1/1
-   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
-   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
-   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
-   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
-   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
-   aviso: SP/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 5s
+   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 10s
+   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 15s
+   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 20s
+   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 25s
+   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 30s
    ERRO: desisti de SP/7 pág. 1
   SP | Pregão presencial        | página 1/1
-   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
-   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
-   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
-   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
-   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
-   aviso: SP/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 5s
+   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 10s
+   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 15s
+   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 20s
+   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 25s
+   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 30s
    ERRO: desisti de SP/8 pág. 1
   SP | Dispensa                 | página 1/1
-   aviso: MG/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
-   aviso: MG/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
-   aviso: MG/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
-   aviso: MG/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
-   aviso: MG/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
-   aviso: MG/4 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 5s
+   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 10s
+   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 15s
+   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 20s
+   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 25s
+   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 30s
    ERRO: desisti de MG/4 pág. 1
   MG | Concorrência eletrônica  | página 1/1
-   aviso: MG/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
-   aviso: MG/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
-   aviso: MG/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
-   aviso: MG/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
-   aviso: MG/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
-   aviso: MG/5 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 5s
+   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 10s
+   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 15s
+   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 20s
+   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 25s
+   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 30s
    ERRO: desisti de MG/5 pág. 1
   MG | Concorrência presencial  | página 1/1
-   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
-   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
-   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
-   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
-   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
-   aviso: MG/6 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 5s
+   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 10s
+   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 15s
+   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 20s
+   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 25s
+   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 30s
    ERRO: desisti de MG/6 pág. 1
   MG | Pregão eletrônico        | página 1/1
-   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
-   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
-   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
-   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
-   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
-   aviso: MG/7 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 5s
+   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 10s
+   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 15s
+   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 20s
+   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 25s
+   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 30s
    ERRO: desisti de MG/7 pág. 1
   MG | Pregão presencial        | página 1/1
-   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 5s
-   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 10s
-   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 15s
-   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 20s
-   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 25s
-   aviso: MG/8 pág. 1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1011)> - tentando de novo em 30s
+   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 5s
+   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 10s
+   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 15s
+   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 20s
+   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 25s
+   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 30s
    ERRO: desisti de MG/8 pág. 1
   MG | Dispensa                 | página 1/1
 
