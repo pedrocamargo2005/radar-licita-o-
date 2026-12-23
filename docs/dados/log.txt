@@ -1,84 +1,180 @@
 Radar de licitações - Construtora Esquadro
 Consultando o PNCP (leva alguns minutos)...
-   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: SP/4 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de SP/4 pág. 1
-  SP | Concorrência eletrônica  | página 1/1
-   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: SP/5 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de SP/5 pág. 1
+  SP | Concorrência eletrônica  | página 1/10
+  SP | Concorrência eletrônica  | página 2/10
+  SP | Concorrência eletrônica  | página 3/10
+  SP | Concorrência eletrônica  | página 4/10
+  SP | Concorrência eletrônica  | página 5/10
+  SP | Concorrência eletrônica  | página 6/10
+  SP | Concorrência eletrônica  | página 7/10
+  SP | Concorrência eletrônica  | página 8/10
+  SP | Concorrência eletrônica  | página 9/10
+  SP | Concorrência eletrônica  | página 10/10
   SP | Concorrência presencial  | página 1/1
-   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: SP/6 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de SP/6 pág. 1
-  SP | Pregão eletrônico        | página 1/1
-   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: SP/7 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de SP/7 pág. 1
+  SP | Pregão eletrônico        | página 1/51
+  SP | Pregão eletrônico        | página 2/51
+  SP | Pregão eletrônico        | página 3/51
+  SP | Pregão eletrônico        | página 4/51
+  SP | Pregão eletrônico        | página 5/51
+  SP | Pregão eletrônico        | página 6/51
+  SP | Pregão eletrônico        | página 7/51
+   aviso: SP/6 pág. 8: HTTP 429 - esperando 30s
+  SP | Pregão eletrônico        | página 8/51
+  SP | Pregão eletrônico        | página 9/51
+  SP | Pregão eletrônico        | página 10/51
+  SP | Pregão eletrônico        | página 11/51
+  SP | Pregão eletrônico        | página 12/51
+  SP | Pregão eletrônico        | página 13/51
+  SP | Pregão eletrônico        | página 14/51
+   aviso: SP/6 pág. 15: HTTP 429 - esperando 30s
+  SP | Pregão eletrônico        | página 15/51
+  SP | Pregão eletrônico        | página 16/51
+  SP | Pregão eletrônico        | página 17/51
+  SP | Pregão eletrônico        | página 18/51
+  SP | Pregão eletrônico        | página 19/51
+  SP | Pregão eletrônico        | página 20/51
+  SP | Pregão eletrônico        | página 21/51
+  SP | Pregão eletrônico        | página 22/51
+   aviso: SP/6 pág. 23: HTTP 429 - esperando 30s
+  SP | Pregão eletrônico        | página 23/51
+  SP | Pregão eletrônico        | página 24/51
+  SP | Pregão eletrônico        | página 25/51
+  SP | Pregão eletrônico        | página 26/51
+  SP | Pregão eletrônico        | página 27/51
+  SP | Pregão eletrônico        | página 28/51
+  SP | Pregão eletrônico        | página 29/51
+  SP | Pregão eletrônico        | página 30/51
+  SP | Pregão eletrônico        | página 31/51
+  SP | Pregão eletrônico        | página 32/51
+  SP | Pregão eletrônico        | página 33/51
+  SP | Pregão eletrônico        | página 34/51
+  SP | Pregão eletrônico        | página 35/51
+  SP | Pregão eletrônico        | página 36/51
+  SP | Pregão eletrônico        | página 37/51
+  SP | Pregão eletrônico        | página 38/51
+  SP | Pregão eletrônico        | página 39/51
+  SP | Pregão eletrônico        | página 40/51
+  SP | Pregão eletrônico        | página 41/51
+  SP | Pregão eletrônico        | página 42/51
+  SP | Pregão eletrônico        | página 43/51
+  SP | Pregão eletrônico        | página 44/51
+  SP | Pregão eletrônico        | página 45/51
+  SP | Pregão eletrônico        | página 46/51
+  SP | Pregão eletrônico        | página 47/51
+  SP | Pregão eletrônico        | página 48/51
+  SP | Pregão eletrônico        | página 49/51
+  SP | Pregão eletrônico        | página 50/51
+  SP | Pregão eletrônico        | página 51/51
   SP | Pregão presencial        | página 1/1
-   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: SP/8 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de SP/8 pág. 1
-  SP | Dispensa                 | página 1/1
-   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: MG/4 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de MG/4 pág. 1
-  MG | Concorrência eletrônica  | página 1/1
-   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: MG/5 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de MG/5 pág. 1
+  SP | Dispensa                 | página 1/5
+  SP | Dispensa                 | página 2/5
+  SP | Dispensa                 | página 3/5
+  SP | Dispensa                 | página 4/5
+  SP | Dispensa                 | página 5/5
+  MG | Concorrência eletrônica  | página 1/8
+  MG | Concorrência eletrônica  | página 2/8
+  MG | Concorrência eletrônica  | página 3/8
+  MG | Concorrência eletrônica  | página 4/8
+  MG | Concorrência eletrônica  | página 5/8
+  MG | Concorrência eletrônica  | página 6/8
+  MG | Concorrência eletrônica  | página 7/8
+  MG | Concorrência eletrônica  | página 8/8
   MG | Concorrência presencial  | página 1/1
-   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: MG/6 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de MG/6 pág. 1
-  MG | Pregão eletrônico        | página 1/1
-   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: MG/7 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de MG/7 pág. 1
+  MG | Pregão eletrônico        | página 1/32
+  MG | Pregão eletrônico        | página 2/32
+  MG | Pregão eletrônico        | página 3/32
+  MG | Pregão eletrônico        | página 4/32
+  MG | Pregão eletrônico        | página 5/32
+  MG | Pregão eletrônico        | página 6/32
+  MG | Pregão eletrônico        | página 7/32
+  MG | Pregão eletrônico        | página 8/32
+  MG | Pregão eletrônico        | página 9/32
+  MG | Pregão eletrônico        | página 10/32
+  MG | Pregão eletrônico        | página 11/32
+  MG | Pregão eletrônico        | página 12/32
+  MG | Pregão eletrônico        | página 13/32
+  MG | Pregão eletrônico        | página 14/32
+  MG | Pregão eletrônico        | página 15/32
+  MG | Pregão eletrônico        | página 16/32
+  MG | Pregão eletrônico        | página 17/32
+  MG | Pregão eletrônico        | página 18/32
+  MG | Pregão eletrônico        | página 19/32
+  MG | Pregão eletrônico        | página 20/32
+  MG | Pregão eletrônico        | página 21/32
+  MG | Pregão eletrônico        | página 22/32
+  MG | Pregão eletrônico        | página 23/32
+  MG | Pregão eletrônico        | página 24/32
+  MG | Pregão eletrônico        | página 25/32
+  MG | Pregão eletrônico        | página 26/32
+  MG | Pregão eletrônico        | página 27/32
+  MG | Pregão eletrônico        | página 28/32
+  MG | Pregão eletrônico        | página 29/32
+  MG | Pregão eletrônico        | página 30/32
+  MG | Pregão eletrônico        | página 31/32
+  MG | Pregão eletrônico        | página 32/32
   MG | Pregão presencial        | página 1/1
-   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 5s
-   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 10s
-   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 15s
-   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 20s
-   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 25s
-   aviso: MG/8 pág. 1: <urlopen error timed out> - tentando de novo em 30s
-   ERRO: desisti de MG/8 pág. 1
-  MG | Dispensa                 | página 1/1
+  MG | Dispensa                 | página 1/6
+  MG | Dispensa                 | página 2/6
+  MG | Dispensa                 | página 3/6
+  MG | Dispensa                 | página 4/6
+  MG | Dispensa                 | página 5/6
+  MG | Dispensa                 | página 6/6
+Buscando os editais de 69 licitações...
+Analisando os editais de 71 licitações...
+  1/71 Bauru/SP                   NÃO COMPENSA
+   descartado (registro de preços no edital): Construção de reservatório apoiado circular para água potável com volu
+  2/71 Bauru/SP                   COMPENSA
+   descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA ELABORAÇÃO DE PROJETO E EXEC
+  12/71 Floreal/SP                 AVALIAR
+   descartado (registro de preços no edital): Contratação de empresa especializada para a execução de obra de reform
+  17/71 Franca/SP                  NÃO COMPENSA
+   descartado (registro de preços no edital): [Portal de Compras Públicas] - Contratação de empresa de engenharia pa
+  22/71 Monte Alto/SP              COMPENSA
+   descartado (registro de preços no edital): Contratação de empresa especializada na prestação de serviços de const
+  29/71 Monte Alto/SP              COMPENSA
+   descartado (registro de preços no edital): Contratação de empresa especializada na prestação de serviços de const
+  30/71 Monte Alto/SP              COMPENSA
+   descartado (registro de preços no edital): Contratação de empresa especializada na prestação de serviços de refor
+  31/71 Monte Alto/SP              COMPENSA
+   descartado (registro de preços no edital): Contratação de empresa especializada para construção da Fase 1 do Cami
+  35/71 Franca/SP                  NÃO COMPENSA
+   descartado (registro de preços no edital): [Portal de Compras Públicas] - Contratação de empresa de engenharia pa
+  37/71 Bebedouro/SP               AVALIAR
+   descartado (registro de preços no edital): RERRATIFICADO - Contratação de empresa especializada em engenharia civ
+  38/71 Guaíra/SP                  COMPENSA
+  39/71 Pederneiras/SP             COMPENSA
+  40/71 Orlândia/SP                AVALIAR
+  41/71 São Carlos/SP              AVALIAR
+   descartado (registro de preços no edital): Contratação de empresa especializada, no ramo de manutenção, engenhari
+  43/71 São José do Rio Preto/SP   NÃO COMPENSA
+   descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA NO RAMO DE ENGENHARIA PARA PRESTAÇÃO DE SERVIÇO
+  48/71 Pirassununga/SP            AVALIAR
+  49/71 Araraquara/SP              COMPENSA
+  50/71 Cedral/SP                  AVALIAR
+  51/71 Descalvado/SP              COMPENSA
+  52/71 Cedral/SP                  AVALIAR
+  53/71 Pontal/SP                  AVALIAR
+  54/71 Uberlândia/MG              NÃO COMPENSA
+  59/71 Guaxupé/MG                 COMPENSA
+   descartado (registro de preços no edital): Contratação de empresa especializada na área de engenharia civil e/ou 
+  60/71 Guaxupé/MG                 COMPENSA
+   descartado (registro de preços no edital): Contratação de empresa especializada na área de engenharia civil e/ou 
+  62/71 Uberlândia/MG              COMPENSA
+   descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA ELABORAÇÃO E EXECUÇÃO DE PRO
+  66/71 Frutal/MG                  COMPENSA
+  67/71 Frutal/MG                  AVALIAR
+   descartado (registro de preços no edital): [LICITANET] - Contratação de solução integrada para implantação de Sal
+  68/71 Uberaba/MG                 COMPENSA
+  69/71 Guaxupé/MG                 LER EDITAL
 
-PNCP não respondeu (10 de 10 consultas falharam). Mantendo a lista da última busca.
+5556 licitações abertas analisadas -> 55 oportunidades (26 novas). Relatório em: docs/dados
+  [ 93] COMPENSA      Frutal/MG                      R$ 20.224,33  [LICITANET] - Refere-se a contratação de empresa para constr
+  [ 93] COMPENSA      Frutal/MG                      R$ 59.638,44  [LICITANET] - Contratação de empresa para construção e compl
+  [ 86] COMPENSA      Uberaba/MG                     R$ 75.563,02  Aquisição de utensílios de cozinha e mobiliário, materiais d
+  [ 86] COMPENSA      Serrana/SP                     R$ 64.714,72  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUTAR A SEGUNDA
+  [ 85] COMPENSA      Taiaçu/SP                     R$ 202.907,75  [Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECI
+  [ 85] COMPENSA      Guaíra/SP                     R$ 366.623,92  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA DE ENGENHARIA PARA REFO
+  [ 78] COMPENSA      Igarapava/SP                  R$ 172.131,26  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE ENGENHAR
+  [ 78] COMPENSA      Ribeirão Corrente/SP          R$ 431.440,18  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRA C
+  [ 78] COMPENSA      Guatapará/SP                  R$ 374.591,51  Contratação de empresa especializada em engenharia para exec
+  [ 78] COMPENSA      Araraquara/SP                 R$ 365.366,86  Manutenção Predial CGR.4
