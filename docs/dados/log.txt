@@ -18,7 +18,6 @@ Consultando o PNCP (leva alguns minutos)...
   SP | Pregão eletrônico        | página 5/51
   SP | Pregão eletrônico        | página 6/51
   SP | Pregão eletrônico        | página 7/51
-   aviso: SP/6 pág. 8: HTTP 429 - esperando 30s
   SP | Pregão eletrônico        | página 8/51
   SP | Pregão eletrônico        | página 9/51
   SP | Pregão eletrônico        | página 10/51
@@ -26,7 +25,6 @@ Consultando o PNCP (leva alguns minutos)...
   SP | Pregão eletrônico        | página 12/51
   SP | Pregão eletrônico        | página 13/51
   SP | Pregão eletrônico        | página 14/51
-   aviso: SP/6 pág. 15: HTTP 429 - esperando 30s
   SP | Pregão eletrônico        | página 15/51
   SP | Pregão eletrônico        | página 16/51
   SP | Pregão eletrônico        | página 17/51
@@ -35,9 +33,9 @@ Consultando o PNCP (leva alguns minutos)...
   SP | Pregão eletrônico        | página 20/51
   SP | Pregão eletrônico        | página 21/51
   SP | Pregão eletrônico        | página 22/51
-   aviso: SP/6 pág. 23: HTTP 429 - esperando 30s
   SP | Pregão eletrônico        | página 23/51
   SP | Pregão eletrônico        | página 24/51
+   aviso: SP/6 pág. 25: HTTP 429 - esperando 30s
   SP | Pregão eletrônico        | página 25/51
   SP | Pregão eletrônico        | página 26/51
   SP | Pregão eletrônico        | página 27/51
@@ -66,11 +64,10 @@ Consultando o PNCP (leva alguns minutos)...
   SP | Pregão eletrônico        | página 50/51
   SP | Pregão eletrônico        | página 51/51
   SP | Pregão presencial        | página 1/1
-  SP | Dispensa                 | página 1/5
-  SP | Dispensa                 | página 2/5
-  SP | Dispensa                 | página 3/5
-  SP | Dispensa                 | página 4/5
-  SP | Dispensa                 | página 5/5
+  SP | Dispensa                 | página 1/4
+  SP | Dispensa                 | página 2/4
+  SP | Dispensa                 | página 3/4
+  SP | Dispensa                 | página 4/4
   MG | Concorrência eletrônica  | página 1/8
   MG | Concorrência eletrônica  | página 2/8
   MG | Concorrência eletrônica  | página 3/8
@@ -80,101 +77,87 @@ Consultando o PNCP (leva alguns minutos)...
   MG | Concorrência eletrônica  | página 7/8
   MG | Concorrência eletrônica  | página 8/8
   MG | Concorrência presencial  | página 1/1
-  MG | Pregão eletrônico        | página 1/32
-  MG | Pregão eletrônico        | página 2/32
-  MG | Pregão eletrônico        | página 3/32
-  MG | Pregão eletrônico        | página 4/32
-  MG | Pregão eletrônico        | página 5/32
-  MG | Pregão eletrônico        | página 6/32
-  MG | Pregão eletrônico        | página 7/32
-  MG | Pregão eletrônico        | página 8/32
-  MG | Pregão eletrônico        | página 9/32
-  MG | Pregão eletrônico        | página 10/32
-  MG | Pregão eletrônico        | página 11/32
-  MG | Pregão eletrônico        | página 12/32
-  MG | Pregão eletrônico        | página 13/32
-  MG | Pregão eletrônico        | página 14/32
-  MG | Pregão eletrônico        | página 15/32
-  MG | Pregão eletrônico        | página 16/32
-  MG | Pregão eletrônico        | página 17/32
-  MG | Pregão eletrônico        | página 18/32
-  MG | Pregão eletrônico        | página 19/32
-  MG | Pregão eletrônico        | página 20/32
-  MG | Pregão eletrônico        | página 21/32
-  MG | Pregão eletrônico        | página 22/32
-  MG | Pregão eletrônico        | página 23/32
-  MG | Pregão eletrônico        | página 24/32
-  MG | Pregão eletrônico        | página 25/32
-  MG | Pregão eletrônico        | página 26/32
-  MG | Pregão eletrônico        | página 27/32
-  MG | Pregão eletrônico        | página 28/32
-  MG | Pregão eletrônico        | página 29/32
-  MG | Pregão eletrônico        | página 30/32
-  MG | Pregão eletrônico        | página 31/32
-  MG | Pregão eletrônico        | página 32/32
+  MG | Pregão eletrônico        | página 1/31
+  MG | Pregão eletrônico        | página 2/31
+  MG | Pregão eletrônico        | página 3/31
+  MG | Pregão eletrônico        | página 4/31
+  MG | Pregão eletrônico        | página 5/31
+  MG | Pregão eletrônico        | página 6/31
+  MG | Pregão eletrônico        | página 7/31
+  MG | Pregão eletrônico        | página 8/31
+  MG | Pregão eletrônico        | página 9/31
+  MG | Pregão eletrônico        | página 10/31
+  MG | Pregão eletrônico        | página 11/31
+  MG | Pregão eletrônico        | página 12/31
+  MG | Pregão eletrônico        | página 13/31
+  MG | Pregão eletrônico        | página 14/31
+  MG | Pregão eletrônico        | página 15/31
+  MG | Pregão eletrônico        | página 16/31
+  MG | Pregão eletrônico        | página 17/31
+  MG | Pregão eletrônico        | página 18/31
+  MG | Pregão eletrônico        | página 19/31
+  MG | Pregão eletrônico        | página 20/31
+  MG | Pregão eletrônico        | página 21/31
+  MG | Pregão eletrônico        | página 22/31
+  MG | Pregão eletrônico        | página 23/31
+  MG | Pregão eletrônico        | página 24/31
+  MG | Pregão eletrônico        | página 25/31
+  MG | Pregão eletrônico        | página 26/31
+  MG | Pregão eletrônico        | página 27/31
+  MG | Pregão eletrônico        | página 28/31
+  MG | Pregão eletrônico        | página 29/31
+  MG | Pregão eletrônico        | página 30/31
+  MG | Pregão eletrônico        | página 31/31
   MG | Pregão presencial        | página 1/1
-  MG | Dispensa                 | página 1/6
-  MG | Dispensa                 | página 2/6
-  MG | Dispensa                 | página 3/6
-  MG | Dispensa                 | página 4/6
-  MG | Dispensa                 | página 5/6
-  MG | Dispensa                 | página 6/6
-Buscando os editais de 69 licitações...
-Analisando os editais de 71 licitações...
-  1/71 Bauru/SP                   NÃO COMPENSA
+  MG | Dispensa                 | página 1/5
+  MG | Dispensa                 | página 2/5
+  MG | Dispensa                 | página 3/5
+  MG | Dispensa                 | página 4/5
+  MG | Dispensa                 | página 5/5
+Buscando os editais de 67 licitações...
+Analisando os editais de 69 licitações...
+  1/69 Bauru/SP                   NÃO COMPENSA
    descartado (registro de preços no edital): Construção de reservatório apoiado circular para água potável com volu
-  2/71 Bauru/SP                   COMPENSA
+  2/69 Bauru/SP                   COMPENSA
    descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA ELABORAÇÃO DE PROJETO E EXEC
-  12/71 Floreal/SP                 AVALIAR
+  12/69 Floreal/SP                 AVALIAR
    descartado (registro de preços no edital): Contratação de empresa especializada para a execução de obra de reform
-  17/71 Franca/SP                  NÃO COMPENSA
+  16/69 Franca/SP                  NÃO COMPENSA
    descartado (registro de preços no edital): [Portal de Compras Públicas] - Contratação de empresa de engenharia pa
-  22/71 Monte Alto/SP              COMPENSA
+  21/69 Monte Alto/SP              COMPENSA
    descartado (registro de preços no edital): Contratação de empresa especializada na prestação de serviços de const
-  29/71 Monte Alto/SP              COMPENSA
+  28/69 Monte Alto/SP              COMPENSA
    descartado (registro de preços no edital): Contratação de empresa especializada na prestação de serviços de const
-  30/71 Monte Alto/SP              COMPENSA
+  29/69 Monte Alto/SP              COMPENSA
    descartado (registro de preços no edital): Contratação de empresa especializada na prestação de serviços de refor
-  31/71 Monte Alto/SP              COMPENSA
+  30/69 Monte Alto/SP              COMPENSA
    descartado (registro de preços no edital): Contratação de empresa especializada para construção da Fase 1 do Cami
-  35/71 Franca/SP                  NÃO COMPENSA
+  34/69 Franca/SP                  NÃO COMPENSA
    descartado (registro de preços no edital): [Portal de Compras Públicas] - Contratação de empresa de engenharia pa
-  37/71 Bebedouro/SP               AVALIAR
+  36/69 Bebedouro/SP               AVALIAR
    descartado (registro de preços no edital): RERRATIFICADO - Contratação de empresa especializada em engenharia civ
-  38/71 Guaíra/SP                  COMPENSA
-  39/71 Pederneiras/SP             COMPENSA
-  40/71 Orlândia/SP                AVALIAR
-  41/71 São Carlos/SP              AVALIAR
+  40/69 Sebastianópolis do Sul/SP  AVALIAR
+  41/69 Araraquara/SP              COMPENSA
+  42/69 São Carlos/SP              AVALIAR
    descartado (registro de preços no edital): Contratação de empresa especializada, no ramo de manutenção, engenhari
-  43/71 São José do Rio Preto/SP   NÃO COMPENSA
-   descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA NO RAMO DE ENGENHARIA PARA PRESTAÇÃO DE SERVIÇO
-  48/71 Pirassununga/SP            AVALIAR
-  49/71 Araraquara/SP              COMPENSA
-  50/71 Cedral/SP                  AVALIAR
-  51/71 Descalvado/SP              COMPENSA
-  52/71 Cedral/SP                  AVALIAR
-  53/71 Pontal/SP                  AVALIAR
-  54/71 Uberlândia/MG              NÃO COMPENSA
-  59/71 Guaxupé/MG                 COMPENSA
+  56/69 Guaxupé/MG                 COMPENSA
    descartado (registro de preços no edital): Contratação de empresa especializada na área de engenharia civil e/ou 
-  60/71 Guaxupé/MG                 COMPENSA
+  57/69 Guaxupé/MG                 COMPENSA
    descartado (registro de preços no edital): Contratação de empresa especializada na área de engenharia civil e/ou 
-  62/71 Uberlândia/MG              COMPENSA
+  59/69 Uberlândia/MG              COMPENSA
    descartado (registro de preços no edital): CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA ELABORAÇÃO E EXECUÇÃO DE PRO
-  66/71 Frutal/MG                  COMPENSA
-  67/71 Frutal/MG                  AVALIAR
+  60/69 Uberaba/MG                 COMPENSA
+  65/69 Frutal/MG                  AVALIAR
    descartado (registro de preços no edital): [LICITANET] - Contratação de solução integrada para implantação de Sal
-  68/71 Uberaba/MG                 COMPENSA
-  69/71 Guaxupé/MG                 LER EDITAL
 
-5556 licitações abertas analisadas -> 55 oportunidades (26 novas). Relatório em: docs/dados
+5415 licitações abertas analisadas -> 54 oportunidades (15 novas). Relatório em: docs/dados
   [ 93] COMPENSA      Frutal/MG                      R$ 20.224,33  [LICITANET] - Refere-se a contratação de empresa para constr
   [ 93] COMPENSA      Frutal/MG                      R$ 59.638,44  [LICITANET] - Contratação de empresa para construção e compl
   [ 86] COMPENSA      Uberaba/MG                     R$ 75.563,02  Aquisição de utensílios de cozinha e mobiliário, materiais d
   [ 86] COMPENSA      Serrana/SP                     R$ 64.714,72  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUTAR A SEGUNDA
-  [ 85] COMPENSA      Taiaçu/SP                     R$ 202.907,75  [Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECI
   [ 85] COMPENSA      Guaíra/SP                     R$ 366.623,92  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA DE ENGENHARIA PARA REFO
   [ 78] COMPENSA      Igarapava/SP                  R$ 172.131,26  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE ENGENHAR
   [ 78] COMPENSA      Ribeirão Corrente/SP          R$ 431.440,18  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRA C
   [ 78] COMPENSA      Guatapará/SP                  R$ 374.591,51  Contratação de empresa especializada em engenharia para exec
   [ 78] COMPENSA      Araraquara/SP                 R$ 365.366,86  Manutenção Predial CGR.4
+  [ 78] COMPENSA      Uberaba/MG                  R$ 1.110.140,41  Contratação de empresa especializada para execução das obras
