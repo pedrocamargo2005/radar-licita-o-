@@ -1,16 +1,16 @@
 ---
 tipo: nota
 projeto: "[[Licitações]]"
-atualizado: 2026-12-25
+atualizado: 2026-12-26
 tags: [licitacao, radar]
 ---
 
 # Radar de licitações
 
-Rodado em **25/12/2026 10:10** · fonte: PNCP · propostas abertas em SP, MG a até **300 km de Barretos** · sem registro de preços · cada edital foi lido e analisado.
+Rodado em **26/12/2026 09:57** · fonte: PNCP · propostas abertas em SP, MG a até **300 km de Barretos** · sem registro de preços · cada edital foi lido e analisado.
 
 > [!info] 54 licitações · ✅ 21 compensam · ⚠️ 21 para avaliar · 📄 5 sem leitura automática · ❌ 7 não compensam
-> 5409 licitações abertas analisadas · 441 registros de preços descartados · 4294 fora do raio.
+> 5409 licitações abertas analisadas · 441 registros de preços descartados · 4295 fora do raio.
 
 ## ✅ Compensa (21)
 

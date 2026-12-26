@@ -8,7 +8,6 @@ Consultando o PNCP (leva alguns minutos)...
   SP | Concorrência eletrônica  | página 6/10
   SP | Concorrência eletrônica  | página 7/10
   SP | Concorrência eletrônica  | página 8/10
-   aviso: SP/4 pág. 9: HTTP 429 - esperando 30s
   SP | Concorrência eletrônica  | página 9/10
   SP | Concorrência eletrônica  | página 10/10
   SP | Concorrência presencial  | página 1/1
@@ -26,7 +25,6 @@ Consultando o PNCP (leva alguns minutos)...
   SP | Pregão eletrônico        | página 12/51
   SP | Pregão eletrônico        | página 13/51
   SP | Pregão eletrônico        | página 14/51
-   aviso: SP/6 pág. 15: HTTP 429 - esperando 30s
   SP | Pregão eletrônico        | página 15/51
   SP | Pregão eletrônico        | página 16/51
   SP | Pregão eletrônico        | página 17/51
@@ -35,7 +33,6 @@ Consultando o PNCP (leva alguns minutos)...
   SP | Pregão eletrônico        | página 20/51
   SP | Pregão eletrônico        | página 21/51
   SP | Pregão eletrônico        | página 22/51
-   aviso: SP/6 pág. 23: HTTP 429 - esperando 30s
   SP | Pregão eletrônico        | página 23/51
   SP | Pregão eletrônico        | página 24/51
   SP | Pregão eletrônico        | página 25/51
@@ -43,7 +40,6 @@ Consultando o PNCP (leva alguns minutos)...
   SP | Pregão eletrônico        | página 27/51
   SP | Pregão eletrônico        | página 28/51
   SP | Pregão eletrônico        | página 29/51
-   aviso: SP/6 pág. 30: HTTP 429 - esperando 30s
   SP | Pregão eletrônico        | página 30/51
   SP | Pregão eletrônico        | página 31/51
   SP | Pregão eletrônico        | página 32/51
@@ -51,14 +47,12 @@ Consultando o PNCP (leva alguns minutos)...
   SP | Pregão eletrônico        | página 34/51
   SP | Pregão eletrônico        | página 35/51
   SP | Pregão eletrônico        | página 36/51
-   aviso: SP/6 pág. 37: HTTP 429 - esperando 30s
   SP | Pregão eletrônico        | página 37/51
   SP | Pregão eletrônico        | página 38/51
   SP | Pregão eletrônico        | página 39/51
   SP | Pregão eletrônico        | página 40/51
   SP | Pregão eletrônico        | página 41/51
   SP | Pregão eletrônico        | página 42/51
-   aviso: SP/6 pág. 43: HTTP 429 - esperando 30s
   SP | Pregão eletrônico        | página 43/51
   SP | Pregão eletrônico        | página 44/51
   SP | Pregão eletrônico        | página 45/51
